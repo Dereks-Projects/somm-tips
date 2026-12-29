@@ -20,16 +20,38 @@
   {
     "id":"cosmopolitan",
     "cocktail":"Cosmopolitan",
+    "hook":"Vodka cítrico, arándano y limón, ácido y de un rosa pálido. Más serio de lo que dice su fama.",
     "recipe1":"45 ml (1.5 oz) vodka cítrico, 15 ml (0.5 oz) triple sec, 15 ml (0.5 oz) jugo de limón, 30 ml (1 oz) jugo de arándano",
     "recipe2":"Agita todos los ingredientes con hielo, cuela en una copa coupe fría, y decora con una rodaja de limón o twist de naranja.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"lemon-drop-martini",
+        "why":"Más dulce y puro limón amarillo, con borde de azúcar."
+      },
+      {
+        "id":"kamikaze",
+        "why":"La misma idea, sin el arándano."
+      }
+    ]
   },
   {
     "id":"bloody-mary",
     "cocktail":"Bloody Mary",
+    "hook":"Tomate, especias y el respaldo del vodka. El brunch en un vaso, y el único trago que también se come.",
     "recipe1":"60 ml (2 oz) vodka, 120 ml (4 oz) jugo de tomate, 15 ml (0.5 oz) jugo de limón amarillo, 2 golpes de salsa Worcestershire, 2 golpes de salsa picante, pizca de sal y pimienta",
     "recipe2":"Prepara en un vaso de pinta con hielo, revuelve suavemente y decora con apio, limón amarillo o pepinillos.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"bloody-maria",
+        "why":"Tequila en lugar de vodka. Más terroso."
+      },
+      {
+        "id":"salty-dog",
+        "why":"Toronja y borde de sal. Más ligero y brillante."
+      }
+    ]
   },
   {
     "id":"espresso-martini",
@@ -52,135 +74,344 @@
   {
     "id":"white-russian",
     "cocktail":"White Russian",
+    "hook":"Vodka, licor de café y crema sobre hielo. Un postre que resulta ser un trago.",
     "recipe1":"60 ml (2 oz) vodka, 30 ml (1 oz) licor de café, 30 ml (1 oz) crema para batir o leche",
     "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"black-russian",
+        "why":"Sin la crema. Más oscuro y más fuerte."
+      },
+      {
+        "id":"mudslide",
+        "why":"Crema irlandesa en lugar de crema. Aún más rico."
+      }
+    ]
   },
   {
     "id":"vodka-martini",
     "cocktail":"Vodka Martini",
+    "hook":"Vodka helado con un poco de vermut seco. Limpio, potente, y todo está en el frío.",
     "recipe1":"75 ml (2.5 oz) vodka, 15 ml (0.5 oz) vermut seco",
     "recipe2":"Revuelve o agita con hielo, cuela en una copa martini fría, y decora con un twist de limón amarillo o aceituna.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"dry-martini",
+        "why":"Ginebra en lugar de vodka. Más sabor en la copa."
+      },
+      {
+        "id":"lemon-drop-martini",
+        "why":"La misma copa, pero agridulce en vez de seco."
+      }
+    ]
   },
   {
     "id":"screwdriver",
     "cocktail":"Screwdriver",
+    "hook":"Vodka y jugo de naranja, nada más. El trago más simple de la lista, y lo sabe.",
     "recipe1":"60 ml (2 oz) vodka, 120 ml (4 oz) jugo de naranja",
     "recipe2":"Prepara sobre hielo en un vaso highball, revuelve y decora con una rodaja de naranja.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"harvey-wallbanger",
+        "why":"Suma un toque de Galliano encima. Vainilla y hierbas."
+      },
+      {
+        "id":"tequila-sunrise",
+        "why":"Tequila, jugo de naranja y un amanecer rojo de granadina."
+      }
+    ]
   },
   {
     "id":"sex-on-the-beach",
     "cocktail":"Sex on the Beach",
+    "hook":"Durazno, arándano y naranja sobre vodka. Dulce, frutal y hecho para las vacaciones.",
     "recipe1":"45 ml (1.5 oz) vodka, 15 ml (0.5 oz) licor de durazno, 45 ml (1.5 oz) jugo de arándano, 45 ml (1.5 oz) jugo de naranja",
     "recipe2":"Agita los ingredientes con hielo y cuela en un vaso highball sobre hielo fresco, decorado con un gajo de naranja o cereza.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"bay-breeze",
+        "why":"Arándano y piña. Menos ingredientes, el mismo ánimo."
+      },
+      {
+        "id":"rum-punch",
+        "why":"Ron y jugos de fruta. La misma playa, con más fuerza."
+      }
+    ]
   },
   {
     "id":"cape-codder",
     "cocktail":"Cape Codder",
+    "hook":"Vodka y arándano sobre hielo con un toque de limón. Ácido, frío e imposible de arruinar.",
     "recipe1":"60 ml (2 oz) vodka, 120 ml (4 oz) jugo de arándano",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con un gajo de limón.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"sea-breeze",
+        "why":"Suma toronja. Más seco y más amargo."
+      },
+      {
+        "id":"cosmopolitan",
+        "why":"Los mismos sabores, agitados y servidos sin hielo."
+      }
+    ]
   },
   {
     "id":"vodka-collins",
     "cocktail":"Vodka Collins",
+    "hook":"Un Tom Collins hecho con vodka. Limón amarillo, azúcar y soda, largo y fácil.",
     "recipe1":"60 ml (2 oz) vodka, 30 ml (1 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, completar con soda",
     "recipe2":"Agita vodka, jugo de limón amarillo y jarabe con hielo, cuela en un vaso Collins sobre hielo, y completa con soda y limón amarillo.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"tom-collins",
+        "why":"El original, hecho con ginebra."
+      },
+      {
+        "id":"moscow-mule",
+        "why":"Cerveza de jengibre en lugar de soda. Más picante."
+      }
+    ]
   },
   {
     "id":"black-russian",
     "cocktail":"Black Russian",
+    "hook":"Vodka y licor de café, revueltos sobre hielo. Dos ingredientes: oscuro, dulce y fuerte.",
     "recipe1":"60 ml (2 oz) vodka, 30 ml (1 oz) licor de café",
     "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"white-russian",
+        "why":"Suma crema. Más suave y más rico."
+      },
+      {
+        "id":"espresso-martini",
+        "why":"Espresso de verdad, agitado y servido sin hielo."
+      }
+    ]
   },
   {
     "id":"bay-breeze",
     "cocktail":"Bay Breeze",
+    "hook":"Vodka con arándano y piña. Lo ácido se encuentra con lo tropical, y entra fácil.",
     "recipe1":"60 ml (2 oz) vodka, 60 ml (2 oz) jugo de arándano, 60 ml (2 oz) jugo de piña",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con un gajo de limón o una rodaja de piña.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"sea-breeze",
+        "why":"Toronja en lugar de piña. Más seco."
+      },
+      {
+        "id":"chi-chi",
+        "why":"Piña y coco, licuados. Totalmente tropical."
+      }
+    ]
   },
   {
     "id":"sea-breeze",
     "cocktail":"Sea Breeze",
+    "hook":"Vodka, arándano y toronja. Ácido, un poco amargo y muy refrescante.",
     "recipe1":"60 ml (2 oz) vodka, 90 ml (3 oz) jugo de arándano, 30 ml (1 oz) jugo de toronja",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con un gajo de limón.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"salty-dog",
+        "why":"Solo toronja y un borde de sal."
+      },
+      {
+        "id":"cape-codder",
+        "why":"Solo arándano. Más simple y más dulce."
+      }
+    ]
   },
   {
     "id":"lemon-drop-martini",
     "cocktail":"Lemon Drop Martini",
+    "hook":"Vodka, limón amarillo y borde de azúcar. Dulce, ácido y brillante como el caramelo que le da nombre.",
     "recipe1":"60 ml (2 oz) vodka, 30 ml (1 oz) jugo de limón amarillo, 15 ml (0.5 oz) triple sec, 15 ml (0.5 oz) jarabe simple",
     "recipe2":"Agita con hielo y cuela en una copa martini fría, decora con borde azucarado y twist de limón amarillo.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"cosmopolitan",
+        "why":"Arándano y limón. Más ácido y rosado."
+      },
+      {
+        "id":"white-lady",
+        "why":"La versión con ginebra. Más seca y más seria."
+      }
+    ]
   },
   {
     "id":"salty-dog",
     "cocktail":"Salty Dog",
+    "hook":"Vodka y toronja con borde de sal. La sal hace que la toronja sepa más dulce.",
     "recipe1":"60 ml (2 oz) vodka, 120 ml (4 oz) jugo de toronja",
     "recipe2":"Agita o prepara en un vaso highball con borde de sal y decora con una rodaja de toronja.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"paloma",
+        "why":"Tequila, toronja y burbujas. La prima mexicana."
+      },
+      {
+        "id":"sea-breeze",
+        "why":"Suma arándano y olvida la sal."
+      }
+    ]
   },
   {
     "id":"vodka-tonic",
     "cocktail":"Vodka Tonic",
+    "hook":"Vodka, agua tónica y limón. Fresco, con un toque amargo y tan limpio como puede ser un trago mezclado.",
     "recipe1":"60 ml (2 oz) vodka, 120 ml (4 oz) agua tónica",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con un gajo de limón.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"gin-and-tonic",
+        "why":"La ginebra aporta los botánicos."
+      },
+      {
+        "id":"vodka-collins",
+        "why":"Limón amarillo y soda en lugar de tónica. Más suave."
+      }
+    ]
   },
   {
     "id":"kamikaze",
     "cocktail":"Kamikaze",
+    "hook":"Vodka, triple sec y limón en partes iguales. Un shot frío y filoso que se acaba rápido.",
     "recipe1":"30 ml (1 oz) vodka, 30 ml (1 oz) triple sec, 30 ml (1 oz) jugo de limón",
     "recipe2":"Agita con hielo y cuela en un vaso de shot frío o sirve en una copa coupe.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"cosmopolitan",
+        "why":"Suma arándano y bébelo despacio."
+      },
+      {
+        "id":"margarita",
+        "why":"Tequila en lugar de vodka, con sal."
+      }
+    ]
   },
   {
     "id":"harvey-wallbanger",
     "cocktail":"Harvey Wallbanger",
+    "hook":"Un Screwdriver con un toque de Galliano encima. Naranja, vainilla y un poco de actitud setentera.",
     "recipe1":"45 ml (1.5 oz) vodka, 90 ml (3 oz) jugo de naranja, 15 ml (0.5 oz) Galliano",
     "recipe2":"Prepara vodka y jugo sobre hielo en un vaso highball, vierte con cuidado el Galliano encima y decora con una rodaja de naranja.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"screwdriver",
+        "why":"El mismo trago, sin el Galliano."
+      },
+      {
+        "id":"golden-cadillac",
+        "why":"Galliano otra vez, ahora con chocolate y crema."
+      }
+    ]
   },
   {
     "id":"blue-lagoon",
     "cocktail":"Blue Lagoon",
+    "hook":"Vodka, blue curaçao y limonada. Azul eléctrico, dulce y sin intención de ser sutil.",
     "recipe1":"45 ml (1.5 oz) vodka, 30 ml (1 oz) blue curaçao, 120 ml (4 oz) limonada",
     "recipe2":"Agita o prepara en un vaso highball sobre hielo y decora con una rodaja de limón amarillo o cereza.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"lemon-drop-martini",
+        "why":"Limón amarillo y azúcar, servido en copa."
+      },
+      {
+        "id":"midori-sour",
+        "why":"Verde brillante en lugar de azul. Melón y limón amarillo."
+      }
+    ]
   },
   {
     "id":"chi-chi",
     "cocktail":"Chi Chi",
+    "hook":"Una Piña Colada hecha con vodka. Piña y coco, licuados y bien fríos.",
     "recipe1":"45 ml (1.5 oz) vodka, 30 ml (1 oz) crema de coco, 60 ml (2 oz) jugo de piña",
     "recipe2":"Licúa con hielo picado y sirve en un vaso hurricane o highball, decora con piña y cereza.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"pina-colada",
+        "why":"La original, con ron."
+      },
+      {
+        "id":"bay-breeze",
+        "why":"Piña y arándano. Más ligero, sin licuadora."
+      }
+    ]
   },
   {
     "id":"godmother",
     "cocktail":"Godmother",
+    "hook":"Vodka y amaretto sobre hielo. Almendra y mazapán, dulce y sin complicaciones.",
     "recipe1":"45 ml (1.5 oz) vodka, 15 ml (0.5 oz) amaretto",
     "recipe2":"Prepara en un vaso rocks con hielo y revuelve suavemente.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"godfather",
+        "why":"Whisky escocés en lugar de vodka. Más ahumado."
+      },
+      {
+        "id":"french-connection",
+        "why":"Cognac y amaretto. El más rico de los tres."
+      }
+    ]
   },
   {
     "id":"gin-and-tonic",
     "cocktail":"Gin & Tonic",
+    "hook":"Ginebra, agua tónica y limón sobre hielo. Amargo, botánico y la razón por la que la gente se enamora de la ginebra.",
     "recipe1":"60 ml (2 oz) ginebra, 120 ml (4 oz) agua tónica",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con un gajo de limón o pepino.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gin-rickey",
+        "why":"Soda y limón en lugar de tónica. Totalmente seco."
+      },
+      {
+        "id":"tom-collins",
+        "why":"Limón amarillo, azúcar y soda. Más suave y más dulce."
+      }
+    ]
   },
   {
     "id":"tom-collins",
     "cocktail":"Tom Collins",
+    "hook":"Ginebra, limón amarillo, azúcar y soda en vaso largo. Limonada con burbujas y el carácter de la ginebra.",
     "recipe1":"60 ml (2 oz) ginebra, 30 ml (1 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, completar con soda",
     "recipe2":"Agita ginebra, jugo de limón amarillo y jarabe con hielo, cuela en un vaso Collins sobre hielo, y completa con soda y limón amarillo.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gin-fizz",
+        "why":"Más corto y sin hielo. Más intenso."
+      },
+      {
+        "id":"french-75",
+        "why":"Champagne en lugar de soda."
+      }
+    ]
   },
   {
     "id":"negroni",
@@ -203,16 +434,38 @@
   {
     "id":"dry-martini",
     "cocktail":"Dry Martini",
+    "hook":"Ginebra y vermut seco, revueltos hasta quedar helados. La vara con la que se miden todos los demás cócteles.",
     "recipe1":"75 ml (2.5 oz) ginebra, 15 ml (0.5 oz) vermut seco",
     "recipe2":"Revuelve con hielo, cuela en una copa martini fría, y decora con una aceituna o twist de limón amarillo.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"vodka-martini",
+        "why":"Vodka en lugar de ginebra. Más limpio y más callado."
+      },
+      {
+        "id":"gimlet",
+        "why":"Ginebra con limón. Más filoso y un poco dulce."
+      }
+    ]
   },
   {
     "id":"aviation",
     "cocktail":"Aviation",
+    "hook":"Ginebra, marrasquino, limón amarillo y un toque de violeta. Pálido, floral y de otra época.",
     "recipe1":"60 ml (2 oz) ginebra, 15 ml (0.5 oz) licor de marrasquino, 7.5 ml (0.25 oz) crème de violette, 22.5 ml (0.75 oz) jugo de limón amarillo",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con una cereza.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"last-word",
+        "why":"Marrasquino otra vez, con Chartreuse y limón."
+      },
+      {
+        "id":"white-lady",
+        "why":"Ginebra, licor de naranja y limón amarillo. Sin flores."
+      }
+    ]
   },
   {
     "id":"french-75",
@@ -235,9 +488,20 @@
   {
     "id":"bees-knees",
     "cocktail":"Bee's Knees",
+    "hook":"Ginebra, limón amarillo y miel. Suave, floral y la prueba de que tres ingredientes bastan.",
     "recipe1":"60 ml (2 oz) ginebra, 22.5 ml (0.75 oz) jugo de limón amarillo, 22.5 ml (0.75 oz) jarabe de miel",
     "recipe2":"Agita con hielo, cuela en una copa coupe fría, y decora con un twist de limón amarillo.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gold-rush",
+        "why":"Bourbon en lugar de ginebra. Más rico."
+      },
+      {
+        "id":"french-75",
+        "why":"Ginebra y limón amarillo, coronados con Champagne."
+      }
+    ]
   },
   {
     "id":"last-word",
@@ -260,86 +524,218 @@
   {
     "id":"clover-club",
     "cocktail":"Clover Club",
+    "hook":"Ginebra, frambuesa y limón amarillo bajo una espuma sedosa. Rosado, ácido y más suave de lo que parece.",
     "recipe1":"45 ml (1.5 oz) ginebra, 15 ml (0.5 oz) jarabe de frambuesa, 22.5 ml (0.75 oz) jugo de limón amarillo, 1 clara de huevo",
     "recipe2":"Agita en seco, luego agita con hielo, cuela en una copa coupe, y sirve.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"pink-lady",
+        "why":"Brandy de manzana y granadina en lugar de frambuesa. Más fuerte."
+      },
+      {
+        "id":"white-lady",
+        "why":"Sin frambuesa. Más seco y puro cítrico."
+      }
+    ]
   },
   {
     "id":"gimlet",
     "cocktail":"Gimlet",
+    "hook":"Ginebra y limón, con el azúcar justo. Filoso, frío y vigorizante.",
     "recipe1":"60 ml (2 oz) ginebra, 30 ml (1 oz) jugo de limón, 22.5 ml (0.75 oz) jarabe simple",
     "recipe2":"Agita con hielo y cuela en una copa coupe, decora con una rodaja de limón.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"southside",
+        "why":"El mismo trago, con menta fresca."
+      },
+      {
+        "id":"daiquiri",
+        "why":"Ron en lugar de ginebra. Más redondo."
+      }
+    ]
   },
   {
     "id":"southside",
     "cocktail":"Southside",
+    "hook":"Un Gimlet con menta fresca. Fresco, limpio y peligrosamente fácil.",
     "recipe1":"60 ml (2 oz) ginebra, 30 ml (1 oz) jugo de limón, 22.5 ml (0.75 oz) jarabe simple, 6 a 8 hojas de menta",
     "recipe2":"Agita con hielo y cuela finamente en una copa coupe, decora con menta.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"mojito",
+        "why":"Ron, menta y limón, largo y con soda."
+      },
+      {
+        "id":"basil-smash",
+        "why":"Albahaca en lugar de menta. Más herbal."
+      }
+    ]
   },
   {
     "id":"gin-fizz",
     "cocktail":"Gin Fizz",
+    "hook":"Ginebra, limón amarillo y azúcar con un toque de soda, sin hielo. Corto, burbujeante y brillante.",
     "recipe1":"60 ml (2 oz) ginebra, 30 ml (1 oz) jugo de limón amarillo, 22.5 ml (0.75 oz) jarabe simple, completar con soda",
     "recipe2":"Agita con hielo, cuela en un vaso highball frío sin hielo, y completa con soda.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"tom-collins",
+        "why":"Más largo y con hielo. Para beber despacio."
+      },
+      {
+        "id":"ramos-gin-fizz",
+        "why":"Crema, clara de huevo y flor de naranjo. La versión de lujo."
+      }
+    ]
   },
   {
     "id":"pink-lady",
     "cocktail":"Pink Lady",
+    "hook":"Ginebra, brandy de manzana, granadina y una espuma sedosa. Parece delicado, pero pega fuerte.",
     "recipe1":"45 ml (1.5 oz) ginebra, 15 ml (0.5 oz) brandy de manzana, 15 ml (0.5 oz) jugo de limón amarillo, 7.5 ml (0.25 oz) granadina, 1 clara de huevo",
     "recipe2":"Agita en seco, luego agita con hielo, cuela en una copa coupe, y sirve.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"clover-club",
+        "why":"Frambuesa en lugar de granadina. Más ácido."
+      },
+      {
+        "id":"white-lady",
+        "why":"Sin rosa y sin manzana. Ginebra, naranja y limón amarillo."
+      }
+    ]
   },
   {
     "id":"white-lady",
     "cocktail":"White Lady",
+    "hook":"Ginebra, triple sec y limón amarillo. Fresco, cítrico y la respuesta de la ginebra al Sidecar.",
     "recipe1":"45 ml (1.5 oz) ginebra, 22.5 ml (0.75 oz) triple sec, 22.5 ml (0.75 oz) jugo de limón amarillo",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con un twist de limón amarillo.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Cognac en lugar de ginebra. Más cálido."
+      },
+      {
+        "id":"corpse-reviver-2",
+        "why":"Suma Lillet y un toque de absenta."
+      }
+    ]
   },
   {
     "id":"corpse-reviver-2",
     "cocktail":"Corpse Reviver #2",
+    "hook":"Ginebra, licor de naranja, Lillet y limón amarillo, con un toque de absenta. Brillante, fresco y hecho para despertarte.",
     "recipe1":"22.5 ml (0.75 oz) ginebra, 22.5 ml (0.75 oz) licor de naranja, 22.5 ml (0.75 oz) Lillet Blanc, 22.5 ml (0.75 oz) jugo de limón amarillo, 1 golpe de absenta",
     "recipe2":"Agita con hielo, cuela en una copa coupe enjuagada con absenta, y sirve de inmediato.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"last-word",
+        "why":"Partes iguales otra vez, con Chartreuse. Más audaz."
+      },
+      {
+        "id":"white-lady",
+        "why":"Más simple: ginebra, naranja y limón amarillo."
+      }
+    ]
   },
   {
     "id":"bramble",
     "cocktail":"Bramble",
+    "hook":"Ginebra y limón amarillo sobre hielo picado, con licor de mora que se va filtrando. Ácido, frutal y bonito de ver.",
     "recipe1":"60 ml (2 oz) ginebra, 22.5 ml (0.75 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, 15 ml (0.5 oz) crème de mûre",
     "recipe2":"Agita todo excepto el licor, cuela en un vaso rocks con hielo picado, y vierte con cuidado la crème de mûre encima.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"clover-club",
+        "why":"Frambuesa en lugar de mora, servido en copa."
+      },
+      {
+        "id":"gin-fizz",
+        "why":"Sin frutos rojos. Solo ginebra, limón amarillo y burbujas."
+      }
+    ]
   },
   {
     "id":"ramos-gin-fizz",
     "cocktail":"Ramos Gin Fizz",
+    "hook":"Ginebra, cítricos, crema y agua de flor de naranjo, agitados hasta volverse una nube. Ligero como el aire, y vale la espera.",
     "recipe1":"60 ml (2 oz) ginebra, 30 ml (1 oz) crema para batir, 15 ml (0.5 oz) jugo de limón amarillo, 15 ml (0.5 oz) jugo de limón, 22.5 ml (0.75 oz) jarabe simple, 1 clara de huevo, 2 gotas de agua de flor de naranjo, completar con soda",
     "recipe2":"Agita en seco, luego agita con hielo, cuela en un vaso Collins, y completa con soda.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gin-fizz",
+        "why":"La versión simple. Sin crema y sin espera."
+      },
+      {
+        "id":"clover-club",
+        "why":"Espuma de clara de huevo, con frambuesa."
+      }
+    ]
   },
   {
     "id":"gin-rickey",
     "cocktail":"Gin Rickey",
+    "hook":"Ginebra, limón y soda, sin nada de azúcar. Seco, ácido y tan refrescante como puede ser un trago.",
     "recipe1":"60 ml (2 oz) ginebra, 15 ml (0.5 oz) jugo de limón, completar con soda",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con un gajo de limón.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gin-and-tonic",
+        "why":"La tónica suma un toque amargo y dulce."
+      },
+      {
+        "id":"tom-collins",
+        "why":"Limón amarillo y azúcar. Más amable."
+      }
+    ]
   },
   {
     "id":"london-mule",
     "cocktail":"London Mule",
+    "hook":"Un Moscow Mule hecho con ginebra. Picor de jengibre, limón y un toque botánico.",
     "recipe1":"60 ml (2 oz) ginebra, 15 ml (0.5 oz) jugo de limón, 120 a 180 ml (4 a 6 oz) cerveza de jengibre",
     "recipe2":"Prepara sobre hielo en una taza de cobre o vaso highball y decora con limón y menta.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"moscow-mule",
+        "why":"El original, con vodka."
+      },
+      {
+        "id":"gin-and-tonic",
+        "why":"Tónica en lugar de cerveza de jengibre. Más seco."
+      }
+    ]
   },
   {
     "id":"basil-smash",
     "cocktail":"Basil Smash",
+    "hook":"Ginebra, limón amarillo y un puñado de albahaca fresca. Verde brillante, herbal y lleno de vida.",
     "recipe1":"60 ml (2 oz) ginebra, 30 ml (1 oz) jugo de limón amarillo, 22.5 ml (0.75 oz) jarabe simple, un puñado de hojas de albahaca",
     "recipe2":"Machaca la albahaca con limón amarillo y jarabe, añade ginebra, agita con hielo, cuela en un vaso rocks con hielo, y decora con albahaca.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"southside",
+        "why":"Menta en lugar de albahaca, servido en copa."
+      },
+      {
+        "id":"whiskey-smash",
+        "why":"Bourbon, menta y limón amarillo."
+      }
+    ]
   },
   {
     "id":"daiquiri",
@@ -362,9 +758,20 @@
   {
     "id":"mojito",
     "cocktail":"Mojito",
+    "hook":"Ron, menta, limón y soda sobre hielo picado. La respuesta de La Habana a una tarde calurosa.",
     "recipe1":"60 ml (2 oz) ron blanco, 30 ml (1 oz) jugo de limón, 22.5 ml (0.75 oz) jarabe simple, 6 a 8 hojas de menta, soda",
     "recipe2":"Machaca suavemente la menta con el jugo de limón y el jarabe en un vaso highball, añade el ron y hielo picado, revuelve, completa con soda y decora con una ramita de menta.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"southside",
+        "why":"Ginebra en lugar de ron, servido en copa."
+      },
+      {
+        "id":"tequila-mojito",
+        "why":"La misma preparación, con tequila."
+      }
+    ]
   },
   {
     "id":"mai-tai",
@@ -387,121 +794,308 @@
   {
     "id":"pina-colada",
     "cocktail":"Piña Colada",
+    "hook":"Ron, coco y piña, licuados hasta quedar cremosos. Unas vacaciones que se pueden pedir.",
     "recipe1":"60 ml (2 oz) ron blanco, 30 ml (1 oz) crema de coco, 30 ml (1 oz) crema para batir, 90 ml (3 oz) jugo de piña",
     "recipe2":"Licúa con hielo picado, sirve en un vaso hurricane, y decora con piña y cereza.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"chi-chi",
+        "why":"El mismo trago, hecho con vodka."
+      },
+      {
+        "id":"frozen-daiquiri",
+        "why":"Ron y limón licuados. Ácido en vez de cremoso."
+      }
+    ]
   },
   {
     "id":"cuba-libre",
     "cocktail":"Cuba Libre",
+    "hook":"Ron, cola y un chorrito de limón. El limón hace toda la diferencia.",
     "recipe1":"60 ml (2 oz) ron claro, 120 ml (4 oz) cola, 15 ml (0.5 oz) jugo de limón",
     "recipe2":"Prepara sobre hielo en un vaso highball, revuelve y decora con un gajo de limón.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"batanga",
+        "why":"Tequila y cola con borde de sal."
+      },
+      {
+        "id":"dark-n-stormy",
+        "why":"Cerveza de jengibre en lugar de cola. Más picante."
+      }
+    ]
   },
   {
     "id":"dark-n-stormy",
     "cocktail":"Dark 'n' Stormy",
+    "hook":"Ron oscuro sobre cerveza de jengibre, con limón. Especiado, intenso y un poco dramático.",
     "recipe1":"60 ml (2 oz) ron oscuro, 120 ml (4 oz) cerveza de jengibre, 15 ml (0.5 oz) jugo de limón",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con limón.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"moscow-mule",
+        "why":"Vodka en lugar de ron. Más ligero y limpio."
+      },
+      {
+        "id":"cuba-libre",
+        "why":"Cola en lugar de cerveza de jengibre."
+      }
+    ]
   },
   {
     "id":"rum-punch",
     "cocktail":"Rum Punch",
+    "hook":"Dos rones, naranja, piña y limón. Frutal, fuerte y hecho para compartir.",
     "recipe1":"45 ml (1.5 oz) ron oscuro, 45 ml (1.5 oz) ron claro, 30 ml (1 oz) jugo de naranja, 30 ml (1 oz) jugo de piña, 15 ml (0.5 oz) jugo de limón, 7.5 ml (0.25 oz) granadina",
     "recipe2":"Agita con hielo, cuela en un vaso hurricane con hielo, y decora con una rodaja de naranja y cereza.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"planters-punch",
+        "why":"Ron oscuro, limón y amargo. Más seco."
+      },
+      {
+        "id":"mai-tai",
+        "why":"Ron añejo, limón y almendra. Más serio."
+      }
+    ]
   },
   {
     "id":"hemingway-daiquiri",
     "cocktail":"Hemingway Daiquiri",
+    "hook":"Ron, limón, toronja y marrasquino. Un Daiquiri más seco y filoso, con fama literaria.",
     "recipe1":"60 ml (2 oz) ron blanco, 22.5 ml (0.75 oz) jugo de toronja, 15 ml (0.5 oz) jugo de limón, 15 ml (0.5 oz) licor de marrasquino",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con limón.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"El original. Solo ron, limón y azúcar."
+      },
+      {
+        "id":"last-word",
+        "why":"Ginebra, marrasquino y Chartreuse. Más audaz."
+      }
+    ]
   },
   {
     "id":"rum-sour",
     "cocktail":"Rum Sour",
+    "hook":"Ron añejo, limón amarillo y un poco de azúcar. Más redondo y cálido que un Daiquiri.",
     "recipe1":"60 ml (2 oz) ron añejo, 22.5 ml (0.75 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, clara de huevo opcional",
     "recipe2":"Agita (en seco primero si usas clara de huevo), cuela en una copa coupe, y decora con un twist de limón amarillo.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"Ron blanco y limón. Más ligero y filoso."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"Bourbon en lugar de ron."
+      }
+    ]
   },
   {
     "id":"planters-punch",
     "cocktail":"Planter's Punch",
+    "hook":"Ron oscuro, limón, azúcar y amargo. Jamaica en vaso largo, y más fuerte de lo que sabe.",
     "recipe1":"60 ml (2 oz) ron oscuro, 30 ml (1 oz) jugo de limón, 15 ml (0.5 oz) jarabe simple, 2 golpes de amargo de Angostura",
     "recipe2":"Agita con hielo, cuela en un vaso highball, y decora con una rodaja de naranja y cereza.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"rum-punch",
+        "why":"Más jugo, más fruta, más relajado."
+      },
+      {
+        "id":"jungle-bird",
+        "why":"Ron y piña con el amargo del Campari."
+      }
+    ]
   },
   {
     "id":"jungle-bird",
     "cocktail":"Jungle Bird",
+    "hook":"Ron oscuro, piña, limón y Campari. Tropical al inicio, amargo al final.",
     "recipe1":"45 ml (1.5 oz) ron oscuro, 22.5 ml (0.75 oz) Campari, 15 ml (0.5 oz) jugo de limón, 15 ml (0.5 oz) jarabe simple, 45 ml (1.5 oz) jugo de piña",
     "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo, y decora con piña o limón.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"kingston-negroni",
+        "why":"Ron y Campari, revueltos. Sin fruta."
+      },
+      {
+        "id":"mai-tai",
+        "why":"Sin amargor. Ron, limón y almendra."
+      }
+    ]
   },
   {
     "id":"zombie",
     "cocktail":"Zombie",
+    "hook":"Tres rones, cítricos, canela y especias. Sabe a ponche de frutas y pega como su nombre.",
     "recipe1":"30 ml (1 oz) ron claro, 30 ml (1 oz) ron oscuro, 30 ml (1 oz) ron de alta graduación, 15 ml (0.5 oz) jugo de limón, 15 ml (0.5 oz) jugo de toronja, 15 ml (0.5 oz) jarabe de canela, 15 ml (0.5 oz) falernum, 7.5 ml (0.25 oz) granadina, 1 golpe de amargo de Angostura",
     "recipe2":"Agita con hielo, cuela en un vaso tiki o hurricane, y decora con menta y cereza.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"navy-grog",
+        "why":"Tres rones otra vez, con miel y toronja."
+      },
+      {
+        "id":"mai-tai",
+        "why":"Menos rones, líneas más limpias."
+      }
+    ]
   },
   {
     "id":"scorpion",
     "cocktail":"Scorpion",
+    "hook":"Ron, brandy, cítricos y almendra. Un clásico tiki suave, con sabor a nuez y traicionero.",
     "recipe1":"30 ml (1 oz) ron claro, 30 ml (1 oz) brandy, 22.5 ml (0.75 oz) jugo de limón, 15 ml (0.5 oz) jugo de naranja, 15 ml (0.5 oz) orgeat",
     "recipe2":"Agita con hielo, cuela en un vaso tiki o vaso rocks con hielo, y decora con naranja y cereza.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"mai-tai",
+        "why":"Puro ron, con la misma nota de almendra."
+      },
+      {
+        "id":"between-the-sheets",
+        "why":"Ron y Cognac otra vez, servidos en copa."
+      }
+    ]
   },
   {
     "id":"navy-grog",
     "cocktail":"Navy Grog",
+    "hook":"Tres rones, limón, toronja y miel. Fuerte, ácido y más suave de lo que debería ser.",
     "recipe1":"30 ml (1 oz) ron blanco, 30 ml (1 oz) ron oscuro, 30 ml (1 oz) ron demerara, 22.5 ml (0.75 oz) jugo de limón, 22.5 ml (0.75 oz) jugo de toronja, 15 ml (0.5 oz) jarabe de miel",
     "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo picado, y decora con menta.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"zombie",
+        "why":"Más especias, los mismos tres rones."
+      },
+      {
+        "id":"hemingway-daiquiri",
+        "why":"Un solo ron, con el mismo limón y toronja."
+      }
+    ]
   },
   {
     "id":"el-presidente",
     "cocktail":"El Presidente",
+    "hook":"Ron blanco, vermut y un toque de naranja, revueltos. La elegancia de La Habana en una copa.",
     "recipe1":"45 ml (1.5 oz) ron blanco, 22.5 ml (0.75 oz) vermut seco, 7.5 ml (0.25 oz) curaçao de naranja, 1 golpe de granadina",
     "recipe2":"Revuelve con hielo, cuela en una copa coupe, y decora con un twist de naranja.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"manhattan",
+        "why":"Whiskey rye y vermut dulce. Más oscuro."
+      },
+      {
+        "id":"kingston-negroni",
+        "why":"Ron revuelto con Campari. Amargo."
+      }
+    ]
   },
   {
     "id":"ti-punch",
     "cocktail":"Ti' Punch",
+    "hook":"Rhum agricole, jarabe de caña y una rodaja de limón. Herbáceo, fuerte y orgullosamente sin adornos.",
     "recipe1":"60 ml (2 oz) rhum agricole, 7.5 ml (0.25 oz) jarabe de caña, rodaja de limón",
     "recipe2":"Exprime la rodaja de limón en un vaso rocks, añade el jarabe de caña y el rhum agricole, y revuelve. Tradicionalmente se sirve sin hielo.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"Las mismas tres ideas, agitadas y suavizadas."
+      },
+      {
+        "id":"old-fashioned",
+        "why":"Destilado, azúcar y poco más. A la manera del whiskey."
+      }
+    ]
   },
   {
     "id":"hot-buttered-rum",
     "cocktail":"Hot Buttered Rum",
+    "hook":"Ron oscuro, mantequilla especiada y agua caliente. Una chimenea en una taza.",
     "recipe1":"60 ml (2 oz) ron oscuro, 1 cucharada de mantequilla especiada, 120 ml (4 oz) agua caliente",
     "recipe2":"Prepara en una taza, revuelve para disolver la mantequilla, y decora con una rama de canela.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"irish-coffee",
+        "why":"Café caliente, whiskey irlandés y crema."
+      },
+      {
+        "id":"dark-n-stormy",
+        "why":"El mismo ron y las mismas especias, pero frío."
+      }
+    ]
   },
   {
     "id":"frozen-daiquiri",
     "cocktail":"Frozen Daiquiri",
+    "hook":"Ron, limón y azúcar licuados con hielo. Un Daiquiri convertido en raspado para adultos.",
     "recipe1":"60 ml (2 oz) ron blanco, 30 ml (1 oz) jugo de limón, 22.5 ml (0.75 oz) jarabe simple, 1 taza de hielo picado",
     "recipe2":"Licúa todos los ingredientes hasta obtener una mezcla suave y sirve en una copa coupe o vaso especial.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"El mismo trago, agitado. Más filoso."
+      },
+      {
+        "id":"pina-colada",
+        "why":"Licuada con coco y piña."
+      }
+    ]
   },
   {
     "id":"kingston-negroni",
     "cocktail":"Kingston Negroni",
+    "hook":"Un Negroni hecho con ron jamaiquino. Amargo, dulce y con mucho carácter.",
     "recipe1":"30 ml (1 oz) ron jamaiquino, 30 ml (1 oz) Campari, 30 ml (1 oz) vermut dulce",
     "recipe2":"Revuelve con hielo, cuela en un vaso rocks sobre hielo, y decora con cáscara de naranja.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"El original, con ginebra."
+      },
+      {
+        "id":"jungle-bird",
+        "why":"Ron y Campari con piña. Más ligero."
+      }
+    ]
   },
   {
     "id":"bacardi-cocktail",
     "cocktail":"Bacardi Cocktail",
+    "hook":"Un Daiquiri teñido de rosa con granadina. Ácido, apenas dulce y un favorito de los años treinta.",
     "recipe1":"45 ml (1.5 oz) ron Bacardi, 22.5 ml (0.75 oz) jugo de limón, 15 ml (0.5 oz) granadina",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con limón.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"Sin granadina. Más limpio y filoso."
+      },
+      {
+        "id":"hemingway-daiquiri",
+        "why":"Toronja y marrasquino en lugar de granadina."
+      }
+    ]
   },
   {
     "id":"margarita",

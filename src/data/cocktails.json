@@ -20,16 +20,38 @@
   {
     "id":"cosmopolitan",
     "cocktail":"Cosmopolitan",
+    "hook":"Citrus vodka, cranberry, and lime, tart and blush pink. Sharper than its reputation.",
     "recipe1":"1.5 oz citrus vodka, 0.5 oz triple sec, 0.5 oz lime juice, 1 oz cranberry juice",
     "recipe2":"Shake all ingredients with ice, strain into a chilled coupe, and garnish with a lime wheel or orange twist.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"lemon-drop-martini",
+        "why":"Sweeter and all lemon, with a sugared rim."
+      },
+      {
+        "id":"kamikaze",
+        "why":"The same idea without the cranberry."
+      }
+    ]
   },
   {
     "id":"bloody-mary",
     "cocktail":"Bloody Mary",
+    "hook":"Tomato, spice, and a backbone of vodka. Brunch in a glass, and the one drink you can eat.",
     "recipe1":"2 oz vodka, 4 oz tomato juice, 0.5 oz lemon juice, 2 dashes Worcestershire sauce, 2 dashes hot sauce, pinch of salt and pepper",
     "recipe2":"Build in a pint glass with ice, stir gently, and garnish with celery, lemon, or pickles.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"bloody-maria",
+        "why":"Tequila in place of vodka. Earthier."
+      },
+      {
+        "id":"salty-dog",
+        "why":"Grapefruit and a salted rim. Lighter and brighter."
+      }
+    ]
   },
   {
     "id":"espresso-martini",
@@ -52,135 +74,344 @@
   {
     "id":"white-russian",
     "cocktail":"White Russian",
+    "hook":"Vodka, coffee liqueur, and cream over ice. Dessert that happens to be a drink.",
     "recipe1":"2 oz vodka, 1 oz coffee liqueur, 1 oz heavy cream or milk",
     "recipe2":"Build over ice in a rocks glass and stir gently.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"black-russian",
+        "why":"Drop the cream. Darker and stronger."
+      },
+      {
+        "id":"mudslide",
+        "why":"Irish cream in place of cream. Even richer."
+      }
+    ]
   },
   {
     "id":"vodka-martini",
     "cocktail":"Vodka Martini",
+    "hook":"Ice-cold vodka and a little dry vermouth. Clean, strong, and all about the chill.",
     "recipe1":"2.5 oz vodka, 0.5 oz dry vermouth",
     "recipe2":"Stir or shake with ice, strain into a chilled martini glass, and garnish with a twist or olive.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"dry-martini",
+        "why":"Gin in place of vodka. More flavor in the glass."
+      },
+      {
+        "id":"lemon-drop-martini",
+        "why":"Same glass, sweet and sour instead of dry."
+      }
+    ]
   },
   {
     "id":"screwdriver",
     "cocktail":"Screwdriver",
+    "hook":"Vodka and orange juice, nothing else. The simplest drink on the list, and it knows it.",
     "recipe1":"2 oz vodka, 4 oz orange juice",
     "recipe2":"Build over ice in a highball glass, stir, and garnish with an orange slice.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"harvey-wallbanger",
+        "why":"Add a float of Galliano. Vanilla and herbs."
+      },
+      {
+        "id":"tequila-sunrise",
+        "why":"Tequila, orange juice, and a red sunrise of grenadine."
+      }
+    ]
   },
   {
     "id":"sex-on-the-beach",
     "cocktail":"Sex on the Beach",
+    "hook":"Peach, cranberry, and orange over vodka. Sweet, fruity, and built for vacation.",
     "recipe1":"1.5 oz vodka, 0.5 oz peach schnapps, 1.5 oz cranberry juice, 1.5 oz orange juice",
     "recipe2":"Shake ingredients with ice and strain into a highball glass over fresh ice, garnished with an orange wedge or cherry.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"bay-breeze",
+        "why":"Cranberry and pineapple. Fewer parts, same mood."
+      },
+      {
+        "id":"rum-punch",
+        "why":"Rum and fruit juice. The same beach, stronger."
+      }
+    ]
   },
   {
     "id":"cape-codder",
     "cocktail":"Cape Codder",
+    "hook":"Vodka and cranberry over ice with a squeeze of lime. Tart, cold, and impossible to get wrong.",
     "recipe1":"2 oz vodka, 4 oz cranberry juice",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"sea-breeze",
+        "why":"Add grapefruit. Drier and more bitter."
+      },
+      {
+        "id":"cosmopolitan",
+        "why":"The same flavors, shaken and served up."
+      }
+    ]
   },
   {
     "id":"vodka-collins",
     "cocktail":"Vodka Collins",
+    "hook":"A Tom Collins made with vodka. Lemon, sugar, and soda, tall and easy.",
     "recipe1":"2 oz vodka, 1 oz lemon juice, 0.5 oz simple syrup, top with club soda",
     "recipe2":"Shake vodka, lemon juice, and syrup with ice, strain into a Collins glass over ice, and top with club soda and lemon.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"tom-collins",
+        "why":"The original, made with gin."
+      },
+      {
+        "id":"moscow-mule",
+        "why":"Ginger beer in place of soda. Spicier."
+      }
+    ]
   },
   {
     "id":"black-russian",
     "cocktail":"Black Russian",
+    "hook":"Vodka and coffee liqueur, stirred over ice. Two ingredients: dark, sweet, and strong.",
     "recipe1":"2 oz vodka, 1 oz coffee liqueur",
     "recipe2":"Build over ice in a rocks glass and stir gently.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"white-russian",
+        "why":"Add cream. Softer and richer."
+      },
+      {
+        "id":"espresso-martini",
+        "why":"Real espresso, shaken and served up."
+      }
+    ]
   },
   {
     "id":"bay-breeze",
     "cocktail":"Bay Breeze",
+    "hook":"Vodka with cranberry and pineapple. Tart meets tropical, and it goes down easy.",
     "recipe1":"2 oz vodka, 2 oz cranberry juice, 2 oz pineapple juice",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge or pineapple slice.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"sea-breeze",
+        "why":"Grapefruit in place of pineapple. Drier."
+      },
+      {
+        "id":"chi-chi",
+        "why":"Pineapple and coconut, blended. Fully tropical."
+      }
+    ]
   },
   {
     "id":"sea-breeze",
     "cocktail":"Sea Breeze",
+    "hook":"Vodka, cranberry, and grapefruit. Tart, a little bitter, and very refreshing.",
     "recipe1":"2 oz vodka, 3 oz cranberry juice, 1 oz grapefruit juice",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"salty-dog",
+        "why":"Just grapefruit and a salted rim."
+      },
+      {
+        "id":"cape-codder",
+        "why":"Cranberry only. Simpler and sweeter."
+      }
+    ]
   },
   {
     "id":"lemon-drop-martini",
     "cocktail":"Lemon Drop Martini",
+    "hook":"Vodka, lemon, and a sugared rim. Sweet, sour, and bright as the candy it is named for.",
     "recipe1":"2 oz vodka, 1 oz lemon juice, 0.5 oz triple sec, 0.5 oz simple syrup",
     "recipe2":"Shake with ice and strain into a chilled martini glass, garnish with a sugared rim and lemon twist.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"cosmopolitan",
+        "why":"Cranberry and lime. Tarter and pink."
+      },
+      {
+        "id":"white-lady",
+        "why":"The gin version. Drier and more serious."
+      }
+    ]
   },
   {
     "id":"salty-dog",
     "cocktail":"Salty Dog",
+    "hook":"Vodka and grapefruit with a salted rim. The salt makes the grapefruit taste sweeter.",
     "recipe1":"2 oz vodka, 4 oz grapefruit juice",
     "recipe2":"Shake or build in a highball glass with a salted rim and garnish with a grapefruit slice.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"paloma",
+        "why":"Tequila, grapefruit, and bubbles. The Mexican cousin."
+      },
+      {
+        "id":"sea-breeze",
+        "why":"Add cranberry and skip the salt."
+      }
+    ]
   },
   {
     "id":"vodka-tonic",
     "cocktail":"Vodka Tonic",
+    "hook":"Vodka, tonic, and lime. Crisp, bitter-edged, and as clean as a mixed drink gets.",
     "recipe1":"2 oz vodka, 4 oz tonic water",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"gin-and-tonic",
+        "why":"Gin brings the botanicals."
+      },
+      {
+        "id":"vodka-collins",
+        "why":"Lemon and soda in place of tonic. Softer."
+      }
+    ]
   },
   {
     "id":"kamikaze",
     "cocktail":"Kamikaze",
+    "hook":"Vodka, triple sec, and lime in equal parts. A sharp, cold shot that is over fast.",
     "recipe1":"1 oz vodka, 1 oz triple sec, 1 oz lime juice",
     "recipe2":"Shake with ice and strain into a chilled shot glass or serve in a coupe.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"cosmopolitan",
+        "why":"Add cranberry and sip it slowly."
+      },
+      {
+        "id":"margarita",
+        "why":"Tequila in place of vodka, with salt."
+      }
+    ]
   },
   {
     "id":"harvey-wallbanger",
     "cocktail":"Harvey Wallbanger",
+    "hook":"A Screwdriver with a float of Galliano. Orange, vanilla, and a little 1970s swagger.",
     "recipe1":"1.5 oz vodka, 3 oz orange juice, 0.5 oz Galliano",
     "recipe2":"Build vodka and juice over ice in a highball glass, float Galliano on top and garnish with an orange slice.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"screwdriver",
+        "why":"The same drink without the float."
+      },
+      {
+        "id":"golden-cadillac",
+        "why":"Galliano again, this time with chocolate and cream."
+      }
+    ]
   },
   {
     "id":"blue-lagoon",
     "cocktail":"Blue Lagoon",
+    "hook":"Vodka, blue cura\u00e7ao, and lemonade. Electric blue, sweet, and not here to be subtle.",
     "recipe1":"1.5 oz vodka, 1 oz blue cura\u00e7ao, 4 oz lemonade",
     "recipe2":"Shake or build in a highball glass over ice and garnish with a lemon wheel or cherry.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"lemon-drop-martini",
+        "why":"Lemon and sugar, served up."
+      },
+      {
+        "id":"midori-sour",
+        "why":"Bright green instead of blue. Melon and lemon."
+      }
+    ]
   },
   {
     "id":"chi-chi",
     "cocktail":"Chi Chi",
+    "hook":"A Pi\u00f1a Colada made with vodka. Pineapple and coconut, blended and cold.",
     "recipe1":"1.5 oz vodka, 1 oz cream of coconut, 2 oz pineapple juice",
     "recipe2":"Blend with crushed ice and serve in a hurricane or highball glass, garnish with pineapple and cherry.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"pina-colada",
+        "why":"The original, with rum."
+      },
+      {
+        "id":"bay-breeze",
+        "why":"Pineapple and cranberry. Lighter, no blender."
+      }
+    ]
   },
   {
     "id":"godmother",
     "cocktail":"Godmother",
+    "hook":"Vodka and amaretto over ice. Almond and marzipan, sweet and uncomplicated.",
     "recipe1":"1.5 oz vodka, 0.5 oz amaretto",
     "recipe2":"Build in a rocks glass with ice and stir gently.",
-    "baseSpirit":"Vodka"
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"godfather",
+        "why":"Scotch in place of vodka. Smokier."
+      },
+      {
+        "id":"french-connection",
+        "why":"Cognac and amaretto. The richest of the three."
+      }
+    ]
   },
   {
     "id":"gin-and-tonic",
     "cocktail":"Gin & Tonic",
+    "hook":"Gin, tonic, and lime over ice. Bitter, botanical, and the reason people fall for gin.",
     "recipe1":"2 oz gin, 4 oz tonic water",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge or cucumber.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gin-rickey",
+        "why":"Soda and lime in place of tonic. Bone dry."
+      },
+      {
+        "id":"tom-collins",
+        "why":"Lemon, sugar, and soda. Softer and sweeter."
+      }
+    ]
   },
   {
     "id":"tom-collins",
     "cocktail":"Tom Collins",
+    "hook":"Gin, lemon, sugar, and soda in a tall glass. Sparkling lemonade with a gin backbone.",
     "recipe1":"2 oz gin, 1 oz lemon juice, 0.5 oz simple syrup, top with club soda",
     "recipe2":"Shake gin, lemon juice, and syrup with ice, strain into a Collins glass over ice, and top with soda and lemon.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gin-fizz",
+        "why":"Shorter, with no ice. More intense."
+      },
+      {
+        "id":"french-75",
+        "why":"Champagne in place of soda."
+      }
+    ]
   },
   {
     "id":"negroni",
@@ -203,16 +434,38 @@
   {
     "id":"dry-martini",
     "cocktail":"Dry Martini",
+    "hook":"Gin and dry vermouth, stirred until ice cold. The standard every other cocktail is measured against.",
     "recipe1":"2.5 oz gin, 0.5 oz dry vermouth",
     "recipe2":"Stir with ice, strain into a chilled martini glass, and garnish with an olive or lemon twist.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"vodka-martini",
+        "why":"Vodka in place of gin. Cleaner and quieter."
+      },
+      {
+        "id":"gimlet",
+        "why":"Gin with lime. Sharper and a little sweet."
+      }
+    ]
   },
   {
     "id":"aviation",
     "cocktail":"Aviation",
+    "hook":"Gin, maraschino, lemon, and a touch of violet. Pale, floral, and from another era.",
     "recipe1":"2 oz gin, 0.5 oz maraschino liqueur, 0.25 oz cr\u00e8me de violette, 0.75 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with a cherry.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"last-word",
+        "why":"Maraschino again, with Chartreuse and lime."
+      },
+      {
+        "id":"white-lady",
+        "why":"Gin, orange liqueur, and lemon. No flowers."
+      }
+    ]
   },
   {
     "id":"french-75",
@@ -235,9 +488,20 @@
   {
     "id":"bees-knees",
     "cocktail":"Bee's Knees",
+    "hook":"Gin, lemon, and honey. Soft, floral, and proof that three ingredients are enough.",
     "recipe1":"2 oz gin, 0.75 oz lemon juice, 0.75 oz honey syrup",
     "recipe2":"Shake with ice, strain into a chilled coupe glass, and garnish with a lemon twist.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gold-rush",
+        "why":"Bourbon in place of gin. Richer."
+      },
+      {
+        "id":"french-75",
+        "why":"Gin and lemon topped with Champagne."
+      }
+    ]
   },
   {
     "id":"last-word",
@@ -260,86 +524,218 @@
   {
     "id":"clover-club",
     "cocktail":"Clover Club",
+    "hook":"Gin, raspberry, and lemon under a silky foam. Pink, tart, and smoother than it looks.",
     "recipe1":"1.5 oz gin, 0.5 oz raspberry syrup, 0.75 oz lemon juice, 1 egg white",
     "recipe2":"Dry shake, then shake with ice, strain into a coupe glass, and serve up.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"pink-lady",
+        "why":"Apple brandy and grenadine in place of raspberry. Stronger."
+      },
+      {
+        "id":"white-lady",
+        "why":"No raspberry. Drier and all citrus."
+      }
+    ]
   },
   {
     "id":"gimlet",
     "cocktail":"Gimlet",
+    "hook":"Gin and lime, with just enough sugar. Sharp, cold, and bracing.",
     "recipe1":"2 oz gin, 1 oz lime juice, 0.75 oz simple syrup",
     "recipe2":"Shake with ice and strain into a coupe, garnish with a lime wheel.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"southside",
+        "why":"The same drink with fresh mint."
+      },
+      {
+        "id":"daiquiri",
+        "why":"Rum in place of gin. Rounder."
+      }
+    ]
   },
   {
     "id":"southside",
     "cocktail":"Southside",
+    "hook":"A Gimlet with fresh mint. Crisp, cool, and dangerously easy.",
     "recipe1":"2 oz gin, 1 oz lime juice, 0.75 oz simple syrup, 6 to 8 mint leaves",
     "recipe2":"Shake with ice and fine strain into a coupe glass, garnish with mint.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"mojito",
+        "why":"Rum, mint, and lime, tall with soda."
+      },
+      {
+        "id":"basil-smash",
+        "why":"Basil in place of mint. More herbal."
+      }
+    ]
   },
   {
     "id":"gin-fizz",
     "cocktail":"Gin Fizz",
+    "hook":"Gin, lemon, and sugar with a splash of soda, no ice. Short, fizzy, and bright.",
     "recipe1":"2 oz gin, 1 oz lemon juice, 0.75 oz simple syrup, top with soda water",
     "recipe2":"Shake with ice, strain into a chilled highball glass with no ice, and top with soda water.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"tom-collins",
+        "why":"Taller, over ice. Slower to drink."
+      },
+      {
+        "id":"ramos-gin-fizz",
+        "why":"Cream, egg white, and orange flower. The luxury version."
+      }
+    ]
   },
   {
     "id":"pink-lady",
     "cocktail":"Pink Lady",
+    "hook":"Gin, apple brandy, grenadine, and a silky foam. Looks delicate, drinks strong.",
     "recipe1":"1.5 oz gin, 0.5 oz apple brandy, 0.5 oz lemon juice, 0.25 oz grenadine, 1 egg white",
     "recipe2":"Dry shake, then shake with ice, strain into a coupe glass, and serve up.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"clover-club",
+        "why":"Raspberry in place of grenadine. Tarter."
+      },
+      {
+        "id":"white-lady",
+        "why":"No pink, no apple. Gin, orange, and lemon."
+      }
+    ]
   },
   {
     "id":"white-lady",
     "cocktail":"White Lady",
+    "hook":"Gin, triple sec, and lemon. Crisp, citrus-bright, and the gin answer to the Sidecar.",
     "recipe1":"1.5 oz gin, 0.75 oz triple sec, 0.75 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with a lemon twist.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Cognac in place of gin. Warmer."
+      },
+      {
+        "id":"corpse-reviver-2",
+        "why":"Add Lillet and a trace of absinthe."
+      }
+    ]
   },
   {
     "id":"corpse-reviver-2",
     "cocktail":"Corpse Reviver #2",
+    "hook":"Gin, orange liqueur, Lillet, and lemon, with a trace of absinthe. Bright, crisp, and built to wake you up.",
     "recipe1":"0.75 oz gin, 0.75 oz orange liqueur, 0.75 oz Lillet Blanc, 0.75 oz lemon juice, dash absinthe",
     "recipe2":"Shake with ice, strain into a coupe glass rinsed with absinthe, and serve immediately.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"last-word",
+        "why":"Equal parts again, with Chartreuse. Bolder."
+      },
+      {
+        "id":"white-lady",
+        "why":"Simpler: gin, orange, and lemon."
+      }
+    ]
   },
   {
     "id":"bramble",
     "cocktail":"Bramble",
+    "hook":"Gin and lemon over crushed ice, with blackberry liqueur bleeding through. Tart, fruity, and pretty to watch.",
     "recipe1":"2 oz gin, 0.75 oz lemon juice, 0.5 oz simple syrup, 0.5 oz cr\u00e8me de m\u00fbre",
     "recipe2":"Shake all but liqueur, strain into a rocks glass with crushed ice, and float cr\u00e8me de m\u00fbre on top.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"clover-club",
+        "why":"Raspberry instead of blackberry, served up."
+      },
+      {
+        "id":"gin-fizz",
+        "why":"No berries. Just gin, lemon, and bubbles."
+      }
+    ]
   },
   {
     "id":"ramos-gin-fizz",
     "cocktail":"Ramos Gin Fizz",
+    "hook":"Gin, citrus, cream, and orange flower water, shaken to a cloud. Light as air and worth the wait.",
     "recipe1":"2 oz gin, 1 oz heavy cream, 0.5 oz lemon juice, 0.5 oz lime juice, 0.75 oz simple syrup, 1 egg white, 2 drops orange flower water, top with soda",
     "recipe2":"Dry shake, then shake with ice, strain into a Collins glass, and top with soda.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gin-fizz",
+        "why":"The simple version. No cream, no wait."
+      },
+      {
+        "id":"clover-club",
+        "why":"Egg white foam with raspberry."
+      }
+    ]
   },
   {
     "id":"gin-rickey",
     "cocktail":"Gin Rickey",
+    "hook":"Gin, lime, and soda with no sugar at all. Dry, tart, and as refreshing as a drink can be.",
     "recipe1":"2 oz gin, 0.5 oz lime juice, top with club soda",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"gin-and-tonic",
+        "why":"Tonic adds a bitter, sweet edge."
+      },
+      {
+        "id":"tom-collins",
+        "why":"Lemon and sugar. Friendlier."
+      }
+    ]
   },
   {
     "id":"london-mule",
     "cocktail":"London Mule",
+    "hook":"A Moscow Mule made with gin. Ginger heat, lime, and a botanical lift.",
     "recipe1":"2 oz gin, 0.5 oz lime juice, 4 to 6 oz ginger beer",
     "recipe2":"Build over ice in a copper mug or highball glass and garnish with lime and mint.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"moscow-mule",
+        "why":"The original, with vodka."
+      },
+      {
+        "id":"gin-and-tonic",
+        "why":"Tonic in place of ginger beer. Drier."
+      }
+    ]
   },
   {
     "id":"basil-smash",
     "cocktail":"Basil Smash",
+    "hook":"Gin, lemon, and a fistful of fresh basil. Bright green, herbal, and alive.",
     "recipe1":"2 oz gin, 1 oz lemon juice, 0.75 oz simple syrup, handful of basil leaves",
     "recipe2":"Muddle basil with lemon and syrup, add gin, shake with ice, strain into a rocks glass with ice, and garnish with basil.",
-    "baseSpirit":"Gin"
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"southside",
+        "why":"Mint in place of basil, served up."
+      },
+      {
+        "id":"whiskey-smash",
+        "why":"Bourbon, mint, and lemon."
+      }
+    ]
   },
   {
     "id":"daiquiri",
@@ -362,9 +758,20 @@
   {
     "id":"mojito",
     "cocktail":"Mojito",
+    "hook":"Rum, mint, lime, and soda over crushed ice. Havana's answer to a hot afternoon.",
     "recipe1":"2 oz white rum, 1 oz lime juice, 0.75 oz simple syrup, 6 to 8 mint leaves, soda water",
     "recipe2":"Gently muddle mint with lime juice and syrup in a highball glass, add rum and crushed ice, stir, top with soda water, and garnish with a mint sprig.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"southside",
+        "why":"Gin in place of rum, served up."
+      },
+      {
+        "id":"tequila-mojito",
+        "why":"The same build with tequila."
+      }
+    ]
   },
   {
     "id":"mai-tai",
@@ -387,121 +794,308 @@
   {
     "id":"pina-colada",
     "cocktail":"Pi\u00f1a Colada",
+    "hook":"Rum, coconut, and pineapple, blended until smooth. A vacation you can order.",
     "recipe1":"2 oz white rum, 1 oz cream of coconut, 1 oz heavy cream, 3 oz pineapple juice",
     "recipe2":"Blend with crushed ice, serve in a hurricane glass, and garnish with pineapple and cherry.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"chi-chi",
+        "why":"The same drink made with vodka."
+      },
+      {
+        "id":"frozen-daiquiri",
+        "why":"Blended rum and lime. Tart instead of creamy."
+      }
+    ]
   },
   {
     "id":"cuba-libre",
     "cocktail":"Cuba Libre",
+    "hook":"Rum, cola, and a squeeze of lime. The lime is the whole difference.",
     "recipe1":"2 oz light rum, 4 oz cola, 0.5 oz lime juice",
     "recipe2":"Build over ice in a highball glass, stir, and garnish with a lime wedge.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"batanga",
+        "why":"Tequila and cola with a salted rim."
+      },
+      {
+        "id":"dark-n-stormy",
+        "why":"Ginger beer in place of cola. Spicier."
+      }
+    ]
   },
   {
     "id":"dark-n-stormy",
     "cocktail":"Dark 'n' Stormy",
+    "hook":"Dark rum over ginger beer with lime. Spicy, rich, and a little moody.",
     "recipe1":"2 oz dark rum, 4 oz ginger beer, 0.5 oz lime juice",
     "recipe2":"Build over ice in a highball glass and garnish with lime.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"moscow-mule",
+        "why":"Vodka in place of rum. Lighter and cleaner."
+      },
+      {
+        "id":"cuba-libre",
+        "why":"Cola in place of ginger beer."
+      }
+    ]
   },
   {
     "id":"rum-punch",
     "cocktail":"Rum Punch",
+    "hook":"Two rums, orange, pineapple, and lime. Fruity, strong, and made for a crowd.",
     "recipe1":"1.5 oz dark rum, 1.5 oz light rum, 1 oz orange juice, 1 oz pineapple juice, 0.5 oz lime juice, 0.25 oz grenadine",
     "recipe2":"Shake with ice, strain into a hurricane glass with ice, and garnish with an orange slice and cherry.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"planters-punch",
+        "why":"Dark rum, lime, and bitters. Drier."
+      },
+      {
+        "id":"mai-tai",
+        "why":"Aged rum, lime, and almond. More serious."
+      }
+    ]
   },
   {
     "id":"hemingway-daiquiri",
     "cocktail":"Hemingway Daiquiri",
+    "hook":"Rum, lime, grapefruit, and maraschino. A drier, sharper Daiquiri with a literary reputation.",
     "recipe1":"2 oz white rum, 0.75 oz grapefruit juice, 0.5 oz lime juice, 0.5 oz maraschino liqueur",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with lime.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"The original. Just rum, lime, and sugar."
+      },
+      {
+        "id":"last-word",
+        "why":"Gin, maraschino, and Chartreuse. Bolder."
+      }
+    ]
   },
   {
     "id":"rum-sour",
     "cocktail":"Rum Sour",
+    "hook":"Aged rum, lemon, and a little sugar. Rounder and warmer than a Daiquiri.",
     "recipe1":"2 oz aged rum, 0.75 oz lemon juice, 0.5 oz simple syrup, optional egg white",
     "recipe2":"Shake (dry first if using egg white), strain into a coupe glass, and garnish with a lemon twist.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"White rum and lime. Lighter and sharper."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"Bourbon in place of rum."
+      }
+    ]
   },
   {
     "id":"planters-punch",
     "cocktail":"Planter's Punch",
+    "hook":"Dark rum, lime, sugar, and bitters. Jamaica in a tall glass, and stronger than it tastes.",
     "recipe1":"2 oz dark rum, 1 oz lime juice, 0.5 oz simple syrup, 2 dashes Angostura bitters",
     "recipe2":"Shake with ice, strain into a highball glass, and garnish with an orange slice and cherry.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"rum-punch",
+        "why":"More juice, more fruit, easier going."
+      },
+      {
+        "id":"jungle-bird",
+        "why":"Rum and pineapple with bitter Campari."
+      }
+    ]
   },
   {
     "id":"jungle-bird",
     "cocktail":"Jungle Bird",
+    "hook":"Dark rum, pineapple, lime, and Campari. Tropical up front, bitter at the finish.",
     "recipe1":"1.5 oz dark rum, 0.75 oz Campari, 0.5 oz lime juice, 0.5 oz simple syrup, 1.5 oz pineapple juice",
     "recipe2":"Shake with ice, strain into a rocks glass with ice, and garnish with pineapple or lime.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"kingston-negroni",
+        "why":"Rum and Campari, stirred. No fruit."
+      },
+      {
+        "id":"mai-tai",
+        "why":"No bitterness. Rum, lime, and almond."
+      }
+    ]
   },
   {
     "id":"zombie",
     "cocktail":"Zombie",
+    "hook":"Three rums, citrus, cinnamon, and spice. It tastes like fruit punch and hits like its name.",
     "recipe1":"1 oz light rum, 1 oz dark rum, 1 oz overproof rum, 0.5 oz lime juice, 0.5 oz grapefruit juice, 0.5 oz cinnamon syrup, 0.5 oz falernum, 0.25 oz grenadine, 1 dash Angostura bitters",
     "recipe2":"Shake with ice, strain into a tiki or hurricane glass, and garnish with mint and cherry.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"navy-grog",
+        "why":"Three rums again, with honey and grapefruit."
+      },
+      {
+        "id":"mai-tai",
+        "why":"Fewer rums, cleaner lines."
+      }
+    ]
   },
   {
     "id":"scorpion",
     "cocktail":"Scorpion",
+    "hook":"Rum, brandy, citrus, and almond. A tiki classic that is smooth, nutty, and sneaky.",
     "recipe1":"1 oz light rum, 1 oz brandy, 0.75 oz lime juice, 0.5 oz orange juice, 0.5 oz orgeat",
     "recipe2":"Shake with ice, strain into a tiki mug or rocks glass with ice, and garnish with orange and cherry.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"mai-tai",
+        "why":"All rum, with the same almond note."
+      },
+      {
+        "id":"between-the-sheets",
+        "why":"Rum and Cognac again, served up."
+      }
+    ]
   },
   {
     "id":"navy-grog",
     "cocktail":"Navy Grog",
+    "hook":"Three rums, lime, grapefruit, and honey. Strong, tart, and smoother than it has any right to be.",
     "recipe1":"1 oz white rum, 1 oz dark rum, 1 oz demerara rum, 0.75 oz lime juice, 0.75 oz grapefruit juice, 0.5 oz honey syrup",
     "recipe2":"Shake with ice, strain into a rocks glass with crushed ice, and garnish with mint.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"zombie",
+        "why":"More spice, same three rums."
+      },
+      {
+        "id":"hemingway-daiquiri",
+        "why":"One rum, with the same lime and grapefruit."
+      }
+    ]
   },
   {
     "id":"el-presidente",
     "cocktail":"El Presidente",
+    "hook":"White rum, vermouth, and a touch of orange, stirred. Havana elegance in a coupe.",
     "recipe1":"1.5 oz white rum, 0.75 oz dry vermouth, 0.25 oz orange cura\u00e7ao, 1 dash grenadine",
     "recipe2":"Stir with ice, strain into a coupe glass, and garnish with an orange twist.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"manhattan",
+        "why":"Rye and sweet vermouth. Darker."
+      },
+      {
+        "id":"kingston-negroni",
+        "why":"Rum stirred with Campari. Bitter."
+      }
+    ]
   },
   {
     "id":"ti-punch",
     "cocktail":"Ti' Punch",
+    "hook":"Rhum agricole, cane syrup, and a coin of lime. Grassy, strong, and proudly unadorned.",
     "recipe1":"2 oz rhum agricole, 0.25 oz cane syrup, lime coin",
     "recipe2":"Squeeze the lime coin into a rocks glass, add cane syrup and rhum agricole, and stir. Traditionally served without ice.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"The same three ideas, shaken and softened."
+      },
+      {
+        "id":"old-fashioned",
+        "why":"Spirit, sugar, and little else. The whiskey way."
+      }
+    ]
   },
   {
     "id":"hot-buttered-rum",
     "cocktail":"Hot Buttered Rum",
+    "hook":"Dark rum, spiced butter, and hot water. A fireplace in a mug.",
     "recipe1":"2 oz dark rum, 1 tbsp spiced butter batter, 4 oz hot water",
     "recipe2":"Build in a mug, stir to dissolve the batter, and garnish with a cinnamon stick.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"irish-coffee",
+        "why":"Hot coffee, Irish whiskey, and cream."
+      },
+      {
+        "id":"dark-n-stormy",
+        "why":"The same rum and spice, served cold."
+      }
+    ]
   },
   {
     "id":"frozen-daiquiri",
     "cocktail":"Frozen Daiquiri",
+    "hook":"Rum, lime, and sugar blended with ice. A Daiquiri turned into a snow cone for adults.",
     "recipe1":"2 oz white rum, 1 oz lime juice, 0.75 oz simple syrup, 1 cup crushed ice",
     "recipe2":"Blend all ingredients until smooth and serve in a coupe or specialty glass.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"The same drink, shaken. Sharper."
+      },
+      {
+        "id":"pina-colada",
+        "why":"Blended with coconut and pineapple."
+      }
+    ]
   },
   {
     "id":"kingston-negroni",
     "cocktail":"Kingston Negroni",
+    "hook":"A Negroni made with Jamaican rum. Bitter, sweet, and full of funk.",
     "recipe1":"1 oz Jamaican rum, 1 oz Campari, 1 oz sweet vermouth",
     "recipe2":"Stir with ice, strain into a rocks glass over ice, and garnish with orange peel.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"The original, with gin."
+      },
+      {
+        "id":"jungle-bird",
+        "why":"Rum and Campari with pineapple. Lighter."
+      }
+    ]
   },
   {
     "id":"bacardi-cocktail",
     "cocktail":"Bacardi Cocktail",
+    "hook":"A Daiquiri turned pink with grenadine. Tart, lightly sweet, and a 1930s favorite.",
     "recipe1":"1.5 oz Bacardi rum, 0.75 oz lime juice, 0.5 oz grenadine",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with lime.",
-    "baseSpirit":"Rum"
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"No grenadine. Cleaner and sharper."
+      },
+      {
+        "id":"hemingway-daiquiri",
+        "why":"Grapefruit and maraschino in place of grenadine."
+      }
+    ]
   },
   {
     "id":"margarita",
