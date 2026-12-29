@@ -23,6 +23,12 @@
   "4 to 6 oz"), straight apostrophes and quotes only, and no drink
   name used twice.
 
+  Spanish house style enforced here: measures written as
+  "60 ml (2 oz)", and no retired terms (see RETIRED_SPANISH_TERMS).
+  Lime is "limón" and lemon is "limón amarillo", both with the accent
+  on the o. The script cannot tell which fruit a recipe means, so that
+  one still needs a human eye.
+
   No dependencies. Works on Node 18 and later.
 */
 
@@ -58,6 +64,23 @@ const TRY_NEXT_MAX_ITEMS = 3;
 const EM_DASH = "\u2014";
 const EN_DASH = "\u2013";
 const CURLY_QUOTES = /[\u2018\u2019\u201C\u201D]/;
+
+/* Spanish text fields the guest reads. Drink names are left alone. */
+const SPANISH_TEXT_FIELDS = ["recipe1", "recipe2", "hook"];
+
+/* A Spanish measure: "60 ml (2 oz)" or "120 a 180 ml (4 a 6 oz)". */
+const SPANISH_MEASURE = /[\d.]+(?: a [\d.]+)? ml \([\d.]+(?: a [\d.]+)? oz\)/g;
+
+/* Terms replaced in the Spanish language pass. Each entry is the
+   pattern to catch and what to write instead. */
+const RETIRED_SPANISH_TERMS = [
+  [/\blimas?\b/i, 'write "limón" for lime and "limón amarillo" for lemon'],
+  [/\btorsi[o\u00f3]n\b/i, 'write "twist"'],
+  [/\btarro de cobre\b/i, 'write "taza de cobre"'],
+  [/\bcrema espesa\b/i, 'write "crema para batir"'],
+  [/\bScotch\b/, 'write "whisky escocés"'],
+  [/\bflota\b/i, 'write "vierte con cuidado ... encima"'],
+];
 
 /* ------------------------------------------------------------------
    Helpers
@@ -97,6 +120,18 @@ function checkText(value, where) {
   }
   if (CURLY_QUOTES.test(value)) {
     error(`${where}: contains a curly apostrophe or quote. Use straight ones`);
+  }
+}
+
+/* Spanish-only style rules. */
+function checkSpanishText(value, where, field) {
+  for (const [pattern, advice] of RETIRED_SPANISH_TERMS) {
+    if (pattern.test(value)) {
+      error(`${where}: uses a retired Spanish term. Instead, ${advice}`);
+    }
+  }
+  if (field === "recipe1" && /\boz\b/.test(value.replace(SPANISH_MEASURE, ""))) {
+    error(`${where}: Spanish measures must be written as "60 ml (2 oz)"`);
   }
 }
 
@@ -179,6 +214,21 @@ function checkFile(lang, drinks) {
 
     if ("tryNext" in drink) {
       checkTryNextShape(drink, label);
+    }
+
+    if (lang === "es") {
+      for (const field of SPANISH_TEXT_FIELDS) {
+        if (isNonEmptyString(drink[field])) {
+          checkSpanishText(drink[field], `${label} "${field}"`, field);
+        }
+      }
+      if (Array.isArray(drink.tryNext)) {
+        drink.tryNext.forEach((next, position) => {
+          if (isNonEmptyString(next?.why)) {
+            checkSpanishText(next.why, `${label} tryNext #${position + 1} "why"`, "why");
+          }
+        });
+      }
     }
   });
 

@@ -13,7 +13,8 @@ import styles from "@/components/Subpage.module.css";
   Cocktails: bilingual version.
 
   Filter pills display translated labels but compare
-  against English baseSpirit keys in the JSON data.
+  against English baseSpirit keys in the JSON data. The category
+  line under each drink name uses the same translated labels.
 
   Each drink carries a stable `id` that is identical in both
   language files. Cards are keyed and opened by that id, so the
@@ -37,6 +38,13 @@ const spiritOptions = [
   { value: "Whiskey", labelKey: "whiskey" },
   { value: "More", labelKey: "more" },
 ];
+
+/* Maps a baseSpirit key to its label key, so the category line under
+   each drink name is shown in the active language, not as the raw
+   English key from the data. */
+const spiritLabelKeys = Object.fromEntries(
+  spiritOptions.map((opt) => [opt.value, opt.labelKey])
+);
 
 /* DOM id for a card, used as the scroll target. */
 function cardDomId(cocktailId) {
@@ -170,7 +178,9 @@ export default function CocktailsPage() {
               >
                 <div>
                   <span className={styles.cardName}>{item.cocktail}</span>
-                  <div className={styles.cardMeta}>{item.baseSpirit}</div>
+                  <div className={styles.cardMeta}>
+                    {t[spiritLabelKeys[item.baseSpirit]] ?? item.baseSpirit}
+                  </div>
                 </div>
                 <svg
                   className={`${styles.chevron} ${
