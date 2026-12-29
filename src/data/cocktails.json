@@ -3,7 +3,7 @@
     "id":"moscow-mule",
     "cocktail":"Moscow Mule",
     "hook":"Ginger heat, lime, and a frosted copper mug. Easy to order, easy to finish.",
-    "recipe1":"2 oz vodka, 0.5 oz lime juice, 4\u20136 oz ginger beer",
+    "recipe1":"2 oz vodka, 0.5 oz lime juice, 4 to 6 oz ginger beer",
     "recipe2":"Add vodka and lime juice to a copper mug with ice, top with ginger beer, stir gently, and garnish with lime and mint.",
     "baseSpirit":"Vodka",
     "tryNext":[
@@ -20,8 +20,8 @@
   {
     "id":"cosmopolitan",
     "cocktail":"Cosmopolitan",
-    "recipe1":"1.5 oz vodka, 1 oz Cointreau or triple sec, 0.5 oz lime juice, 0.5 oz cranberry juice",
-    "recipe2":"Shake all ingredients with ice, strain into a chilled coupe or cocktail glass, and garnish with a lime wheel or orange twist.",
+    "recipe1":"1.5 oz citrus vodka, 0.5 oz triple sec, 0.5 oz lime juice, 1 oz cranberry juice",
+    "recipe2":"Shake all ingredients with ice, strain into a chilled coupe, and garnish with a lime wheel or orange twist.",
     "baseSpirit":"Vodka"
   },
   {
@@ -53,14 +53,14 @@
     "id":"white-russian",
     "cocktail":"White Russian",
     "recipe1":"2 oz vodka, 1 oz coffee liqueur, 1 oz heavy cream or milk",
-    "recipe2":"Build over ice in an old fashioned glass and stir gently.",
+    "recipe2":"Build over ice in a rocks glass and stir gently.",
     "baseSpirit":"Vodka"
   },
   {
     "id":"vodka-martini",
     "cocktail":"Vodka Martini",
     "recipe1":"2.5 oz vodka, 0.5 oz dry vermouth",
-    "recipe2":"Stir or shake with ice, strain into a chilled cocktail or martini glass, and garnish with a twist or olive.",
+    "recipe2":"Stir or shake with ice, strain into a chilled martini glass, and garnish with a twist or olive.",
     "baseSpirit":"Vodka"
   },
   {
@@ -95,7 +95,7 @@
     "id":"black-russian",
     "cocktail":"Black Russian",
     "recipe1":"2 oz vodka, 1 oz coffee liqueur",
-    "recipe2":"Build over ice in an old fashioned glass and stir gently.",
+    "recipe2":"Build over ice in a rocks glass and stir gently.",
     "baseSpirit":"Vodka"
   },
   {
@@ -180,7 +180,7 @@
     "cocktail":"Negroni",
     "hook":"Bitter, sweet, and strong in equal thirds. The first drink of a good night.",
     "recipe1":"1 oz gin, 1 oz Campari, 1 oz sweet vermouth",
-    "recipe2":"Stir over ice in an old fashioned glass and garnish with an orange peel.",
+    "recipe2":"Stir over ice in a rocks glass and garnish with an orange peel.",
     "baseSpirit":"Gin",
     "tryNext":[
       {
@@ -195,7 +195,7 @@
   },
   {
     "id":"dry-martini",
-    "cocktail":"Martini (Dry Gin Martini)",
+    "cocktail":"Dry Martini",
     "recipe1":"2.5 oz gin, 0.5 oz dry vermouth",
     "recipe2":"Stir with ice, strain into a chilled martini glass, and garnish with an olive or lemon twist.",
     "baseSpirit":"Gin"
@@ -261,13 +261,13 @@
     "id":"gimlet",
     "cocktail":"Gimlet",
     "recipe1":"2 oz gin, 1 oz lime juice, 0.75 oz simple syrup",
-    "recipe2":"Shake with ice and strain into a coupe or cocktail glass, garnish with a lime wheel.",
+    "recipe2":"Shake with ice and strain into a coupe, garnish with a lime wheel.",
     "baseSpirit":"Gin"
   },
   {
     "id":"southside",
     "cocktail":"Southside",
-    "recipe1":"2 oz gin, 1 oz lime juice, 0.75 oz simple syrup, 6\u20138 mint leaves",
+    "recipe1":"2 oz gin, 1 oz lime juice, 0.75 oz simple syrup, 6 to 8 mint leaves",
     "recipe2":"Shake with ice and fine strain into a coupe glass, garnish with mint.",
     "baseSpirit":"Gin"
   },
@@ -275,14 +275,14 @@
     "id":"gin-fizz",
     "cocktail":"Gin Fizz",
     "recipe1":"2 oz gin, 1 oz lemon juice, 0.75 oz simple syrup, top with soda water",
-    "recipe2":"Shake with ice, strain into a Collins glass over fresh ice, and top with soda.",
+    "recipe2":"Shake with ice, strain into a chilled highball glass with no ice, and top with soda water.",
     "baseSpirit":"Gin"
   },
   {
     "id":"pink-lady",
     "cocktail":"Pink Lady",
     "recipe1":"1.5 oz gin, 0.5 oz apple brandy, 0.5 oz lemon juice, 0.25 oz grenadine, 1 egg white",
-    "recipe2":"Shake all ingredients well, strain into a coupe glass, and serve up.",
+    "recipe2":"Dry shake, then shake with ice, strain into a coupe glass, and serve up.",
     "baseSpirit":"Gin"
   },
   {
@@ -295,7 +295,7 @@
   {
     "id":"corpse-reviver-2",
     "cocktail":"Corpse Reviver #2",
-    "recipe1":"0.75 oz gin, 0.75 oz Cointreau, 0.75 oz Lillet Blanc, 0.75 oz lemon juice, dash absinthe",
+    "recipe1":"0.75 oz gin, 0.75 oz orange liqueur, 0.75 oz Lillet Blanc, 0.75 oz lemon juice, dash absinthe",
     "recipe2":"Shake with ice, strain into a coupe glass rinsed with absinthe, and serve immediately.",
     "baseSpirit":"Gin"
   },
@@ -303,14 +303,14 @@
     "id":"bramble",
     "cocktail":"Bramble",
     "recipe1":"2 oz gin, 0.75 oz lemon juice, 0.5 oz simple syrup, 0.5 oz cr\u00e8me de m\u00fbre",
-    "recipe2":"Shake all but liqueur, strain into an old fashioned glass with crushed ice, and float cr\u00e8me de m\u00fbre on top.",
+    "recipe2":"Shake all but liqueur, strain into a rocks glass with crushed ice, and float cr\u00e8me de m\u00fbre on top.",
     "baseSpirit":"Gin"
   },
   {
     "id":"ramos-gin-fizz",
     "cocktail":"Ramos Gin Fizz",
     "recipe1":"2 oz gin, 1 oz heavy cream, 0.5 oz lemon juice, 0.5 oz lime juice, 0.75 oz simple syrup, 1 egg white, 2 drops orange flower water, top with soda",
-    "recipe2":"Dry shake, then shake with ice, strain into a fizz glass, and top with soda.",
+    "recipe2":"Dry shake, then shake with ice, strain into a Collins glass, and top with soda.",
     "baseSpirit":"Gin"
   },
   {
@@ -323,7 +323,7 @@
   {
     "id":"london-mule",
     "cocktail":"London Mule",
-    "recipe1":"2 oz gin, 0.5 oz lime juice, 4\u20136 oz ginger beer",
+    "recipe1":"2 oz gin, 0.5 oz lime juice, 4 to 6 oz ginger beer",
     "recipe2":"Build over ice in a copper mug or highball glass and garnish with lime and mint.",
     "baseSpirit":"Gin"
   },
@@ -355,15 +355,15 @@
   {
     "id":"mojito",
     "cocktail":"Mojito",
-    "recipe1":"2 oz white rum, 1 oz lime juice, 0.75 oz simple syrup, 6\u20138 mint leaves, soda water",
-    "recipe2":"Muddle mint with lime and syrup, add rum, shake lightly, strain into a highball glass with ice, and top with soda.",
+    "recipe1":"2 oz white rum, 1 oz lime juice, 0.75 oz simple syrup, 6 to 8 mint leaves, soda water",
+    "recipe2":"Gently muddle mint with lime juice and syrup in a highball glass, add rum and crushed ice, stir, top with soda water, and garnish with a mint sprig.",
     "baseSpirit":"Rum"
   },
   {
     "id":"mai-tai",
     "cocktail":"Mai Tai",
     "hook":"Aged rum, lime, and almond over crushed ice. The tiki drink that takes itself seriously.",
-    "recipe1":"1 oz light rum, 1 oz dark rum, 0.5 oz lime juice, 0.5 oz orange cura\u00e7ao, 0.25 oz orgeat syrup",
+    "recipe1":"2 oz aged rum, 1 oz lime juice, 0.5 oz orange cura\u00e7ao, 0.5 oz orgeat syrup",
     "recipe2":"Shake with ice, strain into a rocks glass with crushed ice, and garnish with mint and lime.",
     "baseSpirit":"Rum",
     "tryNext":[
@@ -393,7 +393,7 @@
   },
   {
     "id":"dark-n-stormy",
-    "cocktail":"Dark \u2018n\u2019 Stormy",
+    "cocktail":"Dark 'n' Stormy",
     "recipe1":"2 oz dark rum, 4 oz ginger beer, 0.5 oz lime juice",
     "recipe2":"Build over ice in a highball glass and garnish with lime.",
     "baseSpirit":"Rum"
@@ -401,7 +401,7 @@
   {
     "id":"rum-punch",
     "cocktail":"Rum Punch",
-    "recipe1":"1.5 oz dark rum, 1.5 oz light rum, 1 oz orange juice, 1 oz pineapple juice, 0.25 oz grenadine",
+    "recipe1":"1.5 oz dark rum, 1.5 oz light rum, 1 oz orange juice, 1 oz pineapple juice, 0.5 oz lime juice, 0.25 oz grenadine",
     "recipe2":"Shake with ice, strain into a hurricane glass with ice, and garnish with an orange slice and cherry.",
     "baseSpirit":"Rum"
   },
@@ -421,7 +421,7 @@
   },
   {
     "id":"planters-punch",
-    "cocktail":"Planter\u2019s Punch",
+    "cocktail":"Planter's Punch",
     "recipe1":"2 oz dark rum, 1 oz lime juice, 0.5 oz simple syrup, 2 dashes Angostura bitters",
     "recipe2":"Shake with ice, strain into a highball glass, and garnish with an orange slice and cherry.",
     "baseSpirit":"Rum"
@@ -436,7 +436,7 @@
   {
     "id":"zombie",
     "cocktail":"Zombie",
-    "recipe1":"1 oz light rum, 1 oz dark rum, 1 oz overproof rum, 0.5 oz lime juice, 0.5 oz grapefruit juice, 0.5 oz cinnamon syrup, 0.25 oz grenadine",
+    "recipe1":"1 oz light rum, 1 oz dark rum, 1 oz overproof rum, 0.5 oz lime juice, 0.5 oz grapefruit juice, 0.5 oz cinnamon syrup, 0.5 oz falernum, 0.25 oz grenadine, 1 dash Angostura bitters",
     "recipe2":"Shake with ice, strain into a tiki or hurricane glass, and garnish with mint and cherry.",
     "baseSpirit":"Rum"
   },
@@ -463,9 +463,9 @@
   },
   {
     "id":"ti-punch",
-    "cocktail":"Ti\u2019 Punch",
+    "cocktail":"Ti' Punch",
     "recipe1":"2 oz rhum agricole, 0.25 oz cane syrup, lime coin",
-    "recipe2":"Stir with ice in a rocks glass and garnish with the lime coin.",
+    "recipe2":"Squeeze the lime coin into a rocks glass, add cane syrup and rhum agricole, and stir. Traditionally served without ice.",
     "baseSpirit":"Rum"
   },
   {
@@ -500,7 +500,7 @@
     "id":"margarita",
     "cocktail":"Margarita",
     "hook":"Lime, salt, and tequila with nothing to hide. Bright, sharp, and gone too fast.",
-    "recipe1":"2 oz tequila, 1 oz lime juice, 0.75 oz triple sec or Cointreau",
+    "recipe1":"2 oz tequila, 1 oz lime juice, 0.75 oz triple sec",
     "recipe2":"Shake with ice, strain into a rocks glass with a salted rim, and garnish with a lime wheel.",
     "baseSpirit":"Tequila",
     "tryNext":[
@@ -531,7 +531,7 @@
   {
     "id":"ranch-water",
     "cocktail":"Ranch Water",
-    "recipe1":"2 oz tequila, 0.5 oz lime juice, top with Topo Chico or sparkling water",
+    "recipe1":"2 oz tequila, 0.5 oz lime juice, top with sparkling mineral water",
     "recipe2":"Build over ice in a highball glass and garnish with lime.",
     "baseSpirit":"Tequila"
   },
@@ -546,7 +546,7 @@
     "id":"matador",
     "cocktail":"Matador",
     "recipe1":"2 oz tequila, 1 oz pineapple juice, 0.5 oz lime juice",
-    "recipe2":"Shake with ice, strain into a cocktail glass, and garnish with lime.",
+    "recipe2":"Shake with ice, strain into a coupe, and garnish with lime.",
     "baseSpirit":"Tequila"
   },
   {
@@ -580,7 +580,7 @@
   {
     "id":"spicy-margarita",
     "cocktail":"Spicy Margarita",
-    "recipe1":"2 oz tequila, 1 oz lime juice, 0.75 oz triple sec, 2\u20133 jalape\u00f1o slices",
+    "recipe1":"2 oz tequila, 1 oz lime juice, 0.75 oz triple sec, 2 to 3 jalape\u00f1o slices",
     "recipe2":"Muddle jalape\u00f1o, shake all ingredients with ice, strain into a rocks glass, and garnish with lime.",
     "baseSpirit":"Tequila"
   },
@@ -616,14 +616,14 @@
     "id":"batanga",
     "cocktail":"Batanga",
     "recipe1":"2 oz tequila, 0.5 oz lime juice, top with cola",
-    "recipe2":"Build over ice in a highball glass and stir with a salted rim.",
+    "recipe2":"Build over ice in a salt-rimmed highball glass and stir.",
     "baseSpirit":"Tequila"
   },
   {
     "id":"tequila-mojito",
     "cocktail":"Tequila Mojito",
     "recipe1":"2 oz tequila, 0.75 oz lime juice, 0.5 oz simple syrup, 6 mint leaves, top with soda",
-    "recipe2":"Muddle mint, shake with tequila, lime, and syrup, strain into a highball glass, and top with soda.",
+    "recipe2":"Gently muddle mint with lime juice and syrup in a highball glass, add tequila and crushed ice, stir, top with soda, and garnish with a mint sprig.",
     "baseSpirit":"Tequila"
   },
   {
@@ -693,7 +693,7 @@
   {
     "id":"mint-julep",
     "cocktail":"Mint Julep",
-    "recipe1":"2 oz bourbon, 0.5 oz simple syrup, 8\u201310 mint leaves",
+    "recipe1":"2 oz bourbon, 0.5 oz simple syrup, 8 to 10 mint leaves",
     "recipe2":"Muddle mint and syrup in a julep cup, add crushed ice and bourbon, and garnish with a mint bouquet.",
     "baseSpirit":"Whiskey"
   },
@@ -707,7 +707,7 @@
   {
     "id":"sazerac",
     "cocktail":"Sazerac",
-    "recipe1":"2 oz rye whiskey, 1 sugar cube, 2 dashes Peychaud\u2019s bitters, absinthe rinse",
+    "recipe1":"2 oz rye whiskey, 1 sugar cube, 2 dashes Peychaud's bitters, absinthe rinse",
     "recipe2":"Muddle sugar and bitters, add whiskey and ice, stir, strain into an absinthe-rinsed rocks glass, and garnish with lemon peel.",
     "baseSpirit":"Whiskey"
   },
@@ -770,7 +770,7 @@
   {
     "id":"whiskey-smash",
     "cocktail":"Whiskey Smash",
-    "recipe1":"2 oz bourbon, 0.75 oz lemon juice, 0.5 oz simple syrup, 4\u20136 mint leaves",
+    "recipe1":"2 oz bourbon, 0.75 oz lemon juice, 0.5 oz simple syrup, 4 to 6 mint leaves",
     "recipe2":"Muddle mint and lemon, shake with whiskey and ice, strain into a rocks glass, and garnish with mint.",
     "baseSpirit":"Whiskey"
   },
@@ -804,44 +804,23 @@
   },
   {
     "id":"man-o-war",
-    "cocktail":"Man o\u2019 War",
-    "recipe1":"2 oz bourbon, 0.5 oz Cointreau, 0.5 oz sweet vermouth, 0.5 oz lemon juice",
+    "cocktail":"Man o' War",
+    "recipe1":"2 oz bourbon, 0.5 oz orange liqueur, 0.5 oz sweet vermouth, 0.5 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with cherry or lemon peel.",
     "baseSpirit":"Whiskey"
   },
   {
     "id":"b-52",
     "cocktail":"B-52",
-    "recipe1":"0.5 oz Kahl\u00faa, 0.5 oz Baileys Irish Cream, 0.5 oz Grand Marnier",
+    "recipe1":"0.5 oz coffee liqueur, 0.5 oz Irish cream liqueur, 0.5 oz orange liqueur",
     "recipe2":"Layer ingredients carefully in order in a shot glass and serve without garnish.",
     "baseSpirit":"More"
   },
   {
     "id":"mudslide",
     "cocktail":"Mudslide",
-    "recipe1":"1 oz vodka, 1 oz Kahl\u00faa, 1 oz Baileys Irish Cream",
+    "recipe1":"1 oz vodka, 1 oz coffee liqueur, 1 oz Irish cream liqueur",
     "recipe2":"Shake with ice, strain into a rocks glass with ice, and garnish with chocolate shavings or syrup.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"white-russian-repeat",
-    "cocktail":"White Russian",
-    "recipe1":"2 oz vodka, 1 oz Kahl\u00faa, 1 oz heavy cream",
-    "recipe2":"Build over ice in a rocks glass and stir gently.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"black-russian-repeat",
-    "cocktail":"Black Russian",
-    "recipe1":"2 oz vodka, 1 oz Kahl\u00faa",
-    "recipe2":"Build over ice in a rocks glass and stir gently.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"espresso-martini-repeat",
-    "cocktail":"Espresso Martini",
-    "recipe1":"2 oz vodka, 0.5 oz Kahl\u00faa, 1 oz fresh espresso",
-    "recipe2":"Shake with ice, strain into a chilled coupe glass, and garnish with 3 coffee beans.",
     "baseSpirit":"More"
   },
   {
@@ -859,23 +838,9 @@
     "baseSpirit":"More"
   },
   {
-    "id":"rusty-nail-repeat",
-    "cocktail":"Rusty Nail",
-    "recipe1":"1.5 oz Scotch, 0.75 oz Drambuie",
-    "recipe2":"Build over ice in a rocks glass and stir gently.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"harvey-wallbanger-repeat",
-    "cocktail":"Harvey Wallbanger",
-    "recipe1":"1.5 oz vodka, 3 oz orange juice, 0.5 oz Galliano",
-    "recipe2":"Build vodka and orange juice in a highball glass, float Galliano on top, and garnish with an orange slice.",
-    "baseSpirit":"More"
-  },
-  {
     "id":"nutty-russian",
     "cocktail":"Nutty Russian",
-    "recipe1":"1 oz Frangelico, 1 oz vodka, 1 oz cream",
+    "recipe1":"1 oz hazelnut liqueur, 1 oz vodka, 1 oz cream",
     "recipe2":"Shake with ice, strain into a rocks glass with ice, and garnish with grated nutmeg.",
     "baseSpirit":"More"
   },
@@ -897,20 +862,20 @@
     "id":"golden-cadillac",
     "cocktail":"Golden Cadillac",
     "recipe1":"1 oz Galliano, 1 oz white cr\u00e8me de cacao, 1 oz cream",
-    "recipe2":"Shake with ice, strain into a chilled cocktail glass, and serve up.",
+    "recipe2":"Shake with ice, strain into a chilled coupe, and serve up.",
     "baseSpirit":"More"
   },
   {
     "id":"sidecar",
     "cocktail":"Sidecar",
-    "recipe1":"2 oz Cognac, 1 oz orange liqueur (Cointreau), 0.75 oz lemon juice",
+    "recipe1":"2 oz Cognac, 1 oz orange liqueur, 0.75 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass with a sugared rim, and garnish with orange peel.",
     "baseSpirit":"More"
   },
   {
     "id":"between-the-sheets",
     "cocktail":"Between the Sheets",
-    "recipe1":"1 oz Cognac, 1 oz rum, 1 oz Cointreau, 0.75 oz lemon juice",
+    "recipe1":"1 oz Cognac, 1 oz rum, 1 oz orange liqueur, 0.75 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with a lemon twist.",
     "baseSpirit":"More"
   },
@@ -929,22 +894,8 @@
     "baseSpirit":"More"
   },
   {
-    "id":"baileys-white-russian",
-    "cocktail":"Baileys White Russian",
-    "recipe1":"1 oz vodka, 1 oz Kahl\u00faa, 1 oz Baileys Irish Cream",
-    "recipe2":"Build over ice in a rocks glass and stir gently.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"borghetti-martini",
-    "cocktail":"Borghetti Martini",
-    "recipe1":"1 oz Caff\u00e8 Borghetti, 1 oz vodka, 1 oz espresso",
-    "recipe2":"Shake with ice, strain into a chilled martini glass, and garnish with coffee beans.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"sambuca-coffee-shot",
-    "cocktail":"Sambuca Coffee Shot",
+    "id":"sambuca-con-la-mosca",
+    "cocktail":"Sambuca con la Mosca",
     "recipe1":"1.5 oz Sambuca, 3 coffee beans",
     "recipe2":"Serve Sambuca in a shot glass with 3 coffee beans as garnish.",
     "baseSpirit":"More"

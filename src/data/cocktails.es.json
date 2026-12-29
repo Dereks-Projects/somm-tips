@@ -3,7 +3,7 @@
     "id":"moscow-mule",
     "cocktail":"Moscow Mule",
     "hook":"Picor de jengibre, lima y un tarro de cobre escarchado. Fácil de pedir, fácil de terminar.",
-    "recipe1":"2 oz vodka, 0.5 oz jugo de lima, 4–6 oz cerveza de jengibre",
+    "recipe1":"2 oz vodka, 0.5 oz jugo de lima, 4 a 6 oz cerveza de jengibre",
     "recipe2":"Añade vodka y jugo de lima a un tarro de cobre con hielo, completa con cerveza de jengibre, revuelve suavemente y decora con lima y menta.",
     "baseSpirit":"Vodka",
     "tryNext":[
@@ -20,8 +20,8 @@
   {
     "id":"cosmopolitan",
     "cocktail":"Cosmopolitan",
-    "recipe1":"1.5 oz vodka, 1 oz Cointreau o triple sec, 0.5 oz jugo de lima, 0.5 oz jugo de arándano",
-    "recipe2":"Agita todos los ingredientes con hielo, cuela en una copa coupe o de cóctel fría, y decora con una rodaja de lima o torsión de naranja.",
+    "recipe1":"1.5 oz vodka cítrico, 0.5 oz triple sec, 0.5 oz jugo de lima, 1 oz jugo de arándano",
+    "recipe2":"Agita todos los ingredientes con hielo, cuela en una copa coupe fría, y decora con una rodaja de lima o torsión de naranja.",
     "baseSpirit":"Vodka"
   },
   {
@@ -53,14 +53,14 @@
     "id":"white-russian",
     "cocktail":"White Russian",
     "recipe1":"2 oz vodka, 1 oz licor de café, 1 oz crema espesa o leche",
-    "recipe2":"Prepara sobre hielo en un vaso old fashioned y revuelve suavemente.",
+    "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
     "baseSpirit":"Vodka"
   },
   {
     "id":"vodka-martini",
     "cocktail":"Vodka Martini",
     "recipe1":"2.5 oz vodka, 0.5 oz vermut seco",
-    "recipe2":"Revuelve o agita con hielo, cuela en una copa de cóctel o martini fría, y decora con una torsión de limón o aceituna.",
+    "recipe2":"Revuelve o agita con hielo, cuela en una copa martini fría, y decora con una torsión de limón o aceituna.",
     "baseSpirit":"Vodka"
   },
   {
@@ -95,7 +95,7 @@
     "id":"black-russian",
     "cocktail":"Black Russian",
     "recipe1":"2 oz vodka, 1 oz licor de café",
-    "recipe2":"Prepara sobre hielo en un vaso old fashioned y revuelve suavemente.",
+    "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
     "baseSpirit":"Vodka"
   },
   {
@@ -180,7 +180,7 @@
     "cocktail":"Negroni",
     "hook":"Amargo, dulce y potente en tres partes iguales. El primer trago de una buena noche.",
     "recipe1":"1 oz ginebra, 1 oz Campari, 1 oz vermut dulce",
-    "recipe2":"Revuelve sobre hielo en un vaso old fashioned y decora con una cáscara de naranja.",
+    "recipe2":"Revuelve sobre hielo en un vaso rocks y decora con una cáscara de naranja.",
     "baseSpirit":"Gin",
     "tryNext":[
       {
@@ -195,7 +195,7 @@
   },
   {
     "id":"dry-martini",
-    "cocktail":"Martini (Dry Gin Martini)",
+    "cocktail":"Dry Martini",
     "recipe1":"2.5 oz ginebra, 0.5 oz vermut seco",
     "recipe2":"Revuelve con hielo, cuela en una copa martini fría, y decora con una aceituna o torsión de limón.",
     "baseSpirit":"Gin"
@@ -261,13 +261,13 @@
     "id":"gimlet",
     "cocktail":"Gimlet",
     "recipe1":"2 oz ginebra, 1 oz jugo de lima, 0.75 oz jarabe simple",
-    "recipe2":"Agita con hielo y cuela en una copa coupe o de cóctel, decora con una rodaja de lima.",
+    "recipe2":"Agita con hielo y cuela en una copa coupe, decora con una rodaja de lima.",
     "baseSpirit":"Gin"
   },
   {
     "id":"southside",
     "cocktail":"Southside",
-    "recipe1":"2 oz ginebra, 1 oz jugo de lima, 0.75 oz jarabe simple, 6–8 hojas de menta",
+    "recipe1":"2 oz ginebra, 1 oz jugo de lima, 0.75 oz jarabe simple, 6 a 8 hojas de menta",
     "recipe2":"Agita con hielo y cuela finamente en una copa coupe, decora con menta.",
     "baseSpirit":"Gin"
   },
@@ -275,14 +275,14 @@
     "id":"gin-fizz",
     "cocktail":"Gin Fizz",
     "recipe1":"2 oz ginebra, 1 oz jugo de limón, 0.75 oz jarabe simple, completar con soda",
-    "recipe2":"Agita con hielo, cuela en un vaso Collins sobre hielo fresco, y completa con soda.",
+    "recipe2":"Agita con hielo, cuela en un vaso highball frío sin hielo, y completa con soda.",
     "baseSpirit":"Gin"
   },
   {
     "id":"pink-lady",
     "cocktail":"Pink Lady",
     "recipe1":"1.5 oz ginebra, 0.5 oz brandy de manzana, 0.5 oz jugo de limón, 0.25 oz granadina, 1 clara de huevo",
-    "recipe2":"Agita bien todos los ingredientes, cuela en una copa coupe, y sirve.",
+    "recipe2":"Agita en seco, luego agita con hielo, cuela en una copa coupe, y sirve.",
     "baseSpirit":"Gin"
   },
   {
@@ -295,7 +295,7 @@
   {
     "id":"corpse-reviver-2",
     "cocktail":"Corpse Reviver #2",
-    "recipe1":"0.75 oz ginebra, 0.75 oz Cointreau, 0.75 oz Lillet Blanc, 0.75 oz jugo de limón, un toque de absenta",
+    "recipe1":"0.75 oz ginebra, 0.75 oz licor de naranja, 0.75 oz Lillet Blanc, 0.75 oz jugo de limón, un toque de absenta",
     "recipe2":"Agita con hielo, cuela en una copa coupe enjuagada con absenta, y sirve de inmediato.",
     "baseSpirit":"Gin"
   },
@@ -303,14 +303,14 @@
     "id":"bramble",
     "cocktail":"Bramble",
     "recipe1":"2 oz ginebra, 0.75 oz jugo de limón, 0.5 oz jarabe simple, 0.5 oz crème de mûre",
-    "recipe2":"Agita todo excepto el licor, cuela en un vaso old fashioned con hielo picado, y flota la crème de mûre encima.",
+    "recipe2":"Agita todo excepto el licor, cuela en un vaso rocks con hielo picado, y flota la crème de mûre encima.",
     "baseSpirit":"Gin"
   },
   {
     "id":"ramos-gin-fizz",
     "cocktail":"Ramos Gin Fizz",
     "recipe1":"2 oz ginebra, 1 oz crema espesa, 0.5 oz jugo de limón, 0.5 oz jugo de lima, 0.75 oz jarabe simple, 1 clara de huevo, 2 gotas de agua de flor de naranjo, completar con soda",
-    "recipe2":"Agita en seco, luego agita con hielo, cuela en un vaso fizz, y completa con soda.",
+    "recipe2":"Agita en seco, luego agita con hielo, cuela en un vaso Collins, y completa con soda.",
     "baseSpirit":"Gin"
   },
   {
@@ -323,7 +323,7 @@
   {
     "id":"london-mule",
     "cocktail":"London Mule",
-    "recipe1":"2 oz ginebra, 0.5 oz jugo de lima, 4–6 oz cerveza de jengibre",
+    "recipe1":"2 oz ginebra, 0.5 oz jugo de lima, 4 a 6 oz cerveza de jengibre",
     "recipe2":"Prepara sobre hielo en un tarro de cobre o vaso highball y decora con lima y menta.",
     "baseSpirit":"Gin"
   },
@@ -355,15 +355,15 @@
   {
     "id":"mojito",
     "cocktail":"Mojito",
-    "recipe1":"2 oz ron blanco, 1 oz jugo de lima, 0.75 oz jarabe simple, 6–8 hojas de menta, soda",
-    "recipe2":"Machaca la menta con lima y jarabe, añade ron, agita ligeramente, cuela en un vaso highball con hielo, y completa con soda.",
+    "recipe1":"2 oz ron blanco, 1 oz jugo de lima, 0.75 oz jarabe simple, 6 a 8 hojas de menta, soda",
+    "recipe2":"Machaca suavemente la menta con el jugo de lima y el jarabe en un vaso highball, añade el ron y hielo picado, revuelve, completa con soda y decora con una ramita de menta.",
     "baseSpirit":"Rum"
   },
   {
     "id":"mai-tai",
     "cocktail":"Mai Tai",
     "hook":"Ron añejo, lima y almendra sobre hielo picado. El trago tiki que se toma en serio.",
-    "recipe1":"1 oz ron claro, 1 oz ron oscuro, 0.5 oz jugo de lima, 0.5 oz curaçao de naranja, 0.25 oz jarabe de orgeat",
+    "recipe1":"2 oz ron añejo, 1 oz jugo de lima, 0.5 oz curaçao de naranja, 0.5 oz jarabe de orgeat",
     "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo picado, y decora con menta y lima.",
     "baseSpirit":"Rum",
     "tryNext":[
@@ -401,7 +401,7 @@
   {
     "id":"rum-punch",
     "cocktail":"Rum Punch",
-    "recipe1":"1.5 oz ron oscuro, 1.5 oz ron claro, 1 oz jugo de naranja, 1 oz jugo de piña, 0.25 oz granadina",
+    "recipe1":"1.5 oz ron oscuro, 1.5 oz ron claro, 1 oz jugo de naranja, 1 oz jugo de piña, 0.5 oz jugo de lima, 0.25 oz granadina",
     "recipe2":"Agita con hielo, cuela en un vaso hurricane con hielo, y decora con una rodaja de naranja y cereza.",
     "baseSpirit":"Rum"
   },
@@ -436,7 +436,7 @@
   {
     "id":"zombie",
     "cocktail":"Zombie",
-    "recipe1":"1 oz ron claro, 1 oz ron oscuro, 1 oz ron de alta graduación, 0.5 oz jugo de lima, 0.5 oz jugo de toronja, 0.5 oz jarabe de canela, 0.25 oz granadina",
+    "recipe1":"1 oz ron claro, 1 oz ron oscuro, 1 oz ron de alta graduación, 0.5 oz jugo de lima, 0.5 oz jugo de toronja, 0.5 oz jarabe de canela, 0.5 oz falernum, 0.25 oz granadina, 1 gota de amargo de Angostura",
     "recipe2":"Agita con hielo, cuela en un vaso tiki o hurricane, y decora con menta y cereza.",
     "baseSpirit":"Rum"
   },
@@ -465,7 +465,7 @@
     "id":"ti-punch",
     "cocktail":"Ti' Punch",
     "recipe1":"2 oz rhum agricole, 0.25 oz jarabe de caña, rodaja de lima",
-    "recipe2":"Revuelve con hielo en un vaso rocks y decora con la rodaja de lima.",
+    "recipe2":"Exprime la rodaja de lima en un vaso rocks, añade el jarabe de caña y el rhum agricole, y revuelve. Tradicionalmente se sirve sin hielo.",
     "baseSpirit":"Rum"
   },
   {
@@ -500,7 +500,7 @@
     "id":"margarita",
     "cocktail":"Margarita",
     "hook":"Lima, sal y tequila, sin nada que esconder. Fresca, intensa y se acaba demasiado pronto.",
-    "recipe1":"2 oz tequila, 1 oz jugo de lima, 0.75 oz triple sec o Cointreau",
+    "recipe1":"2 oz tequila, 1 oz jugo de lima, 0.75 oz triple sec",
     "recipe2":"Agita con hielo, cuela en un vaso rocks con borde de sal, y decora con una rodaja de lima.",
     "baseSpirit":"Tequila",
     "tryNext":[
@@ -531,7 +531,7 @@
   {
     "id":"ranch-water",
     "cocktail":"Ranch Water",
-    "recipe1":"2 oz tequila, 0.5 oz jugo de lima, completar con Topo Chico o agua mineral",
+    "recipe1":"2 oz tequila, 0.5 oz jugo de lima, completar con agua mineral con gas",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con lima.",
     "baseSpirit":"Tequila"
   },
@@ -546,7 +546,7 @@
     "id":"matador",
     "cocktail":"Matador",
     "recipe1":"2 oz tequila, 1 oz jugo de piña, 0.5 oz jugo de lima",
-    "recipe2":"Agita con hielo, cuela en una copa de cóctel, y decora con lima.",
+    "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con lima.",
     "baseSpirit":"Tequila"
   },
   {
@@ -580,7 +580,7 @@
   {
     "id":"spicy-margarita",
     "cocktail":"Spicy Margarita",
-    "recipe1":"2 oz tequila, 1 oz jugo de lima, 0.75 oz triple sec, 2–3 rodajas de jalapeño",
+    "recipe1":"2 oz tequila, 1 oz jugo de lima, 0.75 oz triple sec, 2 a 3 rodajas de jalapeño",
     "recipe2":"Machaca el jalapeño, agita todos los ingredientes con hielo, cuela en un vaso rocks, y decora con lima.",
     "baseSpirit":"Tequila"
   },
@@ -616,14 +616,14 @@
     "id":"batanga",
     "cocktail":"Batanga",
     "recipe1":"2 oz tequila, 0.5 oz jugo de lima, completar con cola",
-    "recipe2":"Prepara sobre hielo en un vaso highball y revuelve con borde de sal.",
+    "recipe2":"Prepara sobre hielo en un vaso highball con borde de sal y revuelve.",
     "baseSpirit":"Tequila"
   },
   {
     "id":"tequila-mojito",
     "cocktail":"Tequila Mojito",
     "recipe1":"2 oz tequila, 0.75 oz jugo de lima, 0.5 oz jarabe simple, 6 hojas de menta, completar con soda",
-    "recipe2":"Machaca la menta, agita con tequila, lima y jarabe, cuela en un vaso highball, y completa con soda.",
+    "recipe2":"Machaca suavemente la menta con el jugo de lima y el jarabe en un vaso highball, añade el tequila y hielo picado, revuelve, completa con soda y decora con una ramita de menta.",
     "baseSpirit":"Tequila"
   },
   {
@@ -693,7 +693,7 @@
   {
     "id":"mint-julep",
     "cocktail":"Mint Julep",
-    "recipe1":"2 oz bourbon, 0.5 oz jarabe simple, 8–10 hojas de menta",
+    "recipe1":"2 oz bourbon, 0.5 oz jarabe simple, 8 a 10 hojas de menta",
     "recipe2":"Machaca la menta y el jarabe en una taza julep, añade hielo picado y bourbon, y decora con un ramo de menta.",
     "baseSpirit":"Whiskey"
   },
@@ -770,7 +770,7 @@
   {
     "id":"whiskey-smash",
     "cocktail":"Whiskey Smash",
-    "recipe1":"2 oz bourbon, 0.75 oz jugo de limón, 0.5 oz jarabe simple, 4–6 hojas de menta",
+    "recipe1":"2 oz bourbon, 0.75 oz jugo de limón, 0.5 oz jarabe simple, 4 a 6 hojas de menta",
     "recipe2":"Machaca la menta y el limón, agita con whiskey y hielo, cuela en un vaso rocks, y decora con menta.",
     "baseSpirit":"Whiskey"
   },
@@ -805,43 +805,22 @@
   {
     "id":"man-o-war",
     "cocktail":"Man o' War",
-    "recipe1":"2 oz bourbon, 0.5 oz Cointreau, 0.5 oz vermut dulce, 0.5 oz jugo de limón",
+    "recipe1":"2 oz bourbon, 0.5 oz licor de naranja, 0.5 oz vermut dulce, 0.5 oz jugo de limón",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con cereza o cáscara de limón.",
     "baseSpirit":"Whiskey"
   },
   {
     "id":"b-52",
     "cocktail":"B-52",
-    "recipe1":"0.5 oz Kahlúa, 0.5 oz Baileys Irish Cream, 0.5 oz Grand Marnier",
+    "recipe1":"0.5 oz licor de café, 0.5 oz crema irlandesa, 0.5 oz licor de naranja",
     "recipe2":"Coloca cuidadosamente los ingredientes en capas en un vaso de shot y sirve sin decoración.",
     "baseSpirit":"More"
   },
   {
     "id":"mudslide",
     "cocktail":"Mudslide",
-    "recipe1":"1 oz vodka, 1 oz Kahlúa, 1 oz Baileys Irish Cream",
+    "recipe1":"1 oz vodka, 1 oz licor de café, 1 oz crema irlandesa",
     "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo, y decora con virutas de chocolate o jarabe.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"white-russian-repeat",
-    "cocktail":"White Russian",
-    "recipe1":"2 oz vodka, 1 oz Kahlúa, 1 oz crema espesa",
-    "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"black-russian-repeat",
-    "cocktail":"Black Russian",
-    "recipe1":"2 oz vodka, 1 oz Kahlúa",
-    "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"espresso-martini-repeat",
-    "cocktail":"Espresso Martini",
-    "recipe1":"2 oz vodka, 0.5 oz Kahlúa, 1 oz espresso fresco",
-    "recipe2":"Agita con hielo, cuela en una copa coupe fría, y decora con 3 granos de café.",
     "baseSpirit":"More"
   },
   {
@@ -859,23 +838,9 @@
     "baseSpirit":"More"
   },
   {
-    "id":"rusty-nail-repeat",
-    "cocktail":"Rusty Nail",
-    "recipe1":"1.5 oz Scotch, 0.75 oz Drambuie",
-    "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"harvey-wallbanger-repeat",
-    "cocktail":"Harvey Wallbanger",
-    "recipe1":"1.5 oz vodka, 3 oz jugo de naranja, 0.5 oz Galliano",
-    "recipe2":"Prepara vodka y jugo de naranja en un vaso highball, flota el Galliano encima, y decora con una rodaja de naranja.",
-    "baseSpirit":"More"
-  },
-  {
     "id":"nutty-russian",
     "cocktail":"Nutty Russian",
-    "recipe1":"1 oz Frangelico, 1 oz vodka, 1 oz crema",
+    "recipe1":"1 oz licor de avellana, 1 oz vodka, 1 oz crema",
     "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo, y decora con nuez moscada rallada.",
     "baseSpirit":"More"
   },
@@ -897,20 +862,20 @@
     "id":"golden-cadillac",
     "cocktail":"Golden Cadillac",
     "recipe1":"1 oz Galliano, 1 oz crème de cacao blanca, 1 oz crema",
-    "recipe2":"Agita con hielo, cuela en una copa de cóctel fría, y sirve.",
+    "recipe2":"Agita con hielo, cuela en una copa coupe fría, y sirve.",
     "baseSpirit":"More"
   },
   {
     "id":"sidecar",
     "cocktail":"Sidecar",
-    "recipe1":"2 oz Cognac, 1 oz licor de naranja (Cointreau), 0.75 oz jugo de limón",
+    "recipe1":"2 oz Cognac, 1 oz licor de naranja, 0.75 oz jugo de limón",
     "recipe2":"Agita con hielo, cuela en una copa coupe con borde azucarado, y decora con cáscara de naranja.",
     "baseSpirit":"More"
   },
   {
     "id":"between-the-sheets",
     "cocktail":"Between the Sheets",
-    "recipe1":"1 oz Cognac, 1 oz ron, 1 oz Cointreau, 0.75 oz jugo de limón",
+    "recipe1":"1 oz Cognac, 1 oz ron, 1 oz licor de naranja, 0.75 oz jugo de limón",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con una torsión de limón.",
     "baseSpirit":"More"
   },
@@ -929,22 +894,8 @@
     "baseSpirit":"More"
   },
   {
-    "id":"baileys-white-russian",
-    "cocktail":"Baileys White Russian",
-    "recipe1":"1 oz vodka, 1 oz Kahlúa, 1 oz Baileys Irish Cream",
-    "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"borghetti-martini",
-    "cocktail":"Borghetti Martini",
-    "recipe1":"1 oz Caffè Borghetti, 1 oz vodka, 1 oz espresso",
-    "recipe2":"Agita con hielo, cuela en una copa martini fría, y decora con granos de café.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"sambuca-coffee-shot",
-    "cocktail":"Sambuca Coffee Shot",
+    "id":"sambuca-con-la-mosca",
+    "cocktail":"Sambuca con la Mosca",
     "recipe1":"1.5 oz Sambuca, 3 granos de café",
     "recipe2":"Sirve la Sambuca en un vaso de shot con 3 granos de café como decoración.",
     "baseSpirit":"More"

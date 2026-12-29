@@ -14,9 +14,14 @@
   that, so a slip in one file shows up as a broken card in production.
   This script checks it in under a second.
 
-  Errors   break the page or the data contract. Exit code 1.
-  Warnings are known cleanup items being worked off batch by batch.
+  Errors   break the page, the data contract, or the house style.
+           Exit code 1.
+  Warnings are worth a look but do not block a commit.
            Exit code 0 unless --strict is passed.
+
+  House style enforced here: no em dashes, no en dashes (write
+  "4 to 6 oz"), straight apostrophes and quotes only, and no drink
+  name used twice.
 
   No dependencies. Works on Node 18 and later.
 */
@@ -51,6 +56,8 @@ const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const HOOK_MAX_LENGTH = 130;
 const TRY_NEXT_MAX_ITEMS = 3;
 const EM_DASH = "\u2014";
+const EN_DASH = "\u2013";
+const CURLY_QUOTES = /[\u2018\u2019\u201C\u201D]/;
 
 /* ------------------------------------------------------------------
    Helpers
@@ -85,11 +92,12 @@ function checkText(value, where) {
   if (value.includes(EM_DASH)) {
     error(`${where}: contains an em dash`);
   }
-}
-
-/* Curly and straight apostrophes treated as the same character. */
-function normalizeApostrophes(value) {
-  return value.replace(/[\u2018\u2019]/g, "'");
+  if (value.includes(EN_DASH)) {
+    error(`${where}: contains an en dash. Write ranges with words, for example "4 to 6 oz"`);
+  }
+  if (CURLY_QUOTES.test(value)) {
+    error(`${where}: contains a curly apostrophe or quote. Use straight ones`);
+  }
 }
 
 function loadFile(lang) {
@@ -145,9 +153,6 @@ function checkFile(lang, drinks) {
         error(`${label}: id "${drink.id}" must be lowercase letters, numbers, and single hyphens`);
       }
       idCounts.set(drink.id, (idCounts.get(drink.id) || 0) + 1);
-      if (drink.id.endsWith("-repeat")) {
-        warn(`${label}: id "${drink.id}" marks a repeated drink that still needs removing`);
-      }
     }
 
     if (isNonEmptyString(drink.cocktail)) {
@@ -181,7 +186,7 @@ function checkFile(lang, drinks) {
     if (count > 1) error(`[${lang}] id "${id}" is used ${count} times`);
   }
   for (const [name, count] of nameCounts) {
-    if (count > 1) warn(`[${lang}] the name "${name}" appears ${count} times`);
+    if (count > 1) error(`[${lang}] the name "${name}" appears ${count} times`);
   }
 
   /* "Try next" links must point at a real drink. */
@@ -288,15 +293,6 @@ function checkPair(en, es) {
       error(`${label}: "tryNext" exists in only one language`);
     } else if (nextEn && nextEn.join("|") !== nextEs.join("|")) {
       error(`${label}: "tryNext" points to different drinks in each language`);
-    }
-
-    if (
-      isNonEmptyString(a.cocktail) &&
-      isNonEmptyString(b.cocktail) &&
-      a.cocktail !== b.cocktail &&
-      normalizeApostrophes(a.cocktail) === normalizeApostrophes(b.cocktail)
-    ) {
-      warn(`${label}: the name uses a different apostrophe style in each language`);
     }
   }
 }
