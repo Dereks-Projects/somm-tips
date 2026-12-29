@@ -162,6 +162,13 @@
     "baseSpirit":"Vodka"
   },
   {
+    "id":"godmother",
+    "cocktail":"Godmother",
+    "recipe1":"45 ml (1.5 oz) vodka, 15 ml (0.5 oz) amaretto",
+    "recipe2":"Prepara en un vaso rocks con hielo y revuelve suavemente.",
+    "baseSpirit":"Vodka"
+  },
+  {
     "id":"gin-and-tonic",
     "cocktail":"Gin & Tonic",
     "recipe1":"60 ml (2 oz) ginebra, 120 ml (4 oz) agua tónica",
@@ -810,94 +817,87 @@
     "baseSpirit":"Whiskey"
   },
   {
-    "id":"b-52",
-    "cocktail":"B-52",
-    "recipe1":"15 ml (0.5 oz) licor de café, 15 ml (0.5 oz) crema irlandesa, 15 ml (0.5 oz) licor de naranja",
-    "recipe2":"Coloca cuidadosamente los ingredientes en capas en un vaso de shot y sirve sin decoración.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"mudslide",
-    "cocktail":"Mudslide",
-    "recipe1":"30 ml (1 oz) vodka, 30 ml (1 oz) licor de café, 30 ml (1 oz) crema irlandesa",
-    "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo, y decora con virutas de chocolate o jarabe.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"amaretto-sour",
-    "cocktail":"Amaretto Sour",
-    "recipe1":"60 ml (2 oz) amaretto, 22.5 ml (0.75 oz) jugo de limón amarillo, 7.5 ml (0.25 oz) jarabe simple",
-    "recipe2":"Agita con hielo, cuela en un vaso rocks, y decora con una cereza y rodaja de limón amarillo.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"godmother",
-    "cocktail":"Godmother",
-    "recipe1":"45 ml (1.5 oz) vodka, 15 ml (0.5 oz) amaretto",
-    "recipe2":"Prepara en un vaso rocks con hielo y revuelve suavemente.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"nutty-russian",
-    "cocktail":"Nutty Russian",
-    "recipe1":"30 ml (1 oz) licor de avellana, 30 ml (1 oz) vodka, 30 ml (1 oz) crema",
-    "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo, y decora con nuez moscada rallada.",
-    "baseSpirit":"More"
-  },
-  {
     "id":"stinger",
     "cocktail":"Stinger",
     "recipe1":"60 ml (2 oz) Cognac, 22.5 ml (0.75 oz) crème de menthe blanca",
     "recipe2":"Agita con hielo, cuela en un vaso rocks o copa coupe, y sirve sin decoración.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"grasshopper",
-    "cocktail":"Grasshopper",
-    "recipe1":"30 ml (1 oz) crème de menthe verde, 30 ml (1 oz) crème de cacao blanca, 30 ml (1 oz) crema",
-    "recipe2":"Agita con hielo, cuela en una copa coupe fría, y decora con menta o chocolate.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"golden-cadillac",
-    "cocktail":"Golden Cadillac",
-    "recipe1":"30 ml (1 oz) Galliano, 30 ml (1 oz) crème de cacao blanca, 30 ml (1 oz) crema",
-    "recipe2":"Agita con hielo, cuela en una copa coupe fría, y sirve.",
-    "baseSpirit":"More"
+    "baseSpirit":"Brandy"
   },
   {
     "id":"sidecar",
     "cocktail":"Sidecar",
     "recipe1":"60 ml (2 oz) Cognac, 30 ml (1 oz) licor de naranja, 22.5 ml (0.75 oz) jugo de limón amarillo",
     "recipe2":"Agita con hielo, cuela en una copa coupe con borde azucarado, y decora con cáscara de naranja.",
-    "baseSpirit":"More"
+    "baseSpirit":"Brandy"
   },
   {
     "id":"between-the-sheets",
     "cocktail":"Between the Sheets",
     "recipe1":"30 ml (1 oz) Cognac, 30 ml (1 oz) ron, 30 ml (1 oz) licor de naranja, 22.5 ml (0.75 oz) jugo de limón amarillo",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con un twist de limón amarillo.",
-    "baseSpirit":"More"
+    "baseSpirit":"Brandy"
   },
   {
     "id":"french-connection",
     "cocktail":"French Connection",
     "recipe1":"45 ml (1.5 oz) Cognac, 22.5 ml (0.75 oz) amaretto",
     "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
-    "baseSpirit":"More"
+    "baseSpirit":"Brandy"
+  },
+  {
+    "id":"b-52",
+    "cocktail":"B-52",
+    "recipe1":"15 ml (0.5 oz) licor de café, 15 ml (0.5 oz) crema irlandesa, 15 ml (0.5 oz) licor de naranja",
+    "recipe2":"Coloca cuidadosamente los ingredientes en capas en un vaso de shot y sirve sin decoración.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"mudslide",
+    "cocktail":"Mudslide",
+    "recipe1":"30 ml (1 oz) vodka, 30 ml (1 oz) licor de café, 30 ml (1 oz) crema irlandesa",
+    "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo, y decora con virutas de chocolate o jarabe.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"amaretto-sour",
+    "cocktail":"Amaretto Sour",
+    "recipe1":"60 ml (2 oz) amaretto, 22.5 ml (0.75 oz) jugo de limón amarillo, 7.5 ml (0.25 oz) jarabe simple",
+    "recipe2":"Agita con hielo, cuela en un vaso rocks, y decora con una cereza y rodaja de limón amarillo.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"nutty-russian",
+    "cocktail":"Nutty Russian",
+    "recipe1":"30 ml (1 oz) licor de avellana, 30 ml (1 oz) vodka, 30 ml (1 oz) crema",
+    "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo, y decora con nuez moscada rallada.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"grasshopper",
+    "cocktail":"Grasshopper",
+    "recipe1":"30 ml (1 oz) crème de menthe verde, 30 ml (1 oz) crème de cacao blanca, 30 ml (1 oz) crema",
+    "recipe2":"Agita con hielo, cuela en una copa coupe fría, y decora con menta o chocolate.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"golden-cadillac",
+    "cocktail":"Golden Cadillac",
+    "recipe1":"30 ml (1 oz) Galliano, 30 ml (1 oz) crème de cacao blanca, 30 ml (1 oz) crema",
+    "recipe2":"Agita con hielo, cuela en una copa coupe fría, y sirve.",
+    "baseSpirit":"Liqueur"
   },
   {
     "id":"midori-sour",
     "cocktail":"Midori Sour",
     "recipe1":"60 ml (2 oz) Midori, 30 ml (1 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple",
     "recipe2":"Agita con hielo, cuela en un vaso rocks, y decora con una cereza o rodaja de limón amarillo.",
-    "baseSpirit":"More"
+    "baseSpirit":"Liqueur"
   },
   {
     "id":"sambuca-con-la-mosca",
     "cocktail":"Sambuca con la Mosca",
     "recipe1":"45 ml (1.5 oz) Sambuca, 3 granos de café",
     "recipe2":"Sirve la Sambuca en un vaso de shot con 3 granos de café como decoración.",
-    "baseSpirit":"More"
+    "baseSpirit":"Liqueur"
   }
 ]

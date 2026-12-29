@@ -36,7 +36,8 @@ const spiritOptions = [
   { value: "Rum", labelKey: "rum" },
   { value: "Tequila", labelKey: "tequila" },
   { value: "Whiskey", labelKey: "whiskey" },
-  { value: "More", labelKey: "more" },
+  { value: "Brandy", labelKey: "brandy" },
+  { value: "Liqueur", labelKey: "liqueur" },
 ];
 
 /* Maps a baseSpirit key to its label key, so the category line under

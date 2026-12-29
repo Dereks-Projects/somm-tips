@@ -162,6 +162,13 @@
     "baseSpirit":"Vodka"
   },
   {
+    "id":"godmother",
+    "cocktail":"Godmother",
+    "recipe1":"1.5 oz vodka, 0.5 oz amaretto",
+    "recipe2":"Build in a rocks glass with ice and stir gently.",
+    "baseSpirit":"Vodka"
+  },
+  {
     "id":"gin-and-tonic",
     "cocktail":"Gin & Tonic",
     "recipe1":"2 oz gin, 4 oz tonic water",
@@ -810,94 +817,87 @@
     "baseSpirit":"Whiskey"
   },
   {
-    "id":"b-52",
-    "cocktail":"B-52",
-    "recipe1":"0.5 oz coffee liqueur, 0.5 oz Irish cream liqueur, 0.5 oz orange liqueur",
-    "recipe2":"Layer ingredients carefully in order in a shot glass and serve without garnish.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"mudslide",
-    "cocktail":"Mudslide",
-    "recipe1":"1 oz vodka, 1 oz coffee liqueur, 1 oz Irish cream liqueur",
-    "recipe2":"Shake with ice, strain into a rocks glass with ice, and garnish with chocolate shavings or syrup.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"amaretto-sour",
-    "cocktail":"Amaretto Sour",
-    "recipe1":"2 oz amaretto, 0.75 oz lemon juice, 0.25 oz simple syrup",
-    "recipe2":"Shake with ice, strain into a rocks glass, and garnish with a cherry and lemon wheel.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"godmother",
-    "cocktail":"Godmother",
-    "recipe1":"1.5 oz vodka, 0.5 oz amaretto",
-    "recipe2":"Build in a rocks glass with ice and stir gently.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"nutty-russian",
-    "cocktail":"Nutty Russian",
-    "recipe1":"1 oz hazelnut liqueur, 1 oz vodka, 1 oz cream",
-    "recipe2":"Shake with ice, strain into a rocks glass with ice, and garnish with grated nutmeg.",
-    "baseSpirit":"More"
-  },
-  {
     "id":"stinger",
     "cocktail":"Stinger",
     "recipe1":"2 oz Cognac, 0.75 oz white cr\u00e8me de menthe",
     "recipe2":"Shake with ice, strain into a rocks glass or coupe, and serve without garnish.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"grasshopper",
-    "cocktail":"Grasshopper",
-    "recipe1":"1 oz green cr\u00e8me de menthe, 1 oz white cr\u00e8me de cacao, 1 oz cream",
-    "recipe2":"Shake with ice, strain into a chilled coupe glass, and garnish with mint or chocolate.",
-    "baseSpirit":"More"
-  },
-  {
-    "id":"golden-cadillac",
-    "cocktail":"Golden Cadillac",
-    "recipe1":"1 oz Galliano, 1 oz white cr\u00e8me de cacao, 1 oz cream",
-    "recipe2":"Shake with ice, strain into a chilled coupe, and serve up.",
-    "baseSpirit":"More"
+    "baseSpirit":"Brandy"
   },
   {
     "id":"sidecar",
     "cocktail":"Sidecar",
     "recipe1":"2 oz Cognac, 1 oz orange liqueur, 0.75 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass with a sugared rim, and garnish with orange peel.",
-    "baseSpirit":"More"
+    "baseSpirit":"Brandy"
   },
   {
     "id":"between-the-sheets",
     "cocktail":"Between the Sheets",
     "recipe1":"1 oz Cognac, 1 oz rum, 1 oz orange liqueur, 0.75 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with a lemon twist.",
-    "baseSpirit":"More"
+    "baseSpirit":"Brandy"
   },
   {
     "id":"french-connection",
     "cocktail":"French Connection",
     "recipe1":"1.5 oz Cognac, 0.75 oz amaretto",
     "recipe2":"Build over ice in a rocks glass and stir gently.",
-    "baseSpirit":"More"
+    "baseSpirit":"Brandy"
+  },
+  {
+    "id":"b-52",
+    "cocktail":"B-52",
+    "recipe1":"0.5 oz coffee liqueur, 0.5 oz Irish cream liqueur, 0.5 oz orange liqueur",
+    "recipe2":"Layer ingredients carefully in order in a shot glass and serve without garnish.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"mudslide",
+    "cocktail":"Mudslide",
+    "recipe1":"1 oz vodka, 1 oz coffee liqueur, 1 oz Irish cream liqueur",
+    "recipe2":"Shake with ice, strain into a rocks glass with ice, and garnish with chocolate shavings or syrup.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"amaretto-sour",
+    "cocktail":"Amaretto Sour",
+    "recipe1":"2 oz amaretto, 0.75 oz lemon juice, 0.25 oz simple syrup",
+    "recipe2":"Shake with ice, strain into a rocks glass, and garnish with a cherry and lemon wheel.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"nutty-russian",
+    "cocktail":"Nutty Russian",
+    "recipe1":"1 oz hazelnut liqueur, 1 oz vodka, 1 oz cream",
+    "recipe2":"Shake with ice, strain into a rocks glass with ice, and garnish with grated nutmeg.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"grasshopper",
+    "cocktail":"Grasshopper",
+    "recipe1":"1 oz green cr\u00e8me de menthe, 1 oz white cr\u00e8me de cacao, 1 oz cream",
+    "recipe2":"Shake with ice, strain into a chilled coupe glass, and garnish with mint or chocolate.",
+    "baseSpirit":"Liqueur"
+  },
+  {
+    "id":"golden-cadillac",
+    "cocktail":"Golden Cadillac",
+    "recipe1":"1 oz Galliano, 1 oz white cr\u00e8me de cacao, 1 oz cream",
+    "recipe2":"Shake with ice, strain into a chilled coupe, and serve up.",
+    "baseSpirit":"Liqueur"
   },
   {
     "id":"midori-sour",
     "cocktail":"Midori Sour",
     "recipe1":"2 oz Midori, 1 oz lemon juice, 0.5 oz simple syrup",
     "recipe2":"Shake with ice, strain into a rocks glass, and garnish with a cherry or lemon wheel.",
-    "baseSpirit":"More"
+    "baseSpirit":"Liqueur"
   },
   {
     "id":"sambuca-con-la-mosca",
     "cocktail":"Sambuca con la Mosca",
     "recipe1":"1.5 oz Sambuca, 3 coffee beans",
     "recipe2":"Serve Sambuca in a shot glass with 3 coffee beans as garnish.",
-    "baseSpirit":"More"
+    "baseSpirit":"Liqueur"
   }
 ]
