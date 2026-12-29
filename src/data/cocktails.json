@@ -1118,135 +1118,344 @@
   {
     "id":"tequila-sunrise",
     "cocktail":"Tequila Sunrise",
+    "hook":"Tequila and orange juice with grenadine sinking to the bottom. Sweet, easy, and built to be looked at.",
     "recipe1":"2 oz tequila, 4 oz orange juice, 0.5 oz grenadine",
     "recipe2":"Build tequila and orange juice over ice in a highball glass, slowly pour grenadine to sink, and garnish with an orange slice and cherry.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"screwdriver",
+        "why":"Vodka and orange juice. No sunrise."
+      },
+      {
+        "id":"matador",
+        "why":"Pineapple and lime in place of orange. Tarter."
+      }
+    ]
   },
   {
     "id":"paloma",
     "cocktail":"Paloma",
+    "hook":"Tequila, lime, and grapefruit soda with a pinch of salt. Tall, bittersweet, and easier to love than a Margarita.",
     "recipe1":"2 oz tequila, 0.5 oz lime juice, pinch of salt, top with grapefruit soda",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"cantarito",
+        "why":"Three citrus juices, served in clay. The festive version."
+      },
+      {
+        "id":"salty-dog",
+        "why":"Vodka and grapefruit with a salted rim."
+      }
+    ]
   },
   {
     "id":"ranch-water",
     "cocktail":"Ranch Water",
+    "hook":"Tequila, lime, and sparkling mineral water. Bone dry, ice cold, and pure West Texas.",
     "recipe1":"2 oz tequila, 0.5 oz lime juice, top with sparkling mineral water",
     "recipe2":"Build over ice in a highball glass and garnish with lime.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"tequila-highball",
+        "why":"Even simpler. Tequila and soda."
+      },
+      {
+        "id":"paloma",
+        "why":"Grapefruit soda adds sweetness and color."
+      }
+    ]
   },
   {
     "id":"tequila-mule",
     "cocktail":"Tequila Mule",
+    "hook":"Tequila, lime, and ginger beer in a copper mug. Earthy, spicy, and very cold.",
     "recipe1":"2 oz tequila, 0.5 oz lime juice, 4 oz ginger beer",
     "recipe2":"Build in a copper mug over ice and garnish with lime and mint.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"moscow-mule",
+        "why":"The original, with vodka. Cleaner."
+      },
+      {
+        "id":"el-diablo",
+        "why":"Add blackcurrant liqueur. Darker and fruitier."
+      }
+    ]
   },
   {
     "id":"matador",
     "cocktail":"Matador",
+    "hook":"Tequila, pineapple, and lime, shaken and served up. A Margarita that went to the tropics.",
     "recipe1":"2 oz tequila, 1 oz pineapple juice, 0.5 oz lime juice",
     "recipe2":"Shake with ice, strain into a coupe, and garnish with lime.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"margarita",
+        "why":"Orange liqueur in place of pineapple. Sharper."
+      },
+      {
+        "id":"tequila-sunrise",
+        "why":"Orange juice and grenadine, tall and sweet."
+      }
+    ]
   },
   {
     "id":"bloody-maria",
     "cocktail":"Bloody Maria",
+    "hook":"A Bloody Mary made with tequila. Tomato, spice, and an earthy kick the vodka never had.",
     "recipe1":"2 oz tequila, 4 oz tomato juice, 0.5 oz lime juice, 2 dashes Worcestershire, 2 dashes hot sauce, salt and pepper",
     "recipe2":"Build over ice in a pint glass, stir gently, and garnish with celery and lime.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"bloody-mary",
+        "why":"The original, with vodka."
+      },
+      {
+        "id":"spicy-margarita",
+        "why":"Tequila and heat, minus the tomato."
+      }
+    ]
   },
   {
     "id":"el-diablo",
     "cocktail":"El Diablo",
+    "hook":"Tequila, blackcurrant, lime, and ginger beer. Fruity, spicy, and deep red.",
     "recipe1":"2 oz tequila, 0.5 oz cr\u00e8me de cassis, 0.5 oz lime juice, top with ginger beer",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"tequila-mule",
+        "why":"The same drink without the blackcurrant."
+      },
+      {
+        "id":"dark-n-stormy",
+        "why":"Dark rum and ginger beer. Richer."
+      }
+    ]
   },
   {
     "id":"tequila-sour",
     "cocktail":"Tequila Sour",
+    "hook":"Tequila, lemon, and a little sugar. Bright, tart, and silky if you add the egg white.",
     "recipe1":"2 oz tequila, 0.75 oz lemon juice, 0.5 oz simple syrup, optional egg white",
     "recipe2":"Shake (dry first if using egg white), strain into a coupe glass, and garnish with a lemon twist.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"margarita",
+        "why":"Lime and orange liqueur, with salt."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"Bourbon in place of tequila. Warmer."
+      }
+    ]
   },
   {
     "id":"tequila-collins",
     "cocktail":"Tequila Collins",
+    "hook":"Tequila, lemon, sugar, and soda in a tall glass. A Tom Collins with an agave accent.",
     "recipe1":"2 oz tequila, 1 oz lemon juice, 0.5 oz simple syrup, top with club soda",
     "recipe2":"Shake first three ingredients with ice, strain into a Collins glass, and top with soda and lemon.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"tom-collins",
+        "why":"The original, with gin."
+      },
+      {
+        "id":"paloma",
+        "why":"Grapefruit soda in place of lemon and soda."
+      }
+    ]
   },
   {
     "id":"spicy-margarita",
     "cocktail":"Spicy Margarita",
+    "hook":"A Margarita with fresh jalape\u00f1o. The same bright lime, with heat that builds.",
     "recipe1":"2 oz tequila, 1 oz lime juice, 0.75 oz triple sec, 2 to 3 jalape\u00f1o slices",
     "recipe2":"Muddle jalape\u00f1o, shake all ingredients with ice, strain into a rocks glass, and garnish with lime.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"margarita",
+        "why":"The original. No heat."
+      },
+      {
+        "id":"pepino-margarita",
+        "why":"Cucumber in place of jalape\u00f1o. Cool instead of hot."
+      }
+    ]
   },
   {
     "id":"tequila-negroni",
     "cocktail":"Tequila Negroni",
+    "hook":"A Negroni made with tequila. Bitter, sweet, and earthier than the original.",
     "recipe1":"1 oz tequila, 1 oz Campari, 1 oz sweet vermouth",
     "recipe2":"Stir with ice, strain into a rocks glass, and garnish with orange peel.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"The original, with gin."
+      },
+      {
+        "id":"rosita",
+        "why":"Adds dry vermouth and bitters. Lighter and more layered."
+      }
+    ]
   },
   {
     "id":"tequila-smash",
     "cocktail":"Tequila Smash",
+    "hook":"Tequila, lime, and a handful of fresh herbs. Green, bright, and very easy to finish.",
     "recipe1":"2 oz tequila, 1 oz lime juice, 0.75 oz simple syrup, handful of mint or basil",
     "recipe2":"Muddle herbs, shake with other ingredients and ice, strain into a rocks glass, and garnish with herbs.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"whiskey-smash",
+        "why":"Bourbon, lemon, and mint."
+      },
+      {
+        "id":"tequila-mojito",
+        "why":"Taller, with soda."
+      }
+    ]
   },
   {
     "id":"oaxacan-old-fashioned",
     "cocktail":"Oaxacan Old Fashioned",
+    "hook":"Reposado tequila and mezcal with agave and bitters. An Old Fashioned with smoke in it.",
     "recipe1":"1.5 oz reposado tequila, 0.5 oz mezcal, 1 tsp agave syrup, 2 dashes Angostura bitters",
     "recipe2":"Stir with ice, strain into a rocks glass, and garnish with orange twist.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"old-fashioned",
+        "why":"The original, with whiskey."
+      },
+      {
+        "id":"tequila-negroni",
+        "why":"Tequila stirred with Campari. Bitter instead of smoky."
+      }
+    ]
   },
   {
     "id":"rosita",
     "cocktail":"Rosita",
+    "hook":"Tequila, Campari, and two vermouths. A softer, more layered take on the Negroni.",
     "recipe1":"1.5 oz tequila, 0.5 oz sweet vermouth, 0.5 oz dry vermouth, 0.5 oz Campari, dash Angostura bitters",
     "recipe2":"Stir with ice, strain into a rocks glass, and garnish with a grapefruit twist.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"tequila-negroni",
+        "why":"One vermouth, equal parts. Bolder."
+      },
+      {
+        "id":"boulevardier",
+        "why":"Whiskey with Campari and sweet vermouth."
+      }
+    ]
   },
   {
     "id":"batanga",
     "cocktail":"Batanga",
+    "hook":"Tequila, lime, and cola with a salted rim. Simple, salty, and a legend in the town of Tequila.",
     "recipe1":"2 oz tequila, 0.5 oz lime juice, top with cola",
     "recipe2":"Build over ice in a salt-rimmed highball glass and stir.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"cuba-libre",
+        "why":"Rum in place of tequila, no salt."
+      },
+      {
+        "id":"paloma",
+        "why":"Grapefruit soda in place of cola."
+      }
+    ]
   },
   {
     "id":"tequila-mojito",
     "cocktail":"Tequila Mojito",
+    "hook":"A Mojito made with tequila. Mint, lime, and soda with an agave backbone.",
     "recipe1":"2 oz tequila, 0.75 oz lime juice, 0.5 oz simple syrup, 6 mint leaves, top with soda",
     "recipe2":"Gently muddle mint with lime juice and syrup in a highball glass, add tequila and crushed ice, stir, top with soda, and garnish with a mint sprig.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"mojito",
+        "why":"The original, with rum."
+      },
+      {
+        "id":"tequila-smash",
+        "why":"Shorter and stronger, no soda."
+      }
+    ]
   },
   {
     "id":"tequila-highball",
     "cocktail":"Tequila Highball",
+    "hook":"Tequila and soda over ice, with a wedge of citrus. As simple as a drink gets, so the tequila has to be good.",
     "recipe1":"2 oz tequila, top with soda water",
     "recipe2":"Build over ice in a highball glass and garnish with a grapefruit or lime wedge.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"ranch-water",
+        "why":"Add lime juice. Tarter."
+      },
+      {
+        "id":"vodka-tonic",
+        "why":"Vodka and tonic. A different kind of simple."
+      }
+    ]
   },
   {
     "id":"pepino-margarita",
     "cocktail":"Pepino Margarita",
+    "hook":"Tequila, lime, agave, and fresh cucumber. A cooler, greener Margarita for hot days.",
     "recipe1":"2 oz tequila, 0.75 oz lime juice, 0.5 oz agave syrup, 3 cucumber slices",
     "recipe2":"Muddle cucumber, shake with remaining ingredients and ice, strain into a rocks glass, and garnish with cucumber wheel.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"spicy-margarita",
+        "why":"Jalape\u00f1o in place of cucumber. Hot instead of cool."
+      },
+      {
+        "id":"margarita",
+        "why":"The original, with orange liqueur and salt."
+      }
+    ]
   },
   {
     "id":"cantarito",
     "cocktail":"Cantarito",
+    "hook":"Tequila with lime, orange, and grapefruit, topped with grapefruit soda in a clay cup. A Paloma dressed for a party.",
     "recipe1":"2 oz tequila, 1 oz lime juice, 1 oz orange juice, 1 oz grapefruit juice, pinch of salt, top with grapefruit soda",
     "recipe2":"Build in a clay cup or highball glass over ice and garnish with citrus slices.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"paloma",
+        "why":"The simpler version. Just lime and grapefruit soda."
+      },
+      {
+        "id":"tequila-sunrise",
+        "why":"Tequila and orange juice, sweeter."
+      }
+    ]
   },
   {
     "id":"old-fashioned",
@@ -1269,9 +1478,20 @@
   {
     "id":"whiskey-sour",
     "cocktail":"Whiskey Sour",
+    "hook":"Bourbon, lemon, and sugar. Tart, rich, and the template half the bar is built on.",
     "recipe1":"2 oz bourbon, 0.75 oz lemon juice, 0.5 oz simple syrup, optional egg white",
     "recipe2":"Shake (dry first if using egg), strain into a rocks or coupe glass, and garnish with a cherry or lemon twist.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"new-york-sour",
+        "why":"The same drink under a float of red wine."
+      },
+      {
+        "id":"gold-rush",
+        "why":"Honey in place of sugar. Rounder."
+      }
+    ]
   },
   {
     "id":"manhattan",
@@ -1294,204 +1514,523 @@
   {
     "id":"mint-julep",
     "cocktail":"Mint Julep",
+    "hook":"Bourbon, mint, and sugar over a mountain of crushed ice. Strong, frosty, and pure Kentucky.",
     "recipe1":"2 oz bourbon, 0.5 oz simple syrup, 8 to 10 mint leaves",
     "recipe2":"Muddle mint and syrup in a julep cup, add crushed ice and bourbon, and garnish with a mint bouquet.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"whiskey-smash",
+        "why":"Add lemon. Brighter and easier."
+      },
+      {
+        "id":"mojito",
+        "why":"Rum, mint, and lime with soda. Lighter."
+      }
+    ]
   },
   {
     "id":"boulevardier",
     "cocktail":"Boulevardier",
+    "hook":"Whiskey, Campari, and sweet vermouth. A Negroni with the lights turned down.",
     "recipe1":"1 oz bourbon or rye, 1 oz Campari, 1 oz sweet vermouth",
     "recipe2":"Stir with ice, strain into a rocks or coupe glass, and garnish with an orange twist.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"Gin in place of whiskey. Brighter and more bitter."
+      },
+      {
+        "id":"manhattan",
+        "why":"No Campari. Smoother and rounder."
+      }
+    ]
   },
   {
     "id":"sazerac",
     "cocktail":"Sazerac",
+    "hook":"Rye, sugar, and Peychaud's in an absinthe-rinsed glass. New Orleans in one short, serious drink.",
     "recipe1":"2 oz rye whiskey, 1 sugar cube, 2 dashes Peychaud's bitters, absinthe rinse",
     "recipe2":"Muddle sugar and bitters, add whiskey and ice, stir, strain into an absinthe-rinsed rocks glass, and garnish with lemon peel.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"old-fashioned",
+        "why":"Bourbon and Angostura, over ice. Friendlier."
+      },
+      {
+        "id":"manhattan",
+        "why":"Rye and sweet vermouth, served up."
+      }
+    ]
   },
   {
     "id":"irish-coffee",
     "cocktail":"Irish Coffee",
+    "hook":"Hot coffee, Irish whiskey, and sugar under a collar of cream. Warm, strong, and meant to be sipped through the cream.",
     "recipe1":"1.5 oz Irish whiskey, 4 oz hot coffee, 0.5 oz demerara syrup, whipped cream",
     "recipe2":"Build in a warm mug, stir, and float whipped cream on top.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"espresso-martini",
+        "why":"Cold coffee, shaken with vodka."
+      },
+      {
+        "id":"hot-buttered-rum",
+        "why":"Hot, spiced, and made with rum."
+      }
+    ]
   },
   {
     "id":"rob-roy",
     "cocktail":"Rob Roy",
+    "hook":"A Manhattan made with Scotch. Malty, a little smoky, and just as smooth.",
     "recipe1":"2 oz Scotch whisky, 1 oz sweet vermouth, 2 dashes Angostura bitters",
     "recipe2":"Stir with ice, strain into a coupe glass, and garnish with a cherry.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"manhattan",
+        "why":"The original, with rye."
+      },
+      {
+        "id":"rusty-nail",
+        "why":"Scotch and Drambuie. Sweeter and simpler."
+      }
+    ]
   },
   {
     "id":"penicillin",
     "cocktail":"Penicillin",
+    "hook":"Scotch, lemon, honey, and ginger with a smoky Islay float. Sweet, sour, spicy, and smoky all at once.",
     "recipe1":"2 oz blended Scotch, 0.75 oz lemon juice, 0.75 oz honey-ginger syrup, 0.25 oz Islay Scotch",
     "recipe2":"Shake and strain into a rocks glass with ice, float the Islay Scotch, and garnish with candied ginger.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"gold-rush",
+        "why":"Bourbon, lemon, and honey. No smoke, no ginger."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"The plain version. Just bourbon, lemon, and sugar."
+      }
+    ]
   },
   {
     "id":"gold-rush",
     "cocktail":"Gold Rush",
+    "hook":"Bourbon, lemon, and honey. A Whiskey Sour with a softer, rounder sweetness.",
     "recipe1":"2 oz bourbon, 0.75 oz lemon juice, 0.75 oz honey syrup",
     "recipe2":"Shake with ice, strain into a rocks glass, and serve over ice.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"bees-knees",
+        "why":"Gin in place of bourbon. Lighter."
+      },
+      {
+        "id":"penicillin",
+        "why":"Scotch, ginger, and smoke join in."
+      }
+    ]
   },
   {
     "id":"brown-derby",
     "cocktail":"Brown Derby",
+    "hook":"Bourbon, grapefruit, and honey. Bittersweet, bright, and old Hollywood.",
     "recipe1":"1.5 oz bourbon, 1 oz grapefruit juice, 0.5 oz honey syrup",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with a grapefruit twist.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"gold-rush",
+        "why":"Lemon in place of grapefruit. Tarter."
+      },
+      {
+        "id":"hemingway-daiquiri",
+        "why":"Rum with grapefruit and lime."
+      }
+    ]
   },
   {
     "id":"new-york-sour",
     "cocktail":"New York Sour",
+    "hook":"A Whiskey Sour under a float of red wine. Tart, fruity, and beautiful in the glass.",
     "recipe1":"2 oz rye or bourbon, 0.75 oz lemon juice, 0.5 oz simple syrup, 0.5 oz red wine",
     "recipe2":"Shake whiskey, lemon, and syrup with ice, strain into a rocks glass, and float red wine on top.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"whiskey-sour",
+        "why":"The same drink without the wine."
+      },
+      {
+        "id":"penicillin",
+        "why":"Another sour with a float, this one smoky."
+      }
+    ]
   },
   {
     "id":"paper-plane",
     "cocktail":"Paper Plane",
+    "hook":"Bourbon, Aperol, amaro, and lemon in equal parts. Bitter, sour, sweet, and perfectly balanced.",
     "recipe1":"0.75 oz bourbon, 0.75 oz Aperol, 0.75 oz Amaro Nonino, 0.75 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with a lemon twist.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"last-word",
+        "why":"Equal parts again, with gin and Chartreuse."
+      },
+      {
+        "id":"boulevardier",
+        "why":"Whiskey and Campari, stirred. Stronger."
+      }
+    ]
   },
   {
     "id":"rusty-nail",
     "cocktail":"Rusty Nail",
+    "hook":"Scotch and Drambuie over ice. Honeyed, herbal, and built for slow sipping.",
     "recipe1":"1.5 oz Scotch, 0.75 oz Drambuie",
     "recipe2":"Build in a rocks glass over ice and stir gently.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"godfather",
+        "why":"Amaretto in place of Drambuie. Almond instead of honey."
+      },
+      {
+        "id":"rob-roy",
+        "why":"Scotch with sweet vermouth, served up."
+      }
+    ]
   },
   {
     "id":"whiskey-smash",
     "cocktail":"Whiskey Smash",
+    "hook":"Bourbon, lemon, and mint over ice. A Julep that learned to relax.",
     "recipe1":"2 oz bourbon, 0.75 oz lemon juice, 0.5 oz simple syrup, 4 to 6 mint leaves",
     "recipe2":"Muddle mint and lemon, shake with whiskey and ice, strain into a rocks glass, and garnish with mint.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"mint-julep",
+        "why":"No lemon. Stronger and frostier."
+      },
+      {
+        "id":"basil-smash",
+        "why":"Gin and basil. The green cousin."
+      }
+    ]
   },
   {
     "id":"john-collins",
     "cocktail":"John Collins",
+    "hook":"Whiskey, lemon, sugar, and soda in a tall glass. A Tom Collins with more weight.",
     "recipe1":"2 oz bourbon or rye, 1 oz lemon juice, 0.5 oz simple syrup, top with soda",
     "recipe2":"Shake with ice, strain into a Collins glass with ice, and top with soda and lemon wedge.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"tom-collins",
+        "why":"The original, with gin. Lighter."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"No soda. Shorter and stronger."
+      }
+    ]
   },
   {
     "id":"godfather",
     "cocktail":"Godfather",
+    "hook":"Scotch and amaretto over ice. Smoke, almond, and nothing else to get in the way.",
     "recipe1":"1.5 oz Scotch, 0.5 oz amaretto",
     "recipe2":"Build in a rocks glass over ice and stir gently.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"godmother",
+        "why":"Vodka in place of Scotch. Softer."
+      },
+      {
+        "id":"rusty-nail",
+        "why":"Drambuie in place of amaretto. Honey and herbs."
+      }
+    ]
   },
   {
     "id":"brooklyn",
     "cocktail":"Brooklyn",
+    "hook":"Rye, dry vermouth, maraschino, and bitter amaro. A drier, more complicated Manhattan.",
     "recipe1":"2 oz rye, 0.75 oz dry vermouth, 0.25 oz maraschino liqueur, 0.25 oz Amer Picon or Amaro",
     "recipe2":"Stir with ice, strain into a coupe glass, and garnish with a cherry or orange twist.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"manhattan",
+        "why":"Sweet vermouth and bitters. Simpler and rounder."
+      },
+      {
+        "id":"algonquin",
+        "why":"Rye and dry vermouth with pineapple."
+      }
+    ]
   },
   {
     "id":"algonquin",
     "cocktail":"Algonquin",
+    "hook":"Rye, dry vermouth, and pineapple juice. Dry, lightly tropical, and named for a famous New York hotel.",
     "recipe1":"1.5 oz rye, 0.75 oz dry vermouth, 0.75 oz pineapple juice",
     "recipe2":"Shake with ice, strain into a coupe glass, and serve up.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"brooklyn",
+        "why":"Rye and dry vermouth, stirred and bitter."
+      },
+      {
+        "id":"brown-derby",
+        "why":"Bourbon with grapefruit and honey."
+      }
+    ]
   },
   {
     "id":"man-o-war",
     "cocktail":"Man o' War",
+    "hook":"Bourbon, orange liqueur, sweet vermouth, and lemon. Bright, rich, and named for a champion racehorse.",
     "recipe1":"2 oz bourbon, 0.5 oz orange liqueur, 0.5 oz sweet vermouth, 0.5 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with cherry or lemon peel.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Cognac, orange liqueur, and lemon."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"Just bourbon, lemon, and sugar."
+      }
+    ]
   },
   {
     "id":"stinger",
     "cocktail":"Stinger",
+    "hook":"Cognac and white cr\u00e8me de menthe. Cool, minty, and the classic last drink of the night.",
     "recipe1":"2 oz Cognac, 0.75 oz white cr\u00e8me de menthe",
     "recipe2":"Shake with ice, strain into a rocks glass or coupe, and serve without garnish.",
-    "baseSpirit":"Brandy"
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"french-connection",
+        "why":"Amaretto in place of mint. Warmer."
+      },
+      {
+        "id":"grasshopper",
+        "why":"Mint again, with chocolate and cream."
+      }
+    ]
   },
   {
     "id":"sidecar",
     "cocktail":"Sidecar",
+    "hook":"Cognac, orange liqueur, and lemon with a sugared rim. Rich, tart, and effortlessly elegant.",
     "recipe1":"2 oz Cognac, 1 oz orange liqueur, 0.75 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass with a sugared rim, and garnish with orange peel.",
-    "baseSpirit":"Brandy"
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"between-the-sheets",
+        "why":"Add rum. Stronger and a little wilder."
+      },
+      {
+        "id":"white-lady",
+        "why":"Gin in place of Cognac. Crisper."
+      }
+    ]
   },
   {
     "id":"between-the-sheets",
     "cocktail":"Between the Sheets",
+    "hook":"Cognac, rum, orange liqueur, and lemon. A Sidecar with a second spirit and a wink.",
     "recipe1":"1 oz Cognac, 1 oz rum, 1 oz orange liqueur, 0.75 oz lemon juice",
     "recipe2":"Shake with ice, strain into a coupe glass, and garnish with a lemon twist.",
-    "baseSpirit":"Brandy"
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Just Cognac. More refined."
+      },
+      {
+        "id":"scorpion",
+        "why":"Rum and brandy again, in a tiki mood."
+      }
+    ]
   },
   {
     "id":"french-connection",
     "cocktail":"French Connection",
+    "hook":"Cognac and amaretto over ice. Warm, nutty, and made for after dinner.",
     "recipe1":"1.5 oz Cognac, 0.75 oz amaretto",
     "recipe2":"Build over ice in a rocks glass and stir gently.",
-    "baseSpirit":"Brandy"
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"godfather",
+        "why":"Scotch in place of Cognac. Smokier."
+      },
+      {
+        "id":"stinger",
+        "why":"Cognac with mint. Cooler."
+      }
+    ]
   },
   {
     "id":"b-52",
     "cocktail":"B-52",
+    "hook":"Coffee liqueur, Irish cream, and orange liqueur in three clean layers. A dessert you finish in one go.",
     "recipe1":"0.5 oz coffee liqueur, 0.5 oz Irish cream liqueur, 0.5 oz orange liqueur",
     "recipe2":"Layer ingredients carefully in order in a shot glass and serve without garnish.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"mudslide",
+        "why":"The same flavors, shaken with vodka over ice."
+      },
+      {
+        "id":"sambuca-con-la-mosca",
+        "why":"Another after-dinner shot. Anise and coffee beans."
+      }
+    ]
   },
   {
     "id":"mudslide",
     "cocktail":"Mudslide",
+    "hook":"Vodka, coffee liqueur, and Irish cream. A milkshake that grew up.",
     "recipe1":"1 oz vodka, 1 oz coffee liqueur, 1 oz Irish cream liqueur",
     "recipe2":"Shake with ice, strain into a rocks glass with ice, and garnish with chocolate shavings or syrup.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"white-russian",
+        "why":"Plain cream in place of Irish cream. Less sweet."
+      },
+      {
+        "id":"b-52",
+        "why":"Three layers in a shot glass."
+      }
+    ]
   },
   {
     "id":"amaretto-sour",
     "cocktail":"Amaretto Sour",
+    "hook":"Amaretto, lemon, and a little sugar. Sweet almond cut with bright citrus.",
     "recipe1":"2 oz amaretto, 0.75 oz lemon juice, 0.25 oz simple syrup",
     "recipe2":"Shake with ice, strain into a rocks glass, and garnish with a cherry and lemon wheel.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"midori-sour",
+        "why":"Melon liqueur in place of amaretto."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"Bourbon in place of amaretto. Drier and stronger."
+      }
+    ]
   },
   {
     "id":"nutty-russian",
     "cocktail":"Nutty Russian",
+    "hook":"Hazelnut liqueur, vodka, and cream. A White Russian that tastes like praline.",
     "recipe1":"1 oz hazelnut liqueur, 1 oz vodka, 1 oz cream",
     "recipe2":"Shake with ice, strain into a rocks glass with ice, and garnish with grated nutmeg.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"white-russian",
+        "why":"Coffee in place of hazelnut."
+      },
+      {
+        "id":"mudslide",
+        "why":"Coffee and Irish cream. Richer."
+      }
+    ]
   },
   {
     "id":"grasshopper",
     "cocktail":"Grasshopper",
+    "hook":"Cr\u00e8me de menthe, cr\u00e8me de cacao, and cream. Mint chocolate in a glass, and unapologetically green.",
     "recipe1":"1 oz green cr\u00e8me de menthe, 1 oz white cr\u00e8me de cacao, 1 oz cream",
     "recipe2":"Shake with ice, strain into a chilled coupe glass, and garnish with mint or chocolate.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"golden-cadillac",
+        "why":"Galliano in place of mint. Vanilla and chocolate."
+      },
+      {
+        "id":"stinger",
+        "why":"Mint and Cognac. No cream, much stronger."
+      }
+    ]
   },
   {
     "id":"golden-cadillac",
     "cocktail":"Golden Cadillac",
+    "hook":"Galliano, white cr\u00e8me de cacao, and cream. Vanilla, chocolate, and pure 1950s glamour.",
     "recipe1":"1 oz Galliano, 1 oz white cr\u00e8me de cacao, 1 oz cream",
     "recipe2":"Shake with ice, strain into a chilled coupe, and serve up.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"grasshopper",
+        "why":"Mint in place of Galliano. Green instead of gold."
+      },
+      {
+        "id":"harvey-wallbanger",
+        "why":"Galliano with vodka and orange juice."
+      }
+    ]
   },
   {
     "id":"midori-sour",
     "cocktail":"Midori Sour",
+    "hook":"Melon liqueur, lemon, and sugar. Neon green, sweet and sour, and very 1980s.",
     "recipe1":"2 oz Midori, 1 oz lemon juice, 0.5 oz simple syrup",
     "recipe2":"Shake with ice, strain into a rocks glass, and garnish with a cherry or lemon wheel.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"amaretto-sour",
+        "why":"Almond in place of melon."
+      },
+      {
+        "id":"blue-lagoon",
+        "why":"Electric blue, with vodka and lemonade."
+      }
+    ]
   },
   {
     "id":"sambuca-con-la-mosca",
     "cocktail":"Sambuca con la Mosca",
+    "hook":"Sambuca with three coffee beans floating on top. Sweet anise, a bitter crunch, and an Italian tradition.",
     "recipe1":"1.5 oz Sambuca, 3 coffee beans",
     "recipe2":"Serve Sambuca in a shot glass with 3 coffee beans as garnish.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"b-52",
+        "why":"A layered shot. Coffee, cream, and orange."
+      },
+      {
+        "id":"stinger",
+        "why":"Another after-dinner classic. Cognac and mint."
+      }
+    ]
   }
 ]

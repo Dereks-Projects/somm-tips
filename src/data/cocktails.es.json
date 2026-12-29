@@ -1118,135 +1118,344 @@
   {
     "id":"tequila-sunrise",
     "cocktail":"Tequila Sunrise",
+    "hook":"Tequila y jugo de naranja, con granadina que se hunde hasta el fondo. Dulce, fácil y hecho para lucirse.",
     "recipe1":"60 ml (2 oz) tequila, 120 ml (4 oz) jugo de naranja, 15 ml (0.5 oz) granadina",
     "recipe2":"Prepara tequila y jugo de naranja sobre hielo en un vaso highball, vierte lentamente la granadina para que se hunda, y decora con una rodaja de naranja y cereza.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"screwdriver",
+        "why":"Vodka y jugo de naranja. Sin amanecer."
+      },
+      {
+        "id":"matador",
+        "why":"Piña y limón en lugar de naranja. Más ácido."
+      }
+    ]
   },
   {
     "id":"paloma",
     "cocktail":"Paloma",
+    "hook":"Tequila, limón y refresco de toronja con una pizca de sal. Larga, un poco amarga y más fácil de querer que una Margarita.",
     "recipe1":"60 ml (2 oz) tequila, 15 ml (0.5 oz) jugo de limón, pizca de sal, completar con refresco de toronja",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con un gajo de limón.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"cantarito",
+        "why":"Tres jugos cítricos, servido en barro. La versión de fiesta."
+      },
+      {
+        "id":"salty-dog",
+        "why":"Vodka y toronja con borde de sal."
+      }
+    ]
   },
   {
     "id":"ranch-water",
     "cocktail":"Ranch Water",
+    "hook":"Tequila, limón y agua mineral con gas. Totalmente seco, helado y puro oeste de Texas.",
     "recipe1":"60 ml (2 oz) tequila, 15 ml (0.5 oz) jugo de limón, completar con agua mineral con gas",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con limón.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"tequila-highball",
+        "why":"Aún más simple. Tequila y soda."
+      },
+      {
+        "id":"paloma",
+        "why":"El refresco de toronja suma dulzor y color."
+      }
+    ]
   },
   {
     "id":"tequila-mule",
     "cocktail":"Tequila Mule",
+    "hook":"Tequila, limón y cerveza de jengibre en taza de cobre. Terroso, picante y muy frío.",
     "recipe1":"60 ml (2 oz) tequila, 15 ml (0.5 oz) jugo de limón, 120 ml (4 oz) cerveza de jengibre",
     "recipe2":"Prepara en una taza de cobre sobre hielo y decora con limón y menta.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"moscow-mule",
+        "why":"El original, con vodka. Más limpio."
+      },
+      {
+        "id":"el-diablo",
+        "why":"Suma licor de grosella negra. Más oscuro y frutal."
+      }
+    ]
   },
   {
     "id":"matador",
     "cocktail":"Matador",
+    "hook":"Tequila, piña y limón, agitados y servidos en copa. Una Margarita que se fue al trópico.",
     "recipe1":"60 ml (2 oz) tequila, 30 ml (1 oz) jugo de piña, 15 ml (0.5 oz) jugo de limón",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con limón.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"margarita",
+        "why":"Licor de naranja en lugar de piña. Más filosa."
+      },
+      {
+        "id":"tequila-sunrise",
+        "why":"Jugo de naranja y granadina, largo y dulce."
+      }
+    ]
   },
   {
     "id":"bloody-maria",
     "cocktail":"Bloody Maria",
+    "hook":"Un Bloody Mary hecho con tequila. Tomate, especias y un golpe terroso que el vodka nunca tuvo.",
     "recipe1":"60 ml (2 oz) tequila, 120 ml (4 oz) jugo de tomate, 15 ml (0.5 oz) jugo de limón, 2 golpes de Worcestershire, 2 golpes de salsa picante, sal y pimienta",
     "recipe2":"Prepara sobre hielo en un vaso de pinta, revuelve suavemente y decora con apio y limón.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"bloody-mary",
+        "why":"El original, con vodka."
+      },
+      {
+        "id":"spicy-margarita",
+        "why":"Tequila y picante, sin el tomate."
+      }
+    ]
   },
   {
     "id":"el-diablo",
     "cocktail":"El Diablo",
+    "hook":"Tequila, grosella negra, limón y cerveza de jengibre. Frutal, picante y de un rojo profundo.",
     "recipe1":"60 ml (2 oz) tequila, 15 ml (0.5 oz) crème de cassis, 15 ml (0.5 oz) jugo de limón, completar con cerveza de jengibre",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con un gajo de limón.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"tequila-mule",
+        "why":"El mismo trago, sin la grosella negra."
+      },
+      {
+        "id":"dark-n-stormy",
+        "why":"Ron oscuro y cerveza de jengibre. Más intenso."
+      }
+    ]
   },
   {
     "id":"tequila-sour",
     "cocktail":"Tequila Sour",
+    "hook":"Tequila, limón amarillo y un poco de azúcar. Brillante, ácido y sedoso si le pones clara de huevo.",
     "recipe1":"60 ml (2 oz) tequila, 22.5 ml (0.75 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, clara de huevo opcional",
     "recipe2":"Agita (en seco primero si usas clara de huevo), cuela en una copa coupe, y decora con un twist de limón amarillo.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"margarita",
+        "why":"Limón y licor de naranja, con sal."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"Bourbon en lugar de tequila. Más cálido."
+      }
+    ]
   },
   {
     "id":"tequila-collins",
     "cocktail":"Tequila Collins",
+    "hook":"Tequila, limón amarillo, azúcar y soda en vaso largo. Un Tom Collins con acento de agave.",
     "recipe1":"60 ml (2 oz) tequila, 30 ml (1 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, completar con soda",
     "recipe2":"Agita los tres primeros ingredientes con hielo, cuela en un vaso Collins, y completa con soda y limón amarillo.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"tom-collins",
+        "why":"El original, con ginebra."
+      },
+      {
+        "id":"paloma",
+        "why":"Refresco de toronja en lugar de limón amarillo y soda."
+      }
+    ]
   },
   {
     "id":"spicy-margarita",
     "cocktail":"Spicy Margarita",
+    "hook":"Una Margarita con jalapeño fresco. El mismo limón brillante, con un picante que va creciendo.",
     "recipe1":"60 ml (2 oz) tequila, 30 ml (1 oz) jugo de limón, 22.5 ml (0.75 oz) triple sec, 2 a 3 rodajas de jalapeño",
     "recipe2":"Machaca el jalapeño, agita todos los ingredientes con hielo, cuela en un vaso rocks, y decora con limón.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"margarita",
+        "why":"La original. Sin picante."
+      },
+      {
+        "id":"pepino-margarita",
+        "why":"Pepino en lugar de jalapeño. Fresca en vez de picante."
+      }
+    ]
   },
   {
     "id":"tequila-negroni",
     "cocktail":"Tequila Negroni",
+    "hook":"Un Negroni hecho con tequila. Amargo, dulce y más terroso que el original.",
     "recipe1":"30 ml (1 oz) tequila, 30 ml (1 oz) Campari, 30 ml (1 oz) vermut dulce",
     "recipe2":"Revuelve con hielo, cuela en un vaso rocks, y decora con cáscara de naranja.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"El original, con ginebra."
+      },
+      {
+        "id":"rosita",
+        "why":"Suma vermut seco y amargo. Más ligera y con más capas."
+      }
+    ]
   },
   {
     "id":"tequila-smash",
     "cocktail":"Tequila Smash",
+    "hook":"Tequila, limón y un puñado de hierbas frescas. Verde, brillante y muy fácil de terminar.",
     "recipe1":"60 ml (2 oz) tequila, 30 ml (1 oz) jugo de limón, 22.5 ml (0.75 oz) jarabe simple, un puñado de menta o albahaca",
     "recipe2":"Machaca las hierbas, agita con los demás ingredientes y hielo, cuela en un vaso rocks, y decora con hierbas.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"whiskey-smash",
+        "why":"Bourbon, limón amarillo y menta."
+      },
+      {
+        "id":"tequila-mojito",
+        "why":"Más largo, con soda."
+      }
+    ]
   },
   {
     "id":"oaxacan-old-fashioned",
     "cocktail":"Oaxacan Old Fashioned",
+    "hook":"Tequila reposado y mezcal con agave y amargo. Un Old Fashioned con humo adentro.",
     "recipe1":"45 ml (1.5 oz) tequila reposado, 15 ml (0.5 oz) mezcal, 1 cucharadita de jarabe de agave, 2 golpes de amargo de Angostura",
     "recipe2":"Revuelve con hielo, cuela en un vaso rocks, y decora con twist de naranja.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"old-fashioned",
+        "why":"El original, con whiskey."
+      },
+      {
+        "id":"tequila-negroni",
+        "why":"Tequila revuelto con Campari. Amargo en vez de ahumado."
+      }
+    ]
   },
   {
     "id":"rosita",
     "cocktail":"Rosita",
+    "hook":"Tequila, Campari y dos vermuts. Una versión más suave y con más capas del Negroni.",
     "recipe1":"45 ml (1.5 oz) tequila, 15 ml (0.5 oz) vermut dulce, 15 ml (0.5 oz) vermut seco, 15 ml (0.5 oz) Campari, 1 golpe de amargo de Angostura",
     "recipe2":"Revuelve con hielo, cuela en un vaso rocks, y decora con un twist de toronja.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"tequila-negroni",
+        "why":"Un solo vermut, en partes iguales. Más audaz."
+      },
+      {
+        "id":"boulevardier",
+        "why":"Whiskey con Campari y vermut dulce."
+      }
+    ]
   },
   {
     "id":"batanga",
     "cocktail":"Batanga",
+    "hook":"Tequila, limón y cola con borde de sal. Simple, salado y toda una leyenda en el pueblo de Tequila.",
     "recipe1":"60 ml (2 oz) tequila, 15 ml (0.5 oz) jugo de limón, completar con cola",
     "recipe2":"Prepara sobre hielo en un vaso highball con borde de sal y revuelve.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"cuba-libre",
+        "why":"Ron en lugar de tequila, sin sal."
+      },
+      {
+        "id":"paloma",
+        "why":"Refresco de toronja en lugar de cola."
+      }
+    ]
   },
   {
     "id":"tequila-mojito",
     "cocktail":"Tequila Mojito",
+    "hook":"Un Mojito hecho con tequila. Menta, limón y soda con el carácter del agave.",
     "recipe1":"60 ml (2 oz) tequila, 22.5 ml (0.75 oz) jugo de limón, 15 ml (0.5 oz) jarabe simple, 6 hojas de menta, completar con soda",
     "recipe2":"Machaca suavemente la menta con el jugo de limón y el jarabe en un vaso highball, añade el tequila y hielo picado, revuelve, completa con soda y decora con una ramita de menta.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"mojito",
+        "why":"El original, con ron."
+      },
+      {
+        "id":"tequila-smash",
+        "why":"Más corto y más fuerte, sin soda."
+      }
+    ]
   },
   {
     "id":"tequila-highball",
     "cocktail":"Tequila Highball",
+    "hook":"Tequila y soda sobre hielo, con un gajo de cítrico. Tan simple como puede ser un trago, así que el tequila tiene que ser bueno.",
     "recipe1":"60 ml (2 oz) tequila, completar con soda",
     "recipe2":"Prepara sobre hielo en un vaso highball y decora con un gajo de toronja o limón.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"ranch-water",
+        "why":"Suma jugo de limón. Más ácido."
+      },
+      {
+        "id":"vodka-tonic",
+        "why":"Vodka y tónica. Otra clase de simpleza."
+      }
+    ]
   },
   {
     "id":"pepino-margarita",
     "cocktail":"Pepino Margarita",
+    "hook":"Tequila, limón, agave y pepino fresco. Una Margarita más fresca y más verde para los días de calor.",
     "recipe1":"60 ml (2 oz) tequila, 22.5 ml (0.75 oz) jugo de limón, 15 ml (0.5 oz) jarabe de agave, 3 rodajas de pepino",
     "recipe2":"Machaca el pepino, agita con los demás ingredientes y hielo, cuela en un vaso rocks, y decora con una rodaja de pepino.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"spicy-margarita",
+        "why":"Jalapeño en lugar de pepino. Picante en vez de fresca."
+      },
+      {
+        "id":"margarita",
+        "why":"La original, con licor de naranja y sal."
+      }
+    ]
   },
   {
     "id":"cantarito",
     "cocktail":"Cantarito",
+    "hook":"Tequila con limón, naranja y toronja, y refresco de toronja encima, en un jarrito de barro. Una Paloma vestida de fiesta.",
     "recipe1":"60 ml (2 oz) tequila, 30 ml (1 oz) jugo de limón, 30 ml (1 oz) jugo de naranja, 30 ml (1 oz) jugo de toronja, pizca de sal, completar con refresco de toronja",
     "recipe2":"Prepara en una taza de barro o vaso highball sobre hielo y decora con rodajas de cítricos.",
-    "baseSpirit":"Tequila"
+    "baseSpirit":"Tequila",
+    "tryNext":[
+      {
+        "id":"paloma",
+        "why":"La versión más simple. Solo limón y refresco de toronja."
+      },
+      {
+        "id":"tequila-sunrise",
+        "why":"Tequila y jugo de naranja, más dulce."
+      }
+    ]
   },
   {
     "id":"old-fashioned",
@@ -1269,9 +1478,20 @@
   {
     "id":"whiskey-sour",
     "cocktail":"Whiskey Sour",
+    "hook":"Bourbon, limón amarillo y azúcar. Ácido, intenso y el molde con el que se construyó media barra.",
     "recipe1":"60 ml (2 oz) bourbon, 22.5 ml (0.75 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, clara de huevo opcional",
     "recipe2":"Agita (en seco primero si usas clara), cuela en un vaso rocks o copa coupe, y decora con una cereza o twist de limón amarillo.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"new-york-sour",
+        "why":"El mismo trago, bajo una capa de vino tinto."
+      },
+      {
+        "id":"gold-rush",
+        "why":"Miel en lugar de azúcar. Más redondo."
+      }
+    ]
   },
   {
     "id":"manhattan",
@@ -1294,204 +1514,523 @@
   {
     "id":"mint-julep",
     "cocktail":"Mint Julep",
+    "hook":"Bourbon, menta y azúcar sobre una montaña de hielo picado. Fuerte, helado y puro Kentucky.",
     "recipe1":"60 ml (2 oz) bourbon, 15 ml (0.5 oz) jarabe simple, 8 a 10 hojas de menta",
     "recipe2":"Machaca la menta y el jarabe en un vaso julep, añade hielo picado y bourbon, y decora con un ramo de menta.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"whiskey-smash",
+        "why":"Suma limón amarillo. Más brillante y más fácil."
+      },
+      {
+        "id":"mojito",
+        "why":"Ron, menta y limón con soda. Más ligero."
+      }
+    ]
   },
   {
     "id":"boulevardier",
     "cocktail":"Boulevardier",
+    "hook":"Whiskey, Campari y vermut dulce. Un Negroni con las luces bajas.",
     "recipe1":"30 ml (1 oz) bourbon o rye, 30 ml (1 oz) Campari, 30 ml (1 oz) vermut dulce",
     "recipe2":"Revuelve con hielo, cuela en un vaso rocks o copa coupe, y decora con un twist de naranja.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"Ginebra en lugar de whiskey. Más brillante y más amargo."
+      },
+      {
+        "id":"manhattan",
+        "why":"Sin Campari. Más suave y más redondo."
+      }
+    ]
   },
   {
     "id":"sazerac",
     "cocktail":"Sazerac",
+    "hook":"Whiskey rye, azúcar y amargo de Peychaud en un vaso enjuagado con absenta. Nueva Orleans en un trago corto y serio.",
     "recipe1":"60 ml (2 oz) whiskey rye, 1 terrón de azúcar, 2 golpes de amargo de Peychaud, enjuague de absenta",
     "recipe2":"Machaca el azúcar y el amargo, añade whiskey y hielo, revuelve, cuela en un vaso rocks enjuagado con absenta, y decora con cáscara de limón amarillo.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"old-fashioned",
+        "why":"Bourbon y Angostura, con hielo. Más amable."
+      },
+      {
+        "id":"manhattan",
+        "why":"Whiskey rye y vermut dulce, servido en copa."
+      }
+    ]
   },
   {
     "id":"irish-coffee",
     "cocktail":"Irish Coffee",
+    "hook":"Café caliente, whiskey irlandés y azúcar bajo una capa de crema. Cálido, fuerte y hecho para beberse a través de la crema.",
     "recipe1":"45 ml (1.5 oz) whiskey irlandés, 120 ml (4 oz) café caliente, 15 ml (0.5 oz) jarabe demerara, crema batida",
     "recipe2":"Prepara en una taza caliente, revuelve y coloca con cuidado la crema batida encima.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"espresso-martini",
+        "why":"Café frío, agitado con vodka."
+      },
+      {
+        "id":"hot-buttered-rum",
+        "why":"Caliente, especiado y hecho con ron."
+      }
+    ]
   },
   {
     "id":"rob-roy",
     "cocktail":"Rob Roy",
+    "hook":"Un Manhattan hecho con whisky escocés. Malteado, un poco ahumado e igual de suave.",
     "recipe1":"60 ml (2 oz) whisky escocés, 30 ml (1 oz) vermut dulce, 2 golpes de amargo de Angostura",
     "recipe2":"Revuelve con hielo, cuela en una copa coupe, y decora con una cereza.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"manhattan",
+        "why":"El original, con whiskey rye."
+      },
+      {
+        "id":"rusty-nail",
+        "why":"Whisky escocés y Drambuie. Más dulce y más simple."
+      }
+    ]
   },
   {
     "id":"penicillin",
     "cocktail":"Penicillin",
+    "hook":"Whisky escocés, limón amarillo, miel y jengibre, con un toque ahumado de Islay. Dulce, ácido, picante y ahumado a la vez.",
     "recipe1":"60 ml (2 oz) whisky escocés blended, 22.5 ml (0.75 oz) jugo de limón amarillo, 22.5 ml (0.75 oz) jarabe de miel y jengibre, 7.5 ml (0.25 oz) whisky escocés de Islay",
     "recipe2":"Agita y cuela en un vaso rocks con hielo, vierte con cuidado el whisky escocés de Islay encima, y decora con jengibre confitado.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"gold-rush",
+        "why":"Bourbon, limón amarillo y miel. Sin humo y sin jengibre."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"La versión sencilla. Solo bourbon, limón amarillo y azúcar."
+      }
+    ]
   },
   {
     "id":"gold-rush",
     "cocktail":"Gold Rush",
+    "hook":"Bourbon, limón amarillo y miel. Un Whiskey Sour con un dulzor más suave y redondo.",
     "recipe1":"60 ml (2 oz) bourbon, 22.5 ml (0.75 oz) jugo de limón amarillo, 22.5 ml (0.75 oz) jarabe de miel",
     "recipe2":"Agita con hielo, cuela en un vaso rocks, y sirve sobre hielo.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"bees-knees",
+        "why":"Ginebra en lugar de bourbon. Más ligero."
+      },
+      {
+        "id":"penicillin",
+        "why":"Se suman el whisky escocés, el jengibre y el humo."
+      }
+    ]
   },
   {
     "id":"brown-derby",
     "cocktail":"Brown Derby",
+    "hook":"Bourbon, toronja y miel. Entre amargo y dulce, brillante y con aire del viejo Hollywood.",
     "recipe1":"45 ml (1.5 oz) bourbon, 30 ml (1 oz) jugo de toronja, 15 ml (0.5 oz) jarabe de miel",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con un twist de toronja.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"gold-rush",
+        "why":"Limón amarillo en lugar de toronja. Más ácido."
+      },
+      {
+        "id":"hemingway-daiquiri",
+        "why":"Ron con toronja y limón."
+      }
+    ]
   },
   {
     "id":"new-york-sour",
     "cocktail":"New York Sour",
+    "hook":"Un Whiskey Sour bajo una capa de vino tinto. Ácido, frutal y precioso en el vaso.",
     "recipe1":"60 ml (2 oz) rye o bourbon, 22.5 ml (0.75 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, 15 ml (0.5 oz) vino tinto",
     "recipe2":"Agita whiskey, limón amarillo y jarabe con hielo, cuela en un vaso rocks, y vierte con cuidado el vino tinto encima.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"whiskey-sour",
+        "why":"El mismo trago, sin el vino."
+      },
+      {
+        "id":"penicillin",
+        "why":"Otro sour con una capa encima, esta vez ahumada."
+      }
+    ]
   },
   {
     "id":"paper-plane",
     "cocktail":"Paper Plane",
+    "hook":"Bourbon, Aperol, amaro y limón amarillo en partes iguales. Amargo, ácido, dulce y en perfecto equilibrio.",
     "recipe1":"22.5 ml (0.75 oz) bourbon, 22.5 ml (0.75 oz) Aperol, 22.5 ml (0.75 oz) Amaro Nonino, 22.5 ml (0.75 oz) jugo de limón amarillo",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con un twist de limón amarillo.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"last-word",
+        "why":"Partes iguales otra vez, con ginebra y Chartreuse."
+      },
+      {
+        "id":"boulevardier",
+        "why":"Whiskey y Campari, revueltos. Más fuerte."
+      }
+    ]
   },
   {
     "id":"rusty-nail",
     "cocktail":"Rusty Nail",
+    "hook":"Whisky escocés y Drambuie sobre hielo. Con notas de miel y hierbas, hecho para beber despacio.",
     "recipe1":"45 ml (1.5 oz) whisky escocés, 22.5 ml (0.75 oz) Drambuie",
     "recipe2":"Prepara en un vaso rocks sobre hielo y revuelve suavemente.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"godfather",
+        "why":"Amaretto en lugar de Drambuie. Almendra en vez de miel."
+      },
+      {
+        "id":"rob-roy",
+        "why":"Whisky escocés con vermut dulce, servido en copa."
+      }
+    ]
   },
   {
     "id":"whiskey-smash",
     "cocktail":"Whiskey Smash",
+    "hook":"Bourbon, limón amarillo y menta sobre hielo. Un Julep que aprendió a relajarse.",
     "recipe1":"60 ml (2 oz) bourbon, 22.5 ml (0.75 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, 4 a 6 hojas de menta",
     "recipe2":"Machaca la menta y el limón amarillo, agita con whiskey y hielo, cuela en un vaso rocks, y decora con menta.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"mint-julep",
+        "why":"Sin limón amarillo. Más fuerte y más helado."
+      },
+      {
+        "id":"basil-smash",
+        "why":"Ginebra y albahaca. El primo verde."
+      }
+    ]
   },
   {
     "id":"john-collins",
     "cocktail":"John Collins",
+    "hook":"Whiskey, limón amarillo, azúcar y soda en vaso largo. Un Tom Collins con más peso.",
     "recipe1":"60 ml (2 oz) bourbon o rye, 30 ml (1 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, completar con soda",
     "recipe2":"Agita con hielo, cuela en un vaso Collins con hielo, y completa con soda y un gajo de limón amarillo.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"tom-collins",
+        "why":"El original, con ginebra. Más ligero."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"Sin soda. Más corto y más fuerte."
+      }
+    ]
   },
   {
     "id":"godfather",
     "cocktail":"Godfather",
+    "hook":"Whisky escocés y amaretto sobre hielo. Humo, almendra y nada más que estorbe.",
     "recipe1":"45 ml (1.5 oz) whisky escocés, 15 ml (0.5 oz) amaretto",
     "recipe2":"Prepara en un vaso rocks sobre hielo y revuelve suavemente.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"godmother",
+        "why":"Vodka en lugar de whisky escocés. Más suave."
+      },
+      {
+        "id":"rusty-nail",
+        "why":"Drambuie en lugar de amaretto. Miel y hierbas."
+      }
+    ]
   },
   {
     "id":"brooklyn",
     "cocktail":"Brooklyn",
+    "hook":"Whiskey rye, vermut seco, marrasquino y un amaro amargo. Un Manhattan más seco y más complejo.",
     "recipe1":"60 ml (2 oz) rye, 22.5 ml (0.75 oz) vermut seco, 7.5 ml (0.25 oz) licor de marrasquino, 7.5 ml (0.25 oz) Amer Picon o Amaro",
     "recipe2":"Revuelve con hielo, cuela en una copa coupe, y decora con una cereza o twist de naranja.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"manhattan",
+        "why":"Vermut dulce y amargo de Angostura. Más simple y más redondo."
+      },
+      {
+        "id":"algonquin",
+        "why":"Whiskey rye y vermut seco, con piña."
+      }
+    ]
   },
   {
     "id":"algonquin",
     "cocktail":"Algonquin",
+    "hook":"Whiskey rye, vermut seco y jugo de piña. Seco, apenas tropical y con el nombre de un famoso hotel de Nueva York.",
     "recipe1":"45 ml (1.5 oz) rye, 22.5 ml (0.75 oz) vermut seco, 22.5 ml (0.75 oz) jugo de piña",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y sirve.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"brooklyn",
+        "why":"Whiskey rye y vermut seco, revuelto y amargo."
+      },
+      {
+        "id":"brown-derby",
+        "why":"Bourbon con toronja y miel."
+      }
+    ]
   },
   {
     "id":"man-o-war",
     "cocktail":"Man o' War",
+    "hook":"Bourbon, licor de naranja, vermut dulce y limón amarillo. Brillante, intenso y con el nombre de un caballo campeón.",
     "recipe1":"60 ml (2 oz) bourbon, 15 ml (0.5 oz) licor de naranja, 15 ml (0.5 oz) vermut dulce, 15 ml (0.5 oz) jugo de limón amarillo",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con cereza o cáscara de limón amarillo.",
-    "baseSpirit":"Whiskey"
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Cognac, licor de naranja y limón amarillo."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"Solo bourbon, limón amarillo y azúcar."
+      }
+    ]
   },
   {
     "id":"stinger",
     "cocktail":"Stinger",
+    "hook":"Cognac y crème de menthe blanca. Fresco, mentolado y el clásico último trago de la noche.",
     "recipe1":"60 ml (2 oz) Cognac, 22.5 ml (0.75 oz) crème de menthe blanca",
     "recipe2":"Agita con hielo, cuela en un vaso rocks o copa coupe, y sirve sin decoración.",
-    "baseSpirit":"Brandy"
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"french-connection",
+        "why":"Amaretto en lugar de menta. Más cálido."
+      },
+      {
+        "id":"grasshopper",
+        "why":"Menta otra vez, con chocolate y crema."
+      }
+    ]
   },
   {
     "id":"sidecar",
     "cocktail":"Sidecar",
+    "hook":"Cognac, licor de naranja y limón amarillo, con borde de azúcar. Intenso, ácido y elegante sin esfuerzo.",
     "recipe1":"60 ml (2 oz) Cognac, 30 ml (1 oz) licor de naranja, 22.5 ml (0.75 oz) jugo de limón amarillo",
     "recipe2":"Agita con hielo, cuela en una copa coupe con borde azucarado, y decora con cáscara de naranja.",
-    "baseSpirit":"Brandy"
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"between-the-sheets",
+        "why":"Suma ron. Más fuerte y un poco más atrevido."
+      },
+      {
+        "id":"white-lady",
+        "why":"Ginebra en lugar de Cognac. Más fresco."
+      }
+    ]
   },
   {
     "id":"between-the-sheets",
     "cocktail":"Between the Sheets",
+    "hook":"Cognac, ron, licor de naranja y limón amarillo. Un Sidecar con un segundo destilado y un guiño.",
     "recipe1":"30 ml (1 oz) Cognac, 30 ml (1 oz) ron, 30 ml (1 oz) licor de naranja, 22.5 ml (0.75 oz) jugo de limón amarillo",
     "recipe2":"Agita con hielo, cuela en una copa coupe, y decora con un twist de limón amarillo.",
-    "baseSpirit":"Brandy"
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Solo Cognac. Más refinado."
+      },
+      {
+        "id":"scorpion",
+        "why":"Ron y brandy otra vez, con ánimo tiki."
+      }
+    ]
   },
   {
     "id":"french-connection",
     "cocktail":"French Connection",
+    "hook":"Cognac y amaretto sobre hielo. Cálido, con sabor a nuez y hecho para después de la cena.",
     "recipe1":"45 ml (1.5 oz) Cognac, 22.5 ml (0.75 oz) amaretto",
     "recipe2":"Prepara sobre hielo en un vaso rocks y revuelve suavemente.",
-    "baseSpirit":"Brandy"
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"godfather",
+        "why":"Whisky escocés en lugar de Cognac. Más ahumado."
+      },
+      {
+        "id":"stinger",
+        "why":"Cognac con menta. Más fresco."
+      }
+    ]
   },
   {
     "id":"b-52",
     "cocktail":"B-52",
+    "hook":"Licor de café, crema irlandesa y licor de naranja en tres capas limpias. Un postre que se termina de un trago.",
     "recipe1":"15 ml (0.5 oz) licor de café, 15 ml (0.5 oz) crema irlandesa, 15 ml (0.5 oz) licor de naranja",
     "recipe2":"Coloca cuidadosamente los ingredientes en capas en un vaso de shot y sirve sin decoración.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"mudslide",
+        "why":"Los mismos sabores, agitados con vodka sobre hielo."
+      },
+      {
+        "id":"sambuca-con-la-mosca",
+        "why":"Otro shot para la sobremesa. Anís y granos de café."
+      }
+    ]
   },
   {
     "id":"mudslide",
     "cocktail":"Mudslide",
+    "hook":"Vodka, licor de café y crema irlandesa. Una malteada para adultos.",
     "recipe1":"30 ml (1 oz) vodka, 30 ml (1 oz) licor de café, 30 ml (1 oz) crema irlandesa",
     "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo, y decora con virutas de chocolate o jarabe.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"white-russian",
+        "why":"Crema natural en lugar de crema irlandesa. Menos dulce."
+      },
+      {
+        "id":"b-52",
+        "why":"Tres capas en un vaso de shot."
+      }
+    ]
   },
   {
     "id":"amaretto-sour",
     "cocktail":"Amaretto Sour",
+    "hook":"Amaretto, limón amarillo y un poco de azúcar. Almendra dulce, cortada con un cítrico brillante.",
     "recipe1":"60 ml (2 oz) amaretto, 22.5 ml (0.75 oz) jugo de limón amarillo, 7.5 ml (0.25 oz) jarabe simple",
     "recipe2":"Agita con hielo, cuela en un vaso rocks, y decora con una cereza y rodaja de limón amarillo.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"midori-sour",
+        "why":"Licor de melón en lugar de amaretto."
+      },
+      {
+        "id":"whiskey-sour",
+        "why":"Bourbon en lugar de amaretto. Más seco y más fuerte."
+      }
+    ]
   },
   {
     "id":"nutty-russian",
     "cocktail":"Nutty Russian",
+    "hook":"Licor de avellana, vodka y crema. Un White Russian con sabor a praliné.",
     "recipe1":"30 ml (1 oz) licor de avellana, 30 ml (1 oz) vodka, 30 ml (1 oz) crema",
     "recipe2":"Agita con hielo, cuela en un vaso rocks con hielo, y decora con nuez moscada rallada.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"white-russian",
+        "why":"Café en lugar de avellana."
+      },
+      {
+        "id":"mudslide",
+        "why":"Café y crema irlandesa. Más rico."
+      }
+    ]
   },
   {
     "id":"grasshopper",
     "cocktail":"Grasshopper",
+    "hook":"Crème de menthe, crème de cacao y crema. Menta con chocolate en una copa, y verde sin pedir disculpas.",
     "recipe1":"30 ml (1 oz) crème de menthe verde, 30 ml (1 oz) crème de cacao blanca, 30 ml (1 oz) crema",
     "recipe2":"Agita con hielo, cuela en una copa coupe fría, y decora con menta o chocolate.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"golden-cadillac",
+        "why":"Galliano en lugar de menta. Vainilla y chocolate."
+      },
+      {
+        "id":"stinger",
+        "why":"Menta y Cognac. Sin crema y mucho más fuerte."
+      }
+    ]
   },
   {
     "id":"golden-cadillac",
     "cocktail":"Golden Cadillac",
+    "hook":"Galliano, crème de cacao blanca y crema. Vainilla, chocolate y puro glamour de los años cincuenta.",
     "recipe1":"30 ml (1 oz) Galliano, 30 ml (1 oz) crème de cacao blanca, 30 ml (1 oz) crema",
     "recipe2":"Agita con hielo, cuela en una copa coupe fría, y sirve.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"grasshopper",
+        "why":"Menta en lugar de Galliano. Verde en vez de dorado."
+      },
+      {
+        "id":"harvey-wallbanger",
+        "why":"Galliano con vodka y jugo de naranja."
+      }
+    ]
   },
   {
     "id":"midori-sour",
     "cocktail":"Midori Sour",
+    "hook":"Licor de melón, limón amarillo y azúcar. Verde neón, agridulce y muy de los ochenta.",
     "recipe1":"60 ml (2 oz) Midori, 30 ml (1 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple",
     "recipe2":"Agita con hielo, cuela en un vaso rocks, y decora con una cereza o rodaja de limón amarillo.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"amaretto-sour",
+        "why":"Almendra en lugar de melón."
+      },
+      {
+        "id":"blue-lagoon",
+        "why":"Azul eléctrico, con vodka y limonada."
+      }
+    ]
   },
   {
     "id":"sambuca-con-la-mosca",
     "cocktail":"Sambuca con la Mosca",
+    "hook":"Sambuca con tres granos de café flotando encima. Anís dulce, un toque amargo y crujiente, y toda una tradición italiana.",
     "recipe1":"45 ml (1.5 oz) Sambuca, 3 granos de café",
     "recipe2":"Sirve la Sambuca en un vaso de shot con 3 granos de café como decoración.",
-    "baseSpirit":"Liqueur"
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"b-52",
+        "why":"Un shot en capas. Café, crema y naranja."
+      },
+      {
+        "id":"stinger",
+        "why":"Otro clásico de sobremesa. Cognac y menta."
+      }
+    ]
   }
 ]

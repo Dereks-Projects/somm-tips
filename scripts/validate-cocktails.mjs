@@ -19,6 +19,8 @@
   Warnings are worth a look but do not block a commit.
            Exit code 0 unless --strict is passed.
 
+  Every drink must carry a hook and at least one "try next" pick.
+
   House style enforced here: no em dashes, no en dashes (write
   "4 to 6 oz"), straight apostrophes and quotes only, and no drink
   name used twice.
@@ -56,8 +58,11 @@ const ALLOWED_BASE_SPIRITS = [
 ];
 
 const REQUIRED_FIELDS = ["id", "cocktail", "recipe1", "recipe2", "baseSpirit"];
-const OPTIONAL_FIELDS = ["hook", "tryNext"];
-const ALLOWED_FIELDS = [...REQUIRED_FIELDS, ...OPTIONAL_FIELDS];
+/* The voice of the card: a hook line and the "try next" picks.
+   Required on every drink. Checked separately from REQUIRED_FIELDS
+   because "tryNext" is a list, not a string. */
+const VOICE_FIELDS = ["hook", "tryNext"];
+const ALLOWED_FIELDS = [...REQUIRED_FIELDS, ...VOICE_FIELDS];
 
 const ID_PATTERN = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const HOOK_MAX_LENGTH = 130;
@@ -200,6 +205,12 @@ function checkFile(lang, drinks) {
       !ALLOWED_BASE_SPIRITS.includes(drink.baseSpirit)
     ) {
       error(`${label}: baseSpirit "${drink.baseSpirit}" has no filter. Allowed: ${ALLOWED_BASE_SPIRITS.join(", ")}`);
+    }
+
+    for (const field of VOICE_FIELDS) {
+      if (!(field in drink)) {
+        error(`${label}: missing "${field}". Every drink needs a hook and try next picks`);
+      }
     }
 
     if ("hook" in drink) {
