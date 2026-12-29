@@ -2032,5 +2032,293 @@
         "why":"Another after-dinner classic. Cognac and mint."
       }
     ]
+  },
+  {
+    "id":"americano",
+    "cocktail":"Americano",
+    "hook":"Campari, sweet vermouth, and soda. Bitter, light, and the drink the Negroni grew out of.",
+    "recipe1":"1.5 oz Campari, 1.5 oz sweet vermouth, top with soda water",
+    "recipe2":"Build over ice in a highball glass, top with soda, and garnish with an orange slice.",
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"Gin in place of soda. Much stronger."
+      },
+      {
+        "id":"negroni-sbagliato",
+        "why":"Prosecco in place of soda."
+      }
+    ]
+  },
+  {
+    "id":"garibaldi",
+    "cocktail":"Garibaldi",
+    "hook":"Campari and fresh orange juice. Two ingredients, bitter and sweet, red and gold.",
+    "recipe1":"1.5 oz Campari, 4 oz fresh orange juice",
+    "recipe2":"Build over ice in a highball glass, stir, and garnish with an orange wedge.",
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"americano",
+        "why":"Vermouth and soda in place of orange juice."
+      },
+      {
+        "id":"screwdriver",
+        "why":"Vodka in place of Campari. No bitterness."
+      }
+    ]
+  },
+  {
+    "id":"aperol-spritz",
+    "cocktail":"Aperol Spritz",
+    "hook":"Prosecco, Aperol, and soda over ice. Bittersweet, bright orange, and the taste of an Italian summer evening.",
+    "recipe1":"3 oz Prosecco, 2 oz Aperol, 1 oz soda water",
+    "recipe2":"Build over ice in a wine glass, stir gently, and garnish with an orange slice.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"hugo-spritz",
+        "why":"Elderflower and mint in place of Aperol. Floral, not bitter."
+      },
+      {
+        "id":"negroni-sbagliato",
+        "why":"Campari and sweet vermouth. Darker and more bitter."
+      }
+    ]
+  },
+  {
+    "id":"hugo-spritz",
+    "cocktail":"Hugo Spritz",
+    "hook":"Prosecco, elderflower, mint, and soda. Light, floral, and the gentlest spritz there is.",
+    "recipe1":"4 oz Prosecco, 1 oz elderflower liqueur, 1 oz soda water, 6 to 8 mint leaves",
+    "recipe2":"Build over ice in a wine glass with the mint, stir gently, and garnish with a lime wheel.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"aperol-spritz",
+        "why":"Aperol in place of elderflower. Bitter and orange."
+      },
+      {
+        "id":"mojito",
+        "why":"Mint and lime with rum. Stronger."
+      }
+    ]
+  },
+  {
+    "id":"negroni-sbagliato",
+    "cocktail":"Negroni Sbagliato",
+    "hook":"A Negroni with Prosecco where the gin should be. Lighter, bubbly, and a happy mistake.",
+    "recipe1":"1 oz Campari, 1 oz sweet vermouth, 1 oz Prosecco",
+    "recipe2":"Build Campari and vermouth over ice in a rocks glass, top with Prosecco, stir gently, and garnish with an orange slice.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"The original, with gin. Stronger."
+      },
+      {
+        "id":"americano",
+        "why":"Soda in place of Prosecco. Lighter still."
+      }
+    ]
+  },
+  {
+    "id":"mimosa",
+    "cocktail":"Mimosa",
+    "hook":"Sparkling wine and orange juice in equal parts. Brunch does not start without it.",
+    "recipe1":"3 oz sparkling wine, 3 oz orange juice",
+    "recipe2":"Pour the orange juice into a flute and top slowly with chilled sparkling wine.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"bellini",
+        "why":"Peach in place of orange. Softer and more elegant."
+      },
+      {
+        "id":"screwdriver",
+        "why":"Vodka and orange juice. No bubbles."
+      }
+    ]
+  },
+  {
+    "id":"bellini",
+    "cocktail":"Bellini",
+    "hook":"Prosecco and white peach pur\u00e9e. Soft, fragrant, and born in Venice.",
+    "recipe1":"4 oz Prosecco, 2 oz white peach pur\u00e9e",
+    "recipe2":"Pour the peach pur\u00e9e into a chilled flute, top slowly with Prosecco, and stir gently.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"mimosa",
+        "why":"Orange juice in place of peach. Brighter."
+      },
+      {
+        "id":"kir-royale",
+        "why":"Blackcurrant and Champagne. Drier."
+      }
+    ]
+  },
+  {
+    "id":"kir-royale",
+    "cocktail":"Kir Royale",
+    "hook":"Champagne with a little blackcurrant liqueur. Deep pink, lightly sweet, and very French.",
+    "recipe1":"0.5 oz cr\u00e8me de cassis, 5 oz Champagne",
+    "recipe2":"Pour the cr\u00e8me de cassis into a flute and top slowly with chilled Champagne.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"champagne-cocktail",
+        "why":"Sugar and bitters in place of cassis. Drier."
+      },
+      {
+        "id":"bellini",
+        "why":"Peach and Prosecco. Softer."
+      }
+    ]
+  },
+  {
+    "id":"champagne-cocktail",
+    "cocktail":"Champagne Cocktail",
+    "hook":"A bitters-soaked sugar cube under a stream of Champagne. One of the oldest cocktails there is, and still a showpiece.",
+    "recipe1":"1 sugar cube, 3 dashes Angostura bitters, 5 oz Champagne",
+    "recipe2":"Soak the sugar cube with bitters in a flute, top slowly with chilled Champagne, and garnish with a lemon twist.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"french-75",
+        "why":"Champagne with gin and lemon. Stronger."
+      },
+      {
+        "id":"kir-royale",
+        "why":"Blackcurrant in place of bitters. Fruitier."
+      }
+    ]
+  },
+  {
+    "id":"death-in-the-afternoon",
+    "cocktail":"Death in the Afternoon",
+    "hook":"Absinthe topped with Champagne until it clouds. Hemingway's invention, and stronger than its bubbles suggest.",
+    "recipe1":"1 oz absinthe, 4 oz Champagne",
+    "recipe2":"Pour the absinthe into a flute and top slowly with chilled Champagne until it turns cloudy.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"champagne-cocktail",
+        "why":"Bitters and sugar in place of absinthe. Gentler."
+      },
+      {
+        "id":"sazerac",
+        "why":"Rye with an absinthe rinse. No bubbles."
+      }
+    ]
+  },
+  {
+    "id":"sangria",
+    "cocktail":"Sangria",
+    "hook":"Red wine, brandy, citrus, and fruit that has had time to soak. Spain's party in a pitcher.",
+    "recipe1":"4 oz red wine, 0.5 oz brandy, 1 oz orange juice, 0.5 oz simple syrup, chopped orange and apple",
+    "recipe2":"Stir everything together over ice in a wine glass. For a pitcher, multiply by six and let the fruit soak for an hour.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"tinto-de-verano",
+        "why":"Just red wine and lemon soda. Lighter and quicker."
+      },
+      {
+        "id":"clerico",
+        "why":"The white wine version, from South America."
+      }
+    ]
+  },
+  {
+    "id":"tinto-de-verano",
+    "cocktail":"Tinto de Verano",
+    "hook":"Red wine and lemon soda over ice. The everyday summer drink of Spain, lighter and simpler than Sangria.",
+    "recipe1":"3 oz red wine, 3 oz lemon soda",
+    "recipe2":"Build over ice in a highball glass and garnish with a lemon slice.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"sangria",
+        "why":"Brandy, juice, and fruit. Richer."
+      },
+      {
+        "id":"kalimotxo",
+        "why":"Cola in place of lemon soda."
+      }
+    ]
+  },
+  {
+    "id":"kalimotxo",
+    "cocktail":"Kalimotxo",
+    "hook":"Red wine and cola in equal parts. A Basque favorite that sounds wrong and tastes right.",
+    "recipe1":"3 oz red wine, 3 oz cola",
+    "recipe2":"Build over ice in a highball glass, stir gently, and garnish with a lemon slice.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"tinto-de-verano",
+        "why":"Lemon soda in place of cola. Fresher."
+      },
+      {
+        "id":"cuba-libre",
+        "why":"Rum and cola with lime."
+      }
+    ]
+  },
+  {
+    "id":"rebujito",
+    "cocktail":"Rebujito",
+    "hook":"Dry sherry, lemon-lime soda, and mint. Crisp, salty-edged, and the drink of Seville's spring fair.",
+    "recipe1":"2 oz fino or manzanilla sherry, 4 oz lemon-lime soda, 6 to 8 mint leaves",
+    "recipe2":"Build over ice in a highball glass with the mint and stir gently.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"tinto-de-verano",
+        "why":"Red wine and lemon soda. Just as easy."
+      },
+      {
+        "id":"hugo-spritz",
+        "why":"Prosecco, elderflower, and mint."
+      }
+    ]
+  },
+  {
+    "id":"agua-de-valencia",
+    "cocktail":"Agua de Valencia",
+    "hook":"Cava and fresh orange juice with gin and vodka hiding inside. A Mimosa with a serious kick.",
+    "recipe1":"3 oz cava, 2 oz orange juice, 0.5 oz gin, 0.5 oz vodka, sugar to taste",
+    "recipe2":"Stir the orange juice, gin, vodka, and sugar over ice in a wine glass, then top with chilled cava. For a pitcher, multiply by six.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"mimosa",
+        "why":"Just sparkling wine and orange juice. Gentler."
+      },
+      {
+        "id":"french-75",
+        "why":"Gin, lemon, and Champagne."
+      }
+    ]
+  },
+  {
+    "id":"clerico",
+    "cocktail":"Cleric\u00f3",
+    "hook":"White wine, fresh fruit, and a little sugar over ice. The summer pitcher of Argentina and Uruguay.",
+    "recipe1":"4 oz white wine, 0.5 oz simple syrup, chopped fruit, splash of soda water",
+    "recipe2":"Stir the wine, syrup, and fruit over ice in a wine glass and top with soda. For a pitcher, multiply by six and let the fruit soak for an hour.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"sangria",
+        "why":"Red wine and brandy. Deeper."
+      },
+      {
+        "id":"hugo-spritz",
+        "why":"Prosecco with elderflower and mint."
+      }
+    ]
   }
 ]

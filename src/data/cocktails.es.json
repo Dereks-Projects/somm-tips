@@ -2032,5 +2032,293 @@
         "why":"Otro clásico de sobremesa. Cognac y menta."
       }
     ]
+  },
+  {
+    "id":"americano",
+    "cocktail":"Americano",
+    "hook":"Campari, vermut dulce y soda. Amargo, ligero y el trago del que nació el Negroni.",
+    "recipe1":"45 ml (1.5 oz) Campari, 45 ml (1.5 oz) vermut dulce, completar con soda",
+    "recipe2":"Prepara sobre hielo en un vaso highball, completa con soda y decora con una rodaja de naranja.",
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"Ginebra en lugar de soda. Mucho más fuerte."
+      },
+      {
+        "id":"negroni-sbagliato",
+        "why":"Prosecco en lugar de soda."
+      }
+    ]
+  },
+  {
+    "id":"garibaldi",
+    "cocktail":"Garibaldi",
+    "hook":"Campari y jugo de naranja fresco. Dos ingredientes, amargo y dulce, rojo y dorado.",
+    "recipe1":"45 ml (1.5 oz) Campari, 120 ml (4 oz) jugo de naranja fresco",
+    "recipe2":"Prepara sobre hielo en un vaso highball, revuelve y decora con un gajo de naranja.",
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"americano",
+        "why":"Vermut y soda en lugar de jugo de naranja."
+      },
+      {
+        "id":"screwdriver",
+        "why":"Vodka en lugar de Campari. Sin amargor."
+      }
+    ]
+  },
+  {
+    "id":"aperol-spritz",
+    "cocktail":"Aperol Spritz",
+    "hook":"Prosecco, Aperol y soda sobre hielo. Entre amargo y dulce, naranja brillante y con sabor a tarde de verano en Italia.",
+    "recipe1":"90 ml (3 oz) Prosecco, 60 ml (2 oz) Aperol, 30 ml (1 oz) soda",
+    "recipe2":"Prepara sobre hielo en una copa de vino, revuelve suavemente y decora con una rodaja de naranja.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"hugo-spritz",
+        "why":"Flor de saúco y menta en lugar de Aperol. Floral, no amargo."
+      },
+      {
+        "id":"negroni-sbagliato",
+        "why":"Campari y vermut dulce. Más oscuro y más amargo."
+      }
+    ]
+  },
+  {
+    "id":"hugo-spritz",
+    "cocktail":"Hugo Spritz",
+    "hook":"Prosecco, flor de saúco, menta y soda. Ligero, floral y el spritz más suave que existe.",
+    "recipe1":"120 ml (4 oz) Prosecco, 30 ml (1 oz) licor de flor de saúco, 30 ml (1 oz) soda, 6 a 8 hojas de menta",
+    "recipe2":"Prepara sobre hielo en una copa de vino con la menta, revuelve suavemente y decora con una rodaja de limón.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"aperol-spritz",
+        "why":"Aperol en lugar de flor de saúco. Amargo y anaranjado."
+      },
+      {
+        "id":"mojito",
+        "why":"Menta y limón con ron. Más fuerte."
+      }
+    ]
+  },
+  {
+    "id":"negroni-sbagliato",
+    "cocktail":"Negroni Sbagliato",
+    "hook":"Un Negroni con Prosecco donde debería ir la ginebra. Más ligero, burbujeante y un error afortunado.",
+    "recipe1":"30 ml (1 oz) Campari, 30 ml (1 oz) vermut dulce, 30 ml (1 oz) Prosecco",
+    "recipe2":"Prepara el Campari y el vermut sobre hielo en un vaso rocks, completa con Prosecco, revuelve suavemente y decora con una rodaja de naranja.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"El original, con ginebra. Más fuerte."
+      },
+      {
+        "id":"americano",
+        "why":"Soda en lugar de Prosecco. Aún más ligero."
+      }
+    ]
+  },
+  {
+    "id":"mimosa",
+    "cocktail":"Mimosa",
+    "hook":"Vino espumoso y jugo de naranja en partes iguales. El brunch no empieza sin ella.",
+    "recipe1":"90 ml (3 oz) vino espumoso, 90 ml (3 oz) jugo de naranja",
+    "recipe2":"Sirve el jugo de naranja en una copa flauta y completa lentamente con vino espumoso frío.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"bellini",
+        "why":"Durazno en lugar de naranja. Más suave y elegante."
+      },
+      {
+        "id":"screwdriver",
+        "why":"Vodka y jugo de naranja. Sin burbujas."
+      }
+    ]
+  },
+  {
+    "id":"bellini",
+    "cocktail":"Bellini",
+    "hook":"Prosecco y puré de durazno blanco. Suave, fragante y nacido en Venecia.",
+    "recipe1":"120 ml (4 oz) Prosecco, 60 ml (2 oz) puré de durazno blanco",
+    "recipe2":"Sirve el puré de durazno en una copa flauta fría, completa lentamente con Prosecco y revuelve suavemente.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"mimosa",
+        "why":"Jugo de naranja en lugar de durazno. Más brillante."
+      },
+      {
+        "id":"kir-royale",
+        "why":"Grosella negra y Champagne. Más seco."
+      }
+    ]
+  },
+  {
+    "id":"kir-royale",
+    "cocktail":"Kir Royale",
+    "hook":"Champagne con un poco de licor de grosella negra. Rosa intenso, apenas dulce y muy francés.",
+    "recipe1":"15 ml (0.5 oz) crème de cassis, 150 ml (5 oz) Champagne",
+    "recipe2":"Sirve la crème de cassis en una copa flauta y completa lentamente con Champagne frío.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"champagne-cocktail",
+        "why":"Azúcar y amargo en lugar de cassis. Más seco."
+      },
+      {
+        "id":"bellini",
+        "why":"Durazno y Prosecco. Más suave."
+      }
+    ]
+  },
+  {
+    "id":"champagne-cocktail",
+    "cocktail":"Champagne Cocktail",
+    "hook":"Un terrón de azúcar empapado en amargo bajo un chorro de Champagne. De los cócteles más antiguos, y todavía un espectáculo.",
+    "recipe1":"1 terrón de azúcar, 3 golpes de amargo de Angostura, 150 ml (5 oz) Champagne",
+    "recipe2":"Empapa el terrón de azúcar con el amargo en una copa flauta, completa lentamente con Champagne frío y decora con un twist de limón amarillo.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"french-75",
+        "why":"Champagne con ginebra y limón amarillo. Más fuerte."
+      },
+      {
+        "id":"kir-royale",
+        "why":"Grosella negra en lugar de amargo. Más frutal."
+      }
+    ]
+  },
+  {
+    "id":"death-in-the-afternoon",
+    "cocktail":"Death in the Afternoon",
+    "hook":"Absenta con Champagne hasta que se enturbia. Invento de Hemingway, y más fuerte de lo que sugieren sus burbujas.",
+    "recipe1":"30 ml (1 oz) absenta, 120 ml (4 oz) Champagne",
+    "recipe2":"Sirve la absenta en una copa flauta y completa lentamente con Champagne frío hasta que se enturbie.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"champagne-cocktail",
+        "why":"Amargo y azúcar en lugar de absenta. Más amable."
+      },
+      {
+        "id":"sazerac",
+        "why":"Whiskey rye con un enjuague de absenta. Sin burbujas."
+      }
+    ]
+  },
+  {
+    "id":"sangria",
+    "cocktail":"Sangría",
+    "hook":"Vino tinto, brandy, cítricos y fruta que tuvo tiempo de macerarse. La fiesta de España en una jarra.",
+    "recipe1":"120 ml (4 oz) vino tinto, 15 ml (0.5 oz) brandy, 30 ml (1 oz) jugo de naranja, 15 ml (0.5 oz) jarabe simple, naranja y manzana picadas",
+    "recipe2":"Revuelve todo sobre hielo en una copa de vino. Para una jarra, multiplica por seis y deja reposar la fruta una hora.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"tinto-de-verano",
+        "why":"Solo vino tinto y refresco de limón. Más ligero y más rápido."
+      },
+      {
+        "id":"clerico",
+        "why":"La versión con vino blanco, de Sudamérica."
+      }
+    ]
+  },
+  {
+    "id":"tinto-de-verano",
+    "cocktail":"Tinto de Verano",
+    "hook":"Vino tinto y refresco de limón sobre hielo. El trago de verano de todos los días en España, más ligero y simple que la Sangría.",
+    "recipe1":"90 ml (3 oz) vino tinto, 90 ml (3 oz) refresco de limón",
+    "recipe2":"Prepara sobre hielo en un vaso highball y decora con una rodaja de limón amarillo.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"sangria",
+        "why":"Brandy, jugo y fruta. Más rica."
+      },
+      {
+        "id":"kalimotxo",
+        "why":"Cola en lugar de refresco de limón."
+      }
+    ]
+  },
+  {
+    "id":"kalimotxo",
+    "cocktail":"Kalimotxo",
+    "hook":"Vino tinto y cola en partes iguales. Un favorito vasco que suena mal y sabe bien.",
+    "recipe1":"90 ml (3 oz) vino tinto, 90 ml (3 oz) cola",
+    "recipe2":"Prepara sobre hielo en un vaso highball, revuelve suavemente y decora con una rodaja de limón amarillo.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"tinto-de-verano",
+        "why":"Refresco de limón en lugar de cola. Más fresco."
+      },
+      {
+        "id":"cuba-libre",
+        "why":"Ron y cola con limón."
+      }
+    ]
+  },
+  {
+    "id":"rebujito",
+    "cocktail":"Rebujito",
+    "hook":"Jerez seco, refresco de limón y menta. Fresco, con un toque salino y el trago de la Feria de Abril de Sevilla.",
+    "recipe1":"60 ml (2 oz) jerez fino o manzanilla, 120 ml (4 oz) refresco de limón, 6 a 8 hojas de menta",
+    "recipe2":"Prepara sobre hielo en un vaso highball con la menta y revuelve suavemente.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"tinto-de-verano",
+        "why":"Vino tinto y refresco de limón. Igual de fácil."
+      },
+      {
+        "id":"hugo-spritz",
+        "why":"Prosecco, flor de saúco y menta."
+      }
+    ]
+  },
+  {
+    "id":"agua-de-valencia",
+    "cocktail":"Agua de Valencia",
+    "hook":"Cava y jugo de naranja fresco, con ginebra y vodka escondidos adentro. Una Mimosa con un golpe serio.",
+    "recipe1":"90 ml (3 oz) cava, 60 ml (2 oz) jugo de naranja, 15 ml (0.5 oz) ginebra, 15 ml (0.5 oz) vodka, azúcar al gusto",
+    "recipe2":"Revuelve el jugo de naranja, la ginebra, el vodka y el azúcar sobre hielo en una copa de vino, y completa con cava frío. Para una jarra, multiplica por seis.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"mimosa",
+        "why":"Solo vino espumoso y jugo de naranja. Más amable."
+      },
+      {
+        "id":"french-75",
+        "why":"Ginebra, limón amarillo y Champagne."
+      }
+    ]
+  },
+  {
+    "id":"clerico",
+    "cocktail":"Clericó",
+    "hook":"Vino blanco, fruta fresca y un poco de azúcar sobre hielo. La jarra de verano de Argentina y Uruguay.",
+    "recipe1":"120 ml (4 oz) vino blanco, 15 ml (0.5 oz) jarabe simple, fruta picada, un chorrito de soda",
+    "recipe2":"Revuelve el vino, el jarabe y la fruta sobre hielo en una copa de vino y completa con soda. Para una jarra, multiplica por seis y deja reposar la fruta una hora.",
+    "baseSpirit":"Wine",
+    "tryNext":[
+      {
+        "id":"sangria",
+        "why":"Vino tinto y brandy. Más profunda."
+      },
+      {
+        "id":"hugo-spritz",
+        "why":"Prosecco con flor de saúco y menta."
+      }
+    ]
   }
 ]
