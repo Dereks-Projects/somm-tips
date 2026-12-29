@@ -129,6 +129,7 @@ export const translations = {
       more: "More",
       ingredients: "Ingredients",
       preparation: "Preparation",
+      tryNext: "Try next",
       ecosystemText: "Explore more at",
     },
 
@@ -307,6 +308,7 @@ export const translations = {
       more: "Más",
       ingredients: "Ingredientes",
       preparation: "Preparación",
+      tryNext: "Qué probar después",
       ecosystemText: "Explora más en",
     },
 

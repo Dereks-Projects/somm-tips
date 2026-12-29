@@ -1,3 +1,5 @@
+/* src/components/Subpage.module.css */
+
 /* ============================================
    Shared Subpage Styles — Subpage.module.css
    ============================================
@@ -5,6 +7,7 @@
    - Page header (title + subtitle)
    - Filter bar (horizontal scrolling pills)
    - Collapsible cards
+   - Hook line and "try next" block inside an open card
    - Ecosystem footer link
    
    Imported by each subpage's page.js so we don't
@@ -110,6 +113,10 @@
   overflow: hidden;
   transition: border-color var(--transition-base),
     background-color var(--transition-base);
+
+  /* Keeps a card clear of the fixed header when a
+     "try next" jump scrolls it into view. */
+  scroll-margin-top: calc(var(--header-height) + var(--space-md));
 }
 
 .card:hover {
@@ -267,6 +274,93 @@
   margin-bottom: var(--space-xs);
 }
 
+/* --- Hook (the selling line at the top of an open card) --- */
+.hook {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--color-accent);
+  margin-bottom: var(--space-lg);
+}
+
+/* --- Try Next (related drinks at the bottom of an open card) --- */
+.tryNext {
+  margin-top: var(--space-lg);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-accent);
+}
+
+.tryNextLabel {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  margin-bottom: var(--space-sm);
+}
+
+.tryNextList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.tryNextItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  width: 100%;
+  padding: 0.75rem var(--space-md);
+  text-align: left;
+  color: var(--color-text-primary);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast),
+    border-color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tryNextItem:hover {
+  background: var(--color-surface-hover);
+  border-color: var(--color-accent-border);
+}
+
+.tryNextItem:active {
+  background: var(--color-surface-active);
+}
+
+.tryNextBody {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tryNextName {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.tryNextWhy {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+  margin-top: 2px;
+}
+
+.tryNextArrow {
+  flex-shrink: 0;
+  color: var(--color-accent);
+  transition: transform var(--transition-fast);
+}
+
+.tryNextItem:hover .tryNextArrow {
+  transform: translateX(3px);
+}
+
 /* --- Ecosystem Link --- */
 .ecosystemLink {
   text-align: center;
@@ -305,6 +399,19 @@
 
   .cardName {
     font-size: 1rem;
+  }
+
+  .hook {
+    font-size: 1.0625rem;
+  }
+
+  /* Side by side on desktop, where the card is wide. */
+  .tryNextList {
+    flex-direction: row;
+  }
+
+  .tryNextItem {
+    flex: 1 1 0;
   }
 }
 
