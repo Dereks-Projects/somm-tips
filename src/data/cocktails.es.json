@@ -378,6 +378,24 @@
     ]
   },
   {
+    "id":"long-island-iced-tea",
+    "cocktail":"Long Island Iced Tea",
+    "hook":"Cuatro destilados, triple sec, limón amarillo y un chorrito de cola. Parece té helado y no se comporta como tal.",
+    "recipe1":"15 ml (0.5 oz) vodka, 15 ml (0.5 oz) ginebra, 15 ml (0.5 oz) ron claro, 15 ml (0.5 oz) tequila, 15 ml (0.5 oz) triple sec, 22.5 ml (0.75 oz) jugo de limón amarillo, 15 ml (0.5 oz) jarabe simple, completar con cola",
+    "recipe2":"Agita todo menos la cola con hielo, cuela en un vaso highball sobre hielo fresco, completa con cola y decora con un gajo de limón amarillo.",
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"cuba-libre",
+        "why":"Solo ron, cola y limón. Mucho más amable."
+      },
+      {
+        "id":"vodka-collins",
+        "why":"Vodka, limón amarillo y soda. Un destilado, no cuatro."
+      }
+    ]
+  },
+  {
     "id":"gin-and-tonic",
     "cocktail":"Gin & Tonic",
     "hook":"Ginebra, agua tónica y limón sobre hielo. Amargo, botánico y la razón por la que la gente se enamora de la ginebra.",
@@ -734,6 +752,78 @@
       {
         "id":"whiskey-smash",
         "why":"Bourbon, menta y limón amarillo."
+      }
+    ]
+  },
+  {
+    "id":"vesper",
+    "cocktail":"Vesper",
+    "hook":"Ginebra, vodka y Lillet, bien fríos y con twist de limón amarillo. La receta de James Bond, y más fuerte que cualquier Martini.",
+    "recipe1":"90 ml (3 oz) ginebra, 30 ml (1 oz) vodka, 15 ml (0.5 oz) Lillet Blanc",
+    "recipe2":"Agita con hielo hasta que esté muy frío, cuela en una copa martini fría, y decora con un twist de limón amarillo.",
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"dry-martini",
+        "why":"Ginebra y vermut seco. El clásico."
+      },
+      {
+        "id":"vodka-martini",
+        "why":"Solo vodka. Más limpio y más callado."
+      }
+    ]
+  },
+  {
+    "id":"martinez",
+    "cocktail":"Martinez",
+    "hook":"Ginebra, vermut dulce y un toque de marrasquino. El eslabón perdido entre el Manhattan y el Martini.",
+    "recipe1":"45 ml (1.5 oz) ginebra, 45 ml (1.5 oz) vermut dulce, 7.5 ml (0.25 oz) licor de marrasquino, 2 golpes de amargo de Angostura",
+    "recipe2":"Revuelve con hielo, cuela en una copa coupe fría, y decora con un twist de naranja.",
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"manhattan",
+        "why":"Whiskey rye en lugar de ginebra. Más oscuro."
+      },
+      {
+        "id":"dry-martini",
+        "why":"Vermut seco, sin marrasquino. Más filoso."
+      }
+    ]
+  },
+  {
+    "id":"hanky-panky",
+    "cocktail":"Hanky Panky",
+    "hook":"Ginebra, vermut dulce y dos golpes de Fernet-Branca. Un clásico del Savoy con un final amargo y mentolado.",
+    "recipe1":"45 ml (1.5 oz) ginebra, 45 ml (1.5 oz) vermut dulce, 2 golpes de Fernet-Branca",
+    "recipe2":"Revuelve con hielo, cuela en una copa coupe fría, y decora con un twist de naranja.",
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"martinez",
+        "why":"Marrasquino en lugar de fernet. Más suave."
+      },
+      {
+        "id":"negroni",
+        "why":"Campari en lugar de fernet. Más brillante y más amargo."
+      }
+    ]
+  },
+  {
+    "id":"singapore-sling",
+    "cocktail":"Singapore Sling",
+    "hook":"Ginebra, cereza, piña, limón y un toque herbal. Largo, rosado, frutal y nacido en el hotel Raffles.",
+    "recipe1":"30 ml (1 oz) ginebra, 15 ml (0.5 oz) Cherry Heering, 7.5 ml (0.25 oz) triple sec, 7.5 ml (0.25 oz) Bénédictine, 120 ml (4 oz) jugo de piña, 15 ml (0.5 oz) jugo de limón, 7.5 ml (0.25 oz) granadina, 1 golpe de amargo de Angostura",
+    "recipe2":"Agita con hielo, cuela en un vaso hurricane sobre hielo fresco, y decora con una rodaja de piña y una cereza.",
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"mai-tai",
+        "why":"Ron, limón y almendra. Menos fruta, más carácter."
+      },
+      {
+        "id":"tom-collins",
+        "why":"Ginebra, limón amarillo y soda. Mucho más simple."
       }
     ]
   },
@@ -1112,6 +1202,42 @@
       {
         "id":"ti-punch",
         "why":"Rhum agricole con jarabe de caña y limón. Sin hielo."
+      }
+    ]
+  },
+  {
+    "id":"painkiller",
+    "cocktail":"Painkiller",
+    "hook":"Ron navy, piña, naranja y coco bajo una pizca de nuez moscada. Una Piña Colada más oscura, de las Islas Vírgenes Británicas.",
+    "recipe1":"60 ml (2 oz) ron navy Pusser's, 120 ml (4 oz) jugo de piña, 30 ml (1 oz) jugo de naranja, 30 ml (1 oz) crema de coco",
+    "recipe2":"Agita con hielo, cuela en un vaso tiki o vaso highball sobre hielo picado, y espolvorea con nuez moscada recién rallada.",
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"pina-colada",
+        "why":"Ron blanco, licuada. Más ligera y cremosa."
+      },
+      {
+        "id":"mai-tai",
+        "why":"Sin coco. Ron, limón y almendra."
+      }
+    ]
+  },
+  {
+    "id":"hurricane",
+    "cocktail":"Hurricane",
+    "hook":"Dos rones, maracuyá, cítricos y granadina en el vaso que lleva su nombre. Nueva Orleans a todo volumen.",
+    "recipe1":"60 ml (2 oz) ron claro, 60 ml (2 oz) ron oscuro, 30 ml (1 oz) puré de maracuyá, 30 ml (1 oz) jugo de naranja, 15 ml (0.5 oz) jugo de limón, 15 ml (0.5 oz) granadina",
+    "recipe2":"Agita con hielo, cuela en un vaso hurricane sobre hielo fresco, y decora con una rodaja de naranja y una cereza.",
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"rum-punch",
+        "why":"Menos ron, más jugo. Más relajado."
+      },
+      {
+        "id":"zombie",
+        "why":"Tres rones, canela y especias. Más complejo."
       }
     ]
   },
@@ -1998,6 +2124,60 @@
     ]
   },
   {
+    "id":"hot-toddy",
+    "cocktail":"Hot Toddy",
+    "hook":"Whiskey, miel, limón amarillo y agua caliente. Lo más cálido de cualquier carta, y lo más simple.",
+    "recipe1":"60 ml (2 oz) whiskey, 15 ml (0.5 oz) miel, 15 ml (0.5 oz) jugo de limón amarillo, 120 ml (4 oz) agua caliente",
+    "recipe2":"Revuelve el whiskey, la miel y el limón amarillo en una taza caliente, completa con agua caliente y decora con una rodaja de limón amarillo y una rama de canela.",
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"irish-coffee",
+        "why":"Café caliente, whiskey irlandés y crema."
+      },
+      {
+        "id":"hot-buttered-rum",
+        "why":"Ron, mantequilla especiada y agua caliente. Más rico."
+      }
+    ]
+  },
+  {
+    "id":"blood-and-sand",
+    "cocktail":"Blood and Sand",
+    "hook":"Whisky escocés, vermut dulce, licor de cereza y jugo de naranja en partes iguales. Frutal, ahumado y mejor de lo que suena.",
+    "recipe1":"22.5 ml (0.75 oz) whisky escocés, 22.5 ml (0.75 oz) vermut dulce, 22.5 ml (0.75 oz) Cherry Heering, 22.5 ml (0.75 oz) jugo de naranja",
+    "recipe2":"Agita con hielo, cuela en una copa coupe fría, y decora con un twist de naranja.",
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"rob-roy",
+        "why":"Whisky escocés y vermut dulce, revueltos. Sin fruta."
+      },
+      {
+        "id":"paper-plane",
+        "why":"Partes iguales otra vez, con bourbon y amaro."
+      }
+    ]
+  },
+  {
+    "id":"old-pal",
+    "cocktail":"Old Pal",
+    "hook":"Whiskey rye, Campari y vermut seco. Un Boulevardier más ligero y seco, con un toque especiado.",
+    "recipe1":"45 ml (1.5 oz) whiskey rye, 22.5 ml (0.75 oz) Campari, 22.5 ml (0.75 oz) vermut seco",
+    "recipe2":"Revuelve con hielo, cuela en una copa coupe fría, y decora con un twist de limón amarillo.",
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"boulevardier",
+        "why":"Vermut dulce en lugar de seco. Más redondo."
+      },
+      {
+        "id":"negroni",
+        "why":"Ginebra y vermut dulce. El trío amargo original."
+      }
+    ]
+  },
+  {
     "id":"stinger",
     "cocktail":"Stinger",
     "hook":"Cognac y crème de menthe blanca. Fresco, mentolado y el clásico último trago de la noche.",
@@ -2120,6 +2300,96 @@
       {
         "id":"chilcano",
         "why":"Pisco con ginger ale y limón."
+      }
+    ]
+  },
+  {
+    "id":"vieux-carre",
+    "cocktail":"Vieux Carré",
+    "hook":"Cognac, whiskey rye, vermut dulce y Bénédictine con dos amargos. Lleva el nombre del Barrio Francés, y tiene igual de capas.",
+    "recipe1":"22.5 ml (0.75 oz) Cognac, 22.5 ml (0.75 oz) whiskey rye, 22.5 ml (0.75 oz) vermut dulce, 7.5 ml (0.25 oz) Bénédictine, 2 golpes de amargo de Peychaud, 2 golpes de amargo de Angostura",
+    "recipe2":"Revuelve con hielo, cuela en un vaso rocks sobre un cubo grande de hielo, y decora con un twist de limón amarillo.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"sazerac",
+        "why":"Whiskey rye, azúcar y absenta. El otro clásico de Nueva Orleans."
+      },
+      {
+        "id":"manhattan",
+        "why":"Whiskey rye y vermut dulce. Más simple."
+      }
+    ]
+  },
+  {
+    "id":"brandy-alexander",
+    "cocktail":"Brandy Alexander",
+    "hook":"Cognac, crème de cacao y crema bajo una pizca de nuez moscada. Chocolate, seda y el mejor argumento a favor del postre en copa.",
+    "recipe1":"45 ml (1.5 oz) Cognac, 30 ml (1 oz) crème de cacao oscura, 30 ml (1 oz) crema para batir",
+    "recipe2":"Agita con hielo, cuela en una copa coupe fría, y espolvorea con nuez moscada recién rallada.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"grasshopper",
+        "why":"Menta en lugar de Cognac. Más ligero y verde."
+      },
+      {
+        "id":"white-russian",
+        "why":"Vodka, licor de café y crema sobre hielo."
+      }
+    ]
+  },
+  {
+    "id":"jack-rose",
+    "cocktail":"Jack Rose",
+    "hook":"Brandy de manzana, limón amarillo y granadina. Ácido, rosado y un clásico estadounidense que merece regresar.",
+    "recipe1":"60 ml (2 oz) brandy de manzana, 22.5 ml (0.75 oz) jugo de limón amarillo, 15 ml (0.5 oz) granadina",
+    "recipe2":"Agita con hielo, cuela en una copa coupe fría, y decora con un twist de limón amarillo.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Cognac y licor de naranja. Más pulido."
+      },
+      {
+        "id":"pink-lady",
+        "why":"Ginebra y brandy de manzana bajo una espuma sedosa."
+      }
+    ]
+  },
+  {
+    "id":"brandy-crusta",
+    "cocktail":"Brandy Crusta",
+    "hook":"Cognac, curaçao, marrasquino y limón amarillo en copa con costra de azúcar. El abuelo del Sidecar, de la Nueva Orleans de 1850.",
+    "recipe1":"60 ml (2 oz) Cognac, 7.5 ml (0.25 oz) curaçao de naranja, 7.5 ml (0.25 oz) licor de marrasquino, 15 ml (0.5 oz) jugo de limón amarillo, 7.5 ml (0.25 oz) jarabe simple, 2 golpes de amargo de Angostura",
+    "recipe2":"Agita con hielo, cuela en una copa de vino pequeña con borde de azúcar, y decora con una espiral larga de cáscara de limón amarillo.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Su famoso descendiente. Más simple y más filoso."
+      },
+      {
+        "id":"japanese-cocktail",
+        "why":"Cognac con almendra y amargo. Sin cítricos."
+      }
+    ]
+  },
+  {
+    "id":"japanese-cocktail",
+    "cocktail":"Japanese Cocktail",
+    "hook":"Cognac, jarabe de almendra y amargo. No tiene nada de japonés, y es una de las recetas más antiguas del libro.",
+    "recipe1":"60 ml (2 oz) Cognac, 15 ml (0.5 oz) jarabe de orgeat, 2 golpes de amargo de Angostura",
+    "recipe2":"Revuelve con hielo, cuela en una copa coupe fría, y decora con un twist de limón amarillo.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"french-connection",
+        "why":"Cognac y amaretto sobre hielo. La versión fácil."
+      },
+      {
+        "id":"old-fashioned",
+        "why":"Whiskey, azúcar y amargo. La misma idea."
       }
     ]
   },
@@ -2336,6 +2606,24 @@
       {
         "id":"kalimotxo",
         "why":"Vino tinto y cola. Otra pareja rara que funciona."
+      }
+    ]
+  },
+  {
+    "id":"pimms-cup",
+    "cocktail":"Pimm's Cup",
+    "hook":"Pimm's No. 1 con limonada, pepino, menta y fruta. Ligero, fresco como un jardín y con sabor a verano inglés.",
+    "recipe1":"60 ml (2 oz) Pimm's No. 1, 120 ml (4 oz) limonada o ginger ale, rodajas de pepino, menta, rodajas de fresa y naranja",
+    "recipe2":"Prepara sobre hielo en un vaso highball con el pepino, la fruta y la menta, completa con limonada y revuelve suavemente.",
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"aperol-spritz",
+        "why":"La respuesta italiana. Naranja amarga y burbujas."
+      },
+      {
+        "id":"gin-and-tonic",
+        "why":"Ginebra y tónica. Más seco y más simple."
       }
     ]
   },

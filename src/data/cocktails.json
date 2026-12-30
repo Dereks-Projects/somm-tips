@@ -378,6 +378,24 @@
     ]
   },
   {
+    "id":"long-island-iced-tea",
+    "cocktail":"Long Island Iced Tea",
+    "hook":"Four spirits, triple sec, lemon, and a splash of cola. It looks like iced tea and behaves like nothing of the kind.",
+    "recipe1":"0.5 oz vodka, 0.5 oz gin, 0.5 oz light rum, 0.5 oz tequila, 0.5 oz triple sec, 0.75 oz lemon juice, 0.5 oz simple syrup, top with cola",
+    "recipe2":"Shake everything but the cola with ice, strain into a highball glass over fresh ice, top with cola, and garnish with a lemon wedge.",
+    "baseSpirit":"Vodka",
+    "tryNext":[
+      {
+        "id":"cuba-libre",
+        "why":"Just rum, cola, and lime. Far gentler."
+      },
+      {
+        "id":"vodka-collins",
+        "why":"Vodka, lemon, and soda. One spirit, not four."
+      }
+    ]
+  },
+  {
     "id":"gin-and-tonic",
     "cocktail":"Gin & Tonic",
     "hook":"Gin, tonic, and lime over ice. Bitter, botanical, and the reason people fall for gin.",
@@ -734,6 +752,78 @@
       {
         "id":"whiskey-smash",
         "why":"Bourbon, mint, and lemon."
+      }
+    ]
+  },
+  {
+    "id":"vesper",
+    "cocktail":"Vesper",
+    "hook":"Gin, vodka, and Lillet, ice cold with a lemon twist. James Bond's own recipe, and stronger than any Martini.",
+    "recipe1":"3 oz gin, 1 oz vodka, 0.5 oz Lillet Blanc",
+    "recipe2":"Shake with ice until very cold, strain into a chilled martini glass, and garnish with a lemon twist.",
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"dry-martini",
+        "why":"Gin and dry vermouth. The classic."
+      },
+      {
+        "id":"vodka-martini",
+        "why":"All vodka. Cleaner and quieter."
+      }
+    ]
+  },
+  {
+    "id":"martinez",
+    "cocktail":"Martinez",
+    "hook":"Gin, sweet vermouth, and a touch of maraschino. The missing link between the Manhattan and the Martini.",
+    "recipe1":"1.5 oz gin, 1.5 oz sweet vermouth, 0.25 oz maraschino liqueur, 2 dashes Angostura bitters",
+    "recipe2":"Stir with ice, strain into a chilled coupe, and garnish with an orange twist.",
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"manhattan",
+        "why":"Rye in place of gin. Darker."
+      },
+      {
+        "id":"dry-martini",
+        "why":"Dry vermouth, no maraschino. Sharper."
+      }
+    ]
+  },
+  {
+    "id":"hanky-panky",
+    "cocktail":"Hanky Panky",
+    "hook":"Gin, sweet vermouth, and two dashes of Fernet-Branca. A Savoy classic with a bitter, minty snap.",
+    "recipe1":"1.5 oz gin, 1.5 oz sweet vermouth, 2 dashes Fernet-Branca",
+    "recipe2":"Stir with ice, strain into a chilled coupe, and garnish with an orange twist.",
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"martinez",
+        "why":"Maraschino in place of fernet. Softer."
+      },
+      {
+        "id":"negroni",
+        "why":"Campari in place of fernet. Brighter and more bitter."
+      }
+    ]
+  },
+  {
+    "id":"singapore-sling",
+    "cocktail":"Singapore Sling",
+    "hook":"Gin, cherry, pineapple, lime, and a hint of herbs. Tall, pink, fruity, and born at the Raffles Hotel.",
+    "recipe1":"1 oz gin, 0.5 oz Cherry Heering, 0.25 oz triple sec, 0.25 oz B\u00e9n\u00e9dictine, 4 oz pineapple juice, 0.5 oz lime juice, 0.25 oz grenadine, 1 dash Angostura bitters",
+    "recipe2":"Shake with ice, strain into a hurricane glass over fresh ice, and garnish with a pineapple slice and a cherry.",
+    "baseSpirit":"Gin",
+    "tryNext":[
+      {
+        "id":"mai-tai",
+        "why":"Rum, lime, and almond. Less fruit, more backbone."
+      },
+      {
+        "id":"tom-collins",
+        "why":"Gin, lemon, and soda. Far simpler."
       }
     ]
   },
@@ -1112,6 +1202,42 @@
       {
         "id":"ti-punch",
         "why":"Rhum agricole with cane syrup and lime. No ice."
+      }
+    ]
+  },
+  {
+    "id":"painkiller",
+    "cocktail":"Painkiller",
+    "hook":"Navy rum, pineapple, orange, and coconut under a dusting of nutmeg. A richer, darker Pi\u00f1a Colada from the British Virgin Islands.",
+    "recipe1":"2 oz Pusser's navy rum, 4 oz pineapple juice, 1 oz orange juice, 1 oz cream of coconut",
+    "recipe2":"Shake with ice, strain into a tiki mug or highball glass over crushed ice, and dust with freshly grated nutmeg.",
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"pina-colada",
+        "why":"White rum, blended. Lighter and creamier."
+      },
+      {
+        "id":"mai-tai",
+        "why":"No coconut. Rum, lime, and almond."
+      }
+    ]
+  },
+  {
+    "id":"hurricane",
+    "cocktail":"Hurricane",
+    "hook":"Two rums, passion fruit, citrus, and grenadine in the glass named for it. New Orleans at full volume.",
+    "recipe1":"2 oz light rum, 2 oz dark rum, 1 oz passion fruit pur\u00e9e, 1 oz orange juice, 0.5 oz lime juice, 0.5 oz grenadine",
+    "recipe2":"Shake with ice, strain into a hurricane glass over fresh ice, and garnish with an orange slice and a cherry.",
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"rum-punch",
+        "why":"Less rum, more juice. Easier going."
+      },
+      {
+        "id":"zombie",
+        "why":"Three rums, cinnamon, and spice. More complex."
       }
     ]
   },
@@ -1998,6 +2124,60 @@
     ]
   },
   {
+    "id":"hot-toddy",
+    "cocktail":"Hot Toddy",
+    "hook":"Whiskey, honey, lemon, and hot water. The warmest thing on any menu, and the simplest.",
+    "recipe1":"2 oz whiskey, 0.5 oz honey, 0.5 oz lemon juice, 4 oz hot water",
+    "recipe2":"Stir the whiskey, honey, and lemon in a warm mug, top with hot water, and garnish with a lemon wheel and a cinnamon stick.",
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"irish-coffee",
+        "why":"Hot coffee, Irish whiskey, and cream."
+      },
+      {
+        "id":"hot-buttered-rum",
+        "why":"Rum, spiced butter, and hot water. Richer."
+      }
+    ]
+  },
+  {
+    "id":"blood-and-sand",
+    "cocktail":"Blood and Sand",
+    "hook":"Scotch, sweet vermouth, cherry liqueur, and orange juice in equal parts. Fruity, smoky, and better than it sounds on paper.",
+    "recipe1":"0.75 oz Scotch, 0.75 oz sweet vermouth, 0.75 oz Cherry Heering, 0.75 oz orange juice",
+    "recipe2":"Shake with ice, strain into a chilled coupe, and garnish with an orange twist.",
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"rob-roy",
+        "why":"Scotch and sweet vermouth, stirred. No fruit."
+      },
+      {
+        "id":"paper-plane",
+        "why":"Equal parts again, with bourbon and amaro."
+      }
+    ]
+  },
+  {
+    "id":"old-pal",
+    "cocktail":"Old Pal",
+    "hook":"Rye, Campari, and dry vermouth. A leaner, drier Boulevardier with a spicy edge.",
+    "recipe1":"1.5 oz rye whiskey, 0.75 oz Campari, 0.75 oz dry vermouth",
+    "recipe2":"Stir with ice, strain into a chilled coupe, and garnish with a lemon twist.",
+    "baseSpirit":"Whiskey",
+    "tryNext":[
+      {
+        "id":"boulevardier",
+        "why":"Sweet vermouth in place of dry. Rounder."
+      },
+      {
+        "id":"negroni",
+        "why":"Gin and sweet vermouth. The original bitter trio."
+      }
+    ]
+  },
+  {
     "id":"stinger",
     "cocktail":"Stinger",
     "hook":"Cognac and white cr\u00e8me de menthe. Cool, minty, and the classic last drink of the night.",
@@ -2120,6 +2300,96 @@
       {
         "id":"chilcano",
         "why":"Pisco with ginger ale and lime."
+      }
+    ]
+  },
+  {
+    "id":"vieux-carre",
+    "cocktail":"Vieux Carr\u00e9",
+    "hook":"Cognac, rye, sweet vermouth, and B\u00e9n\u00e9dictine with two kinds of bitters. Named for the French Quarter, and just as layered.",
+    "recipe1":"0.75 oz Cognac, 0.75 oz rye whiskey, 0.75 oz sweet vermouth, 0.25 oz B\u00e9n\u00e9dictine, 2 dashes Peychaud's bitters, 2 dashes Angostura bitters",
+    "recipe2":"Stir with ice, strain into a rocks glass over a large ice cube, and garnish with a lemon twist.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"sazerac",
+        "why":"Rye, sugar, and absinthe. The other New Orleans classic."
+      },
+      {
+        "id":"manhattan",
+        "why":"Rye and sweet vermouth. Simpler."
+      }
+    ]
+  },
+  {
+    "id":"brandy-alexander",
+    "cocktail":"Brandy Alexander",
+    "hook":"Cognac, cr\u00e8me de cacao, and cream under a dusting of nutmeg. Chocolate, silk, and the best argument for dessert in a glass.",
+    "recipe1":"1.5 oz Cognac, 1 oz dark cr\u00e8me de cacao, 1 oz heavy cream",
+    "recipe2":"Shake with ice, strain into a chilled coupe, and dust with freshly grated nutmeg.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"grasshopper",
+        "why":"Mint in place of Cognac. Lighter and green."
+      },
+      {
+        "id":"white-russian",
+        "why":"Vodka, coffee liqueur, and cream over ice."
+      }
+    ]
+  },
+  {
+    "id":"jack-rose",
+    "cocktail":"Jack Rose",
+    "hook":"Apple brandy, lemon, and grenadine. Tart, rosy, and an American classic that deserves a comeback.",
+    "recipe1":"2 oz apple brandy, 0.75 oz lemon juice, 0.5 oz grenadine",
+    "recipe2":"Shake with ice, strain into a chilled coupe, and garnish with a lemon twist.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Cognac and orange liqueur. More polished."
+      },
+      {
+        "id":"pink-lady",
+        "why":"Gin and apple brandy under a silky foam."
+      }
+    ]
+  },
+  {
+    "id":"brandy-crusta",
+    "cocktail":"Brandy Crusta",
+    "hook":"Cognac, cura\u00e7ao, maraschino, and lemon in a sugar-crusted glass. The grandfather of the Sidecar, from 1850s New Orleans.",
+    "recipe1":"2 oz Cognac, 0.25 oz orange cura\u00e7ao, 0.25 oz maraschino liqueur, 0.5 oz lemon juice, 0.25 oz simple syrup, 2 dashes Angostura bitters",
+    "recipe2":"Shake with ice, strain into a small wine glass with a sugared rim, and garnish with a long spiral of lemon peel.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"sidecar",
+        "why":"Its famous descendant. Simpler and sharper."
+      },
+      {
+        "id":"japanese-cocktail",
+        "why":"Cognac with almond and bitters. No citrus."
+      }
+    ]
+  },
+  {
+    "id":"japanese-cocktail",
+    "cocktail":"Japanese Cocktail",
+    "hook":"Cognac, almond syrup, and bitters. Nothing Japanese about it, and one of the oldest recipes in the book.",
+    "recipe1":"2 oz Cognac, 0.5 oz orgeat syrup, 2 dashes Angostura bitters",
+    "recipe2":"Stir with ice, strain into a chilled coupe, and garnish with a lemon twist.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"french-connection",
+        "why":"Cognac and amaretto over ice. The easy version."
+      },
+      {
+        "id":"old-fashioned",
+        "why":"Whiskey, sugar, and bitters. The same idea."
       }
     ]
   },
@@ -2336,6 +2606,24 @@
       {
         "id":"kalimotxo",
         "why":"Red wine and cola. Another odd pairing that works."
+      }
+    ]
+  },
+  {
+    "id":"pimms-cup",
+    "cocktail":"Pimm's Cup",
+    "hook":"Pimm's No. 1 with lemonade, cucumber, mint, and fruit. Light, garden-fresh, and the taste of an English summer.",
+    "recipe1":"2 oz Pimm's No. 1, 4 oz lemonade or ginger ale, cucumber slices, mint, strawberry and orange slices",
+    "recipe2":"Build over ice in a highball glass with the cucumber, fruit, and mint, top with lemonade, and stir gently.",
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"aperol-spritz",
+        "why":"The Italian answer. Bitter orange and bubbles."
+      },
+      {
+        "id":"gin-and-tonic",
+        "why":"Gin and tonic. Drier and simpler."
       }
     ]
   },
