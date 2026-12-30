@@ -1,17 +1,23 @@
 /* src/app/page.module.css */
 
 /* ============================================
-   Homepage — page.module.css
+   Homepage: page.module.css
    ============================================
    Mobile first:
    - Tagline
    - Dominant Wine Recommendations card
    - Five compact rail rows
-   - Portfolio band hidden
 
    Desktop (769px+):
-   - Two column grid, lead on the left, rail on the right
-   - Portfolio band appears full width below
+   - Tagline above the card, five tiles in a 3 + 2 arrangement
+
+   Wide desktop (1100px+):
+   - Tagline left, card right
+   - Five tiles in a single row
+   - The whole composition centered in the window
+
+   The "Tonight's picks" strip under the tiles is its own
+   component with its own stylesheet (TonightsPicks.module.css).
    ============================================ */
 
 .main {
@@ -47,8 +53,8 @@
 
 /* --- Primary Card (Wine Recommendations) --- */
 /* This is the one loud element on the page. Gold border at rest,
-   gold wash from the top left, oversized glass bleeding off the
-   top right, and a filled gold button as the brightest thing
+   gold wash from the top left, an oversized glass behind the
+   content, and a filled gold button as the brightest thing
    in the viewport. Everything else stays quiet. */
 .primaryCard {
   position: relative;
@@ -241,101 +247,26 @@
   transform: translateX(2px);
 }
 
-/* --- Portfolio Band --- */
-/* Hidden on mobile. Restored at the desktop breakpoint below. */
-.portfolio {
-  display: none;
-  margin-top: var(--space-2xl);
-  padding-top: var(--space-xl);
-  border-top: 1px solid var(--color-border-light);
-}
-
-.portfolioLabel {
-  font-size: 0.6875rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--color-text-faint);
-  margin-bottom: var(--space-md);
-}
-
-.portfolioGrid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-sm);
-}
-
-.portfolioCard {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: var(--space-md);
-  background: var(--color-surface);
-  border: 1px solid var(--color-border-light);
-  border-radius: var(--radius-md);
-  transition: background-color var(--transition-base),
-    border-color var(--transition-base);
-}
-
-.portfolioCard:hover {
-  background: var(--color-surface-hover);
-  border-color: var(--color-accent-border);
-}
-
-.portfolioName {
-  font-size: 0.875rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  color: var(--color-text-primary);
-  transition: color var(--transition-fast);
-}
-
-.portfolioCard:hover .portfolioName {
-  color: var(--color-accent);
-}
-
-.portfolioDesc {
-  font-size: 0.75rem;
-  line-height: 1.35;
-  color: var(--color-text-muted);
-}
-
-.portfolioParent {
-  margin-top: var(--space-md);
-  font-size: 0.75rem;
-  color: var(--color-text-faint);
-}
-
-.portfolioParent a {
-  color: var(--color-text-muted);
-  transition: color var(--transition-fast);
-}
-
-.portfolioParent a:hover {
-  color: var(--color-accent);
-}
-
 /* --- Desktop --- */
+/* From here up the rail stops being a list and becomes tiles. Below
+   1100px there is not enough width for five tiles in a row or for the
+   tagline to sit beside the card, so the tagline stays above the card
+   and the tiles sit three over two. */
 @media (min-width: 769px) {
   .main {
-    /* Wider than the global 960px token, which is tuned for
-       single column reading. The homepage is a composition. */
-    max-width: 1120px;
-    padding-top: calc(var(--header-height) + var(--space-3xl));
-    padding-bottom: var(--space-3xl);
+    /* 1360px of content plus the side padding. Far wider than the
+       global 960px token, which is tuned for single column reading.
+       The homepage is a composition and should fill a desktop
+       window, not sit in a narrow column in the middle of it. */
+    max-width: calc(1360px + 2 * var(--space-xl));
+    padding-top: calc(var(--header-height) + var(--space-xl));
+    padding-bottom: var(--space-xl);
     padding-left: var(--space-xl);
     padding-right: var(--space-xl);
   }
 
   .layout {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    gap: var(--space-2xl);
-    align-items: start;
-  }
-
-  .lead {
-    justify-content: center;
+    gap: var(--space-lg);
   }
 
   .tagline {
@@ -343,19 +274,21 @@
     letter-spacing: -0.03em;
     line-height: 1.08;
     margin-bottom: var(--space-xl);
-    max-width: 14ch;
+    max-width: none;
   }
 
   .primaryCard {
-    min-height: 280px;
+    min-height: 240px;
     padding: var(--space-xl);
   }
 
+  /* On a wide card the glass sits whole inside the right side,
+     instead of being cut off by the corner. */
   .primaryWatermark {
-    top: -44px;
-    right: -44px;
-    width: 250px;
-    height: 250px;
+    top: -24px;
+    right: 20px;
+    width: 252px;
+    height: 252px;
   }
 
   .primaryIcon {
@@ -364,11 +297,15 @@
   }
 
   .primaryTitle {
-    font-size: 1.75rem;
+    font-size: 1.875rem;
   }
 
+  /* The card is wide here, so the description is not held to the
+     narrow measure it needs on a phone. This keeps the longer
+     Spanish line from wrapping. */
   .primaryDesc {
     font-size: 1rem;
+    max-width: none;
   }
 
   .primaryCta,
@@ -381,29 +318,118 @@
     padding: 14px;
   }
 
+  /* Six narrow tracks: the first three tiles take two each and the
+     last two take three each, so both rows span the full width with
+     no orphan gap. */
+  .rail {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--space-md);
+  }
+
+  /* Tile: icon top left, chevron top right, title and description
+     underneath. Same three children as the mobile row, placed by
+     area name so the markup does not change.
+
+     The content is anchored to the top of the tile, not the bottom,
+     so the five titles stay on one line across the row even when one
+     description wraps to two lines and its neighbors do not. */
   .railItem {
-    padding: var(--space-md) var(--space-lg);
+    grid-column: span 2;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "icon chevron"
+      "body body";
+    align-items: start;
+    align-content: start;
+    gap: var(--space-lg) var(--space-md);
+    min-height: 150px;
+    padding: var(--space-lg);
+    transition: background-color var(--transition-base),
+      border-color var(--transition-base), transform var(--transition-base);
+  }
+
+  .railItem:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+
+  .railItem:hover {
+    border-color: var(--color-accent-border);
+    transform: translateY(-2px);
+  }
+
+  .railItem:active {
+    transform: translateY(0);
+  }
+
+  .railIcon {
+    grid-area: icon;
+    width: 28px;
+    height: 28px;
+  }
+
+  .railIcon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .railBody {
+    grid-area: body;
+    gap: var(--space-xs);
+  }
+
+  .railChevron {
+    grid-area: chevron;
+    margin-top: 6px;
   }
 
   .railTitle {
-    font-size: 1rem;
+    font-size: 1.125rem;
+    line-height: 1.25;
   }
 
   .railDesc {
     font-size: 0.8125rem;
   }
+}
 
-  .portfolio {
-    display: block;
-    margin-top: var(--space-3xl);
+/* --- Wide desktop --- */
+@media (min-width: 1100px) {
+  /* Centers the composition in the window on tall screens. The 8rem
+     8.125rem is the height of DesktopFooter plus a pixel of slack, so
+     that on a typical desktop the page ends at the foot of the window
+     with the footer in view. If the footer's height changes, this
+     only moves the composition a few pixels; nothing breaks. */
+  .main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: calc(100dvh - 8.125rem);
   }
 
-  .portfolioGrid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: var(--space-md);
+  /* Tagline left, card right. The card takes the larger share. */
+  .lead {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    align-items: center;
+    gap: var(--space-2xl);
   }
 
-  .portfolioCard {
-    padding: var(--space-lg);
+  /* Scales with the window: 40px at 1100px wide, capped at 62px on
+     large monitors. */
+  .tagline {
+    font-size: clamp(2.5rem, 3.3vw, 3.875rem);
+    line-height: 1.06;
+    margin-bottom: 0;
+    text-wrap: balance;
+  }
+
+  .rail {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .railItem,
+  .railItem:nth-child(n + 4) {
+    grid-column: auto;
   }
 }

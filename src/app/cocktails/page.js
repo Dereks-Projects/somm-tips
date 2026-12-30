@@ -27,6 +27,11 @@ import styles from "@/components/Subpage.module.css";
   Tapping a "try next" row jumps to that drink: the filter moves
   to the drink's category if it is not already visible, the card
   opens, and the page scrolls to it.
+
+  A drink can also be opened from outside the page. An address that
+  ends in a card's DOM id, such as /cocktails#cocktail-negroni, opens
+  that card on arrival. The homepage's "Tonight's picks" strip links
+  this way.
 */
 
 const spiritOptions = [
@@ -49,10 +54,18 @@ const spiritLabelKeys = Object.fromEntries(
   spiritOptions.map((opt) => [opt.value, opt.labelKey])
 );
 
-/* DOM id for a card, used as the scroll target. */
+/* DOM id for a card, used as the scroll target and as the address
+   fragment that opens a card from another page. TonightsPicks.js
+   builds links with the same prefix; change them together. */
+const CARD_DOM_ID_PREFIX = "cocktail-";
+
 function cardDomId(cocktailId) {
-  return `cocktail-${cocktailId}`;
+  return `${CARD_DOM_ID_PREFIX}${cocktailId}`;
 }
+
+/* Every drink id. The ids are the same in both language files, so the
+   English file is enough to tell whether an id is real. */
+const knownCocktailIds = new Set(cocktailsDataEn.map((item) => item.id));
 
 export default function CocktailsPage() {
   const { language } = useLanguage();
@@ -100,6 +113,21 @@ export default function CocktailsPage() {
     const header = card.querySelector("button");
     if (header) header.focus({ preventScroll: true });
   }, [expandedId, activeFilter]);
+
+  /* Arriving with a drink named in the address: open that card. The
+     effect above then scrolls to it and moves focus, exactly as it
+     does for a "try next" jump. This reads the address once, on
+     arrival, because the address is only known in the browser. */
+  useEffect(() => {
+    const fragment = decodeURIComponent(window.location.hash.slice(1));
+    if (!fragment.startsWith(CARD_DOM_ID_PREFIX)) return;
+
+    const targetId = fragment.slice(CARD_DOM_ID_PREFIX.length);
+    if (!knownCocktailIds.has(targetId)) return;
+
+    pendingScrollId.current = targetId;
+    setExpandedId(targetId);
+  }, []);
 
   function handleFilter(value) {
     setActiveFilter(value);

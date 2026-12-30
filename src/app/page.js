@@ -5,29 +5,33 @@
 import Link from "next/link";
 import { useLanguage } from "@/components/LanguageContext";
 import { translations } from "@/data/translations";
+import TonightsPicks from "@/components/TonightsPicks";
 import styles from "./page.module.css";
 
 /*
-  Homepage — the hub of Somm.Tips.
+  Homepage: the hub of Somm.Tips.
 
   Composition:
-  - Left (desktop) / top (mobile): tagline + dominant Wine Recommendations card
-  - Right (desktop) / below (mobile): the other five sections as a compact rail
-  - Full width below, desktop only: portfolio band linking to the other properties
+  - Mobile: tagline, the dominant Wine Recommendations card, then the
+    other five sections as compact rows.
+  - Desktop: tagline on the left with the Wine Recommendations card on
+    the right, the other five sections as a row of tiles, and a
+    "Tonight's picks" strip (one pairing, one cocktail) underneath.
 
-  The primary card is the page's single loud element. Everything around it
-  stays quiet: the rail rows are flat until hovered, and the tagline is
-  plain white. The card carries the gold.
+  The markup is the same at every size. The stylesheet decides whether
+  the five sections read as rows or tiles, and whether the picks strip
+  is shown, so the phone layout is untouched by the desktop design.
 
-  All guest facing text pulls from translations. The portfolio band reuses
-  keys that already exist under translations[language].header, so
-  translations.js needs no changes.
+  The primary card is the page's single loud element. Everything around
+  it stays quiet: the section links are flat until hovered, and the
+  tagline is plain white. The card carries the gold.
+
+  All guest facing text pulls from translations[language].home.
 */
 
 export default function HomePage() {
   const { language } = useLanguage();
   const t = translations[language].home;
-  const th = translations[language].header;
 
   const railItems = [
     {
@@ -135,33 +139,15 @@ export default function HomePage() {
     },
   ];
 
-  const portfolioSites = [
-    {
-      name: "Somm.Site",
-      desc: th.sommSiteDesc,
-      href: "https://somm.site",
-    },
-    {
-      name: "Beverage.fyi",
-      desc: th.beverageFyiDesc,
-      href: "https://beverage.fyi",
-    },
-    {
-      name: "Hospitality.fyi",
-      desc: th.hospitalityFyiDesc,
-      href: "https://www.hospitality.fyi",
-    },
-  ];
-
   return (
     <main className={styles.main}>
       <div className={styles.layout}>
-        {/* Lead column — tagline plus the dominant card */}
+        {/* Lead: tagline plus the dominant card */}
         <div className={styles.lead}>
           <h1 className={styles.tagline}>{t.tagline}</h1>
 
           <Link href="/wine-recommendations" className={styles.primaryCard}>
-            {/* Oversized glass, bleeding off the top right corner */}
+            {/* Oversized glass behind the card's content */}
             <svg
               className={styles.primaryWatermark}
               viewBox="0 0 24 24"
@@ -217,7 +203,8 @@ export default function HomePage() {
           </Link>
         </div>
 
-        {/* Rail — the remaining five sections as compact rows */}
+        {/* Rail: the remaining five sections. Rows on a phone, tiles on
+            desktop. */}
         <nav className={styles.rail} aria-label={t.tagline}>
           {railItems.map((item) => (
             <Link key={item.href} href={item.href} className={styles.railItem}>
@@ -245,35 +232,9 @@ export default function HomePage() {
         </nav>
       </div>
 
-      {/* Portfolio band — desktop only, hidden under 769px by the stylesheet */}
-      <section className={styles.portfolio}>
-        <p className={styles.portfolioLabel}>{th.explore}</p>
-
-        <div className={styles.portfolioGrid}>
-          {portfolioSites.map((site) => (
-            <a
-              key={site.href}
-              href={site.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={styles.portfolioCard}
-            >
-              <span className={styles.portfolioName}>{site.name}</span>
-              <span className={styles.portfolioDesc}>{site.desc}</span>
-            </a>
-          ))}
-        </div>
-
-        <p className={styles.portfolioParent}>
-          <a
-            href="https://informativemedia.com"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Informative Media
-          </a>
-        </p>
-      </section>
+      {/* Tonight's picks: desktop only, hidden under 769px by its own
+          stylesheet. */}
+      <TonightsPicks />
     </main>
   );
 }

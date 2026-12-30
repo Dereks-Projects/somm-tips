@@ -1,0 +1,151 @@
+/* src/components/TonightsPicks.module.css */
+
+/* ============================================
+   Tonight's picks: TonightsPicks.module.css
+   ============================================
+   Mobile first:
+   - Hidden. The strip is a desktop feature.
+
+   Desktop (769px+):
+   - A quiet label, then two cards side by side:
+     one classic pairing, one cocktail.
+   ============================================ */
+
+.picks {
+  display: none;
+}
+
+@media (min-width: 769px) {
+  .picks {
+    display: block;
+    margin-top: var(--space-lg);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--color-border-light);
+
+    /* Reserves the height of the label plus one row of cards, so the
+       page does not shift when the picks arrive a moment after the
+       rest of the page. The terms are: top border, top padding, label,
+       label margin, card. Keep in step with .label and .card below. */
+    min-height: calc(
+      1px + var(--space-lg) + 1.125rem + var(--space-md) + 8rem
+    );
+  }
+
+  .content {
+    animation: picksIn var(--transition-base) both;
+  }
+
+  .label {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    line-height: 1.125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-md);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md);
+  }
+
+  /* Quieter than the section tiles above: a lower surface and no
+     icon, so the strip reads as a suggestion, not as navigation. */
+  .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+
+    /* Tall enough for a two line description, so a card with a short
+       line and a card with a long one are the same height. Content is
+       anchored to the top so the two cards' labels and names line up
+       with each other whichever one has the longer line. */
+    min-height: 8rem;
+    padding: 1.125rem var(--space-2xl) 1.125rem var(--space-lg);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-md);
+    transition: background-color var(--transition-base),
+      border-color var(--transition-base);
+  }
+
+  .card:hover {
+    background: var(--color-surface-hover);
+    border-color: var(--color-accent-border);
+  }
+
+  .eyebrow {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    line-height: 1.3;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-accent);
+  }
+
+  .name {
+    font-size: 1.3125rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+    color: var(--color-text-primary);
+    transition: color var(--transition-fast);
+  }
+
+  .card:hover .name {
+    color: var(--color-accent);
+  }
+
+  .line {
+    font-size: 0.9375rem;
+    line-height: 1.4;
+    color: var(--color-text-secondary);
+
+    /* Three lines at most while the cards are narrow. The longest
+       cocktail line in the data runs to about 130 characters; the
+       limit keeps one unusually long line from stretching the strip. */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+  }
+
+  .chevron {
+    position: absolute;
+    top: 50%;
+    right: var(--space-lg);
+    margin-top: -8px;
+    color: var(--color-text-faint);
+    transition: color var(--transition-fast), transform var(--transition-fast);
+  }
+
+  .card:hover .chevron {
+    color: var(--color-accent);
+    transform: translateX(2px);
+  }
+}
+
+/* Wide desktop: the cards are wide enough that two lines hold every
+   line in the data, so the strip keeps one fixed height. */
+@media (min-width: 1100px) {
+  .line {
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+}
+
+/* The global reduced motion rule in globals.css shortens this to
+   nothing for visitors who ask for less motion. */
+@keyframes picksIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}

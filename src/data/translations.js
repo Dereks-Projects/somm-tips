@@ -1,14 +1,14 @@
 /* src/data/translations.js */
 
 /*
-  translations.js — All guest-facing UI strings for Somm.Tips
+  translations.js: all guest-facing UI strings for Somm.Tips
   
   How it works:
   - Every translatable string lives here in both languages.
   - Components import this file and use the current language key
     (from LanguageContext) to pull the correct string.
   - Data-level translations (wine descriptions, pairings, etc.)
-    live in separate .es.json files — this file covers UI only.
+    live in separate .es.json files. This file covers UI only.
   
   Usage in a component:
     import { translations } from "@/data/translations";
@@ -86,6 +86,12 @@ export const translations = {
       referenceDesc: "Grapes, regions and key terms",
       cocktails: "Cocktails",
       cocktailsDesc: "Classic & fun libations",
+
+      /* Tonight's picks strip (desktop homepage). The label and the
+         two card eyebrows are shown in capitals by the stylesheet. */
+      picksLabel: "Tonight's picks",
+      picksPairing: "Classic pairing",
+      picksCocktail: "Cocktail",
     },
 
     /* ──────────────────────────────────────
@@ -277,6 +283,11 @@ export const translations = {
       referenceDesc: "Uvas, regiones y términos clave",
       cocktails: "Cócteles",
       cocktailsDesc: "Libaciones clásicas y divertidas",
+
+      /* Tonight's picks strip (desktop homepage). */
+      picksLabel: "Para esta noche",
+      picksPairing: "Maridaje clásico",
+      picksCocktail: "Cóctel",
     },
 
     /* ──────────────────────────────────────
