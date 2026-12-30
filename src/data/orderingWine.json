@@ -1,92 +1,244 @@
 [
   {
-    "category":"New World Light Body Whites",
-    "preferred":"Style: White wines that are lighter on the palate, have little to no oak treatment, moderate dryness and have less color in the glass.",
-    "traits":"Traits: These drinkers tend to enjoy wines such as Sauvignon Blanc from New Zealand, Pinot Gris from Oregon, Unoaked Chardonnay from California and other white wines that are lighter on the palate.",
-    "recommendations":[
+    "id": "nw-light-white",
+    "category": "New World Light Body Whites",
+    "color": "White",
+    "body": "Lighter Body",
+    "origin": "New World",
+    "name": "New World Light Body Whites",
+    "chips": [
+      "Lighter body",
+      "Bright fruit",
+      "No oak"
+    ],
+    "say": "I like light, crisp whites with bright fruit and no oak. Something like a New Zealand Sauvignon Blanc.",
+    "looking": "A light, crisp white with bright fruit and no oak.",
+    "examples": "New Zealand Sauvignon Blanc, Oregon Pinot Gris",
+    "preferred": "White wines that are lighter on the palate, have little to no oak treatment, moderate dryness and have less color in the glass.",
+    "traits": "These drinkers tend to enjoy wines such as Sauvignon Blanc from New Zealand, Pinot Gris from Oregon, Unoaked Chardonnay from California and other white wines that are lighter on the palate.",
+    "recommendations": [
       "Pinot Gris from Oregon",
-      "Sauvignon Blanc from New Zealand ",
+      "Sauvignon Blanc from New Zealand",
       "Unoaked Chardonnay"
-    ]
+    ],
+    "stretch": {
+      "id": "ow-light-white",
+      "why": "Same weight, drier finish."
+    }
   },
   {
-    "category":"New World Full Body Whites",
-    "preferred":"Style: White wines that are heavier on the palate, have light to moderate levels of oak treatment, moderate dryness and have more color in the glass.",
-    "traits":"Traits: These drinkers tend to enjoy wines such as California Chardonnay, California Viognier, Australian Chardonnay and other white wines that are heavier on the palate.",
-    "recommendations":[
+    "id": "nw-full-white",
+    "category": "New World Full Body Whites",
+    "color": "White",
+    "body": "Fuller Body",
+    "origin": "New World",
+    "name": "New World Full Body Whites",
+    "chips": [
+      "Fuller body",
+      "Ripe fruit",
+      "Some oak"
+    ],
+    "say": "I like rich, round whites with ripe fruit and some oak. Something like a California Chardonnay.",
+    "looking": "A rich, round white with ripe fruit and some oak.",
+    "examples": "California Chardonnay, Viognier",
+    "preferred": "White wines that are heavier on the palate, have light to moderate levels of oak treatment, moderate dryness and have more color in the glass.",
+    "traits": "These drinkers tend to enjoy wines such as California Chardonnay, California Viognier, Australian Chardonnay and other white wines that are heavier on the palate.",
+    "recommendations": [
       "Chardonnay from California",
       "Viognier from California",
       "Chardonnay from Australia"
-    ]
+    ],
+    "stretch": {
+      "id": "ow-full-white",
+      "why": "Same richness, drier finish."
+    }
   },
   {
-    "category":"Off-Dry Whites",
-    "preferred":"Style: White wines that are less dry, with considerably more fruit flavors than most white wines. ",
-    "traits":"Traits: These drinkers tend to enjoy wines that have less dryness and prolific levels of fruit, such as certain offerings of Riesling, Gewurztraminer and Pinot Gris.",
-    "recommendations":[
+    "id": "off-dry-white",
+    "category": "Off-Dry Whites",
+    "color": "White",
+    "body": null,
+    "origin": null,
+    "name": "Off-Dry Whites",
+    "chips": [
+      "Less dry",
+      "Lots of fruit"
+    ],
+    "say": "I like whites with a touch of sweetness and lots of fruit. Something like a German Riesling.",
+    "looking": "A white with a touch of sweetness and lots of fruit.",
+    "examples": "German Riesling, Loire Chenin Blanc",
+    "preferred": "White wines that are less dry, with considerably more fruit flavors than most white wines.",
+    "traits": "These drinkers tend to enjoy wines that have less dryness and prolific levels of fruit, such as certain offerings of Riesling, Chenin Blanc and Gewürztraminer.",
+    "recommendations": [
       "Riesling from Germany",
       "Riesling from Washington State",
       "Chenin Blanc from the Loire Valley"
-    ]
+    ],
+    "stretch": {
+      "id": "nw-light-white",
+      "why": "One step drier, still fruit first."
+    }
   },
   {
-    "category":"Old World Light Body Whites",
-    "preferred":"Style: White wines that are lighter on the palate, have little to no oak treatment, are more dry and have less color in the glass.",
-    "traits":"Traits: These drinkers tend to enjoy wines that are lighter in body style and have a dry finish, such as Pinot Grigio from Italy, Chablis from France and other unoaked European white wines. ",
-    "recommendations":[
+    "id": "ow-light-white",
+    "category": "Old World Light Body Whites",
+    "color": "White",
+    "body": "Lighter Body",
+    "origin": "Old World",
+    "name": "Old World Light Body Whites",
+    "chips": [
+      "Lighter body",
+      "Dry",
+      "No oak"
+    ],
+    "say": "I like light, dry whites with no oak. Something like a Sancerre or an Italian Pinot Grigio.",
+    "looking": "A light, dry white with no oak.",
+    "examples": "Sancerre, Italian Pinot Grigio, Albariño",
+    "preferred": "White wines that are lighter on the palate, have little to no oak treatment, are more dry and have less color in the glass.",
+    "traits": "These drinkers tend to enjoy wines that are lighter in body style and have a dry finish, such as Pinot Grigio from Italy, Chablis from France and other unoaked European white wines.",
+    "recommendations": [
       "Sauvignon Blanc from France (Sancerre)",
       "Pinot Grigio from Italy",
-      "Albari\u00f1o from Spain"
-    ]
+      "Albariño from Spain"
+    ],
+    "stretch": {
+      "id": "ow-full-white",
+      "why": "Same dryness, more richness."
+    }
   },
   {
-    "category":"Old World Full Body Whites",
-    "preferred":"Style: White wines that are heavier on the palate, have light to moderate levels of oak treatment, considerable dryness and have more color in the glass.",
-    "traits":"Traits: These drinkers tend to enjoy white wines with more richness and elevated dryness, such as White Burgundy, White Bordeaux and other European white offerings that have oak treatment.",
-    "recommendations":[
+    "id": "ow-full-white",
+    "category": "Old World Full Body Whites",
+    "color": "White",
+    "body": "Fuller Body",
+    "origin": "Old World",
+    "name": "Old World Full Body Whites",
+    "chips": [
+      "Fuller body",
+      "Dry",
+      "Some oak"
+    ],
+    "say": "I like rich, dry whites with some oak. Something like a White Burgundy.",
+    "looking": "A rich, dry white with some oak.",
+    "examples": "White Burgundy, Rhône whites",
+    "preferred": "White wines that are heavier on the palate, have light to moderate levels of oak treatment, considerable dryness and have more color in the glass.",
+    "traits": "These drinkers tend to enjoy white wines with more richness and elevated dryness, such as White Burgundy, White Bordeaux and other European white offerings that have oak treatment.",
+    "recommendations": [
       "Chardonnay from France (White Burgundy)",
-      "Whites from the Rh\u00f4ne Valley",
+      "Whites from the Rhône Valley",
       "Whites from the Jura Region (France)"
-    ]
+    ],
+    "stretch": {
+      "id": "nw-full-white",
+      "why": "Same richness, riper fruit."
+    }
   },
   {
-    "category":"New World Light Body Reds",
-    "preferred":"Style: Red wines that lighter on the palate, have moderate levels of oak, less dryness, and have elevated levels of fruit flavors.",
-    "traits":"Traits: These drinkers tend to enjoy wines that are lighter in the glass and have less dryness, such as California Pinot Noir and Australian Grenache.",
-    "recommendations":[
+    "id": "nw-light-red",
+    "category": "New World Light Body Reds",
+    "color": "Red",
+    "body": "Lighter Body",
+    "origin": "New World",
+    "name": "New World Light Body Reds",
+    "chips": [
+      "Lighter body",
+      "Ripe fruit",
+      "Softer finish"
+    ],
+    "say": "I like lighter reds with soft, ripe fruit. Something like a California Pinot Noir.",
+    "looking": "A lighter red with soft, ripe fruit.",
+    "examples": "California and Oregon Pinot Noir",
+    "preferred": "Red wines that are lighter on the palate, have moderate levels of oak, less dryness, and have elevated levels of fruit flavors.",
+    "traits": "These drinkers tend to enjoy wines that are lighter in the glass and have less dryness, such as California Pinot Noir and Australian Grenache.",
+    "recommendations": [
       "Pinot Noir from California",
       "Pinot Noir from Oregon",
       "Grenache from Australia"
-    ]
+    ],
+    "stretch": {
+      "id": "ow-light-red",
+      "why": "Same weight, earthier and drier."
+    }
   },
   {
-    "category":"New World Full Bodied Reds",
-    "preferred":"Style: Red wines that are heavier and richer on the palate, have perceivable oak treatment, and have elevated levels of fruit flavors.",
-    "traits":"Traits: These drinkers tend to enjoy wines that are darker in the glass and have elevated levels of fruit flavor, such as California Cabernet Sauvignon, California Merlot, Australian Shiraz and Argentinean Malbec. ",
-    "recommendations":[
+    "id": "nw-full-red",
+    "category": "New World Full Bodied Reds",
+    "color": "Red",
+    "body": "Fuller Body",
+    "origin": "New World",
+    "name": "New World Full Bodied Reds",
+    "chips": [
+      "Fuller body",
+      "Ripe fruit",
+      "Oak"
+    ],
+    "say": "I like big, rich reds with ripe fruit and some oak. Something like a California Cabernet.",
+    "looking": "A big, rich red with ripe fruit and some oak.",
+    "examples": "California Cabernet, red blends",
+    "preferred": "Red wines that are heavier and richer on the palate, have perceivable oak treatment, and have elevated levels of fruit flavors.",
+    "traits": "These drinkers tend to enjoy wines that are darker in the glass and have elevated levels of fruit flavor, such as California Cabernet Sauvignon, California Merlot, Australian Shiraz and Argentinian Malbec.",
+    "recommendations": [
       "Cabernet Sauvignon from California",
       "Red Blends from California",
       "Cabernet Sauvignon from Washington State"
-    ]
+    ],
+    "stretch": {
+      "id": "ow-full-red",
+      "why": "Same power, drier and more savory."
+    }
   },
   {
-    "category":"Old World Light Body Reds",
-    "preferred":"Style: Red wines that lighter on the palate, have moderate levels of oak, more dryness, and have elevated levels of earthy flavors.",
-    "traits":"Traits: These drinkers tend to enjoy wines that are lighter in the glass and have more dryness, such as Pinot Noir and Gamay from Burgundy. ",
-    "recommendations":[
+    "id": "ow-light-red",
+    "category": "Old World Light Body Reds",
+    "color": "Red",
+    "body": "Lighter Body",
+    "origin": "Old World",
+    "name": "Old World Light Body Reds",
+    "chips": [
+      "Lighter body",
+      "Earthy",
+      "Dry"
+    ],
+    "say": "I like lighter reds that are dry and earthy. Something like a Red Burgundy.",
+    "looking": "A lighter red that is dry and earthy.",
+    "examples": "Red Burgundy, Loire Cabernet Franc",
+    "preferred": "Red wines that are lighter on the palate, have moderate levels of oak, more dryness, and have elevated levels of earthy flavors.",
+    "traits": "These drinkers tend to enjoy wines that are lighter in the glass and have more dryness, such as Pinot Noir and Gamay from Burgundy.",
+    "recommendations": [
       "Pinot Noir from Burgundy (Red Burgundy)",
       "Cabernet Franc from the Loire Valley",
       "Gamay from Burgundy"
-    ]
+    ],
+    "stretch": {
+      "id": "ow-full-red",
+      "why": "Same earthiness, more weight."
+    }
   },
   {
-    "category":"Old World Full Bodied Reds",
-    "preferred":"Style: Red wines that are heavier on the palate, have perceivable oak treatment, and have elevated levels of dryness.",
-    "traits":"Traits: These drinkers tend to enjoy wines that are fuller bodied on the palate with more dryness, such as red offerings from Bordeaux, France and Tuscany, Italy.",
-    "recommendations":[
+    "id": "ow-full-red",
+    "category": "Old World Full Bodied Reds",
+    "color": "Red",
+    "body": "Fuller Body",
+    "origin": "Old World",
+    "name": "Old World Full Bodied Reds",
+    "chips": [
+      "Fuller body",
+      "Dry",
+      "Oak"
+    ],
+    "say": "I like full-bodied reds that are dry and structured. Something like a Bordeaux.",
+    "looking": "A full-bodied red that is dry and structured.",
+    "examples": "Bordeaux, Tuscany, Rioja",
+    "preferred": "Red wines that are heavier on the palate, have perceivable oak treatment, and have elevated levels of dryness.",
+    "traits": "These drinkers tend to enjoy wines that are fuller bodied on the palate with more dryness, such as red offerings from Bordeaux, France and Tuscany, Italy.",
+    "recommendations": [
       "Red Blends from Bordeaux",
       "Red Blends from Tuscany or Veneto",
       "Red Blends from Rioja or Ribera del Duero"
-    ]
+    ],
+    "stretch": {
+      "id": "nw-full-red",
+      "why": "Same power, riper fruit."
+    }
   }
 ]

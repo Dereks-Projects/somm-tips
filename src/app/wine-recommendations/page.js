@@ -2,7 +2,7 @@
 
 "use client";
 
-import { useState, useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useLanguage } from "@/components/LanguageContext";
 import { translations } from "@/data/translations";
 import wineDataEn from "@/data/wineRecommendations.json";
@@ -21,6 +21,11 @@ import styles from "./page.module.css";
   - Filter logic COMPARES against English keys ("White" / "Red")
     because the JSON data uses English keys for color/body/dryness/origin.
   - The correct language JSON supplies descriptions and style notes.
+
+  The page can also open with filters already set. An address such as
+  /wine-recommendations?color=Red&body=Fuller+Body&origin=New+World
+  selects those answers on arrival. The Ordering Wine page links here
+  this way from its "See wines in this style" button.
 */
 
 const filterGroups = [
@@ -75,6 +80,26 @@ export default function WineRecommendationsPage() {
   /* Track the expanded card by name rather than index, so the open
      card cannot follow a stale position when the result set changes. */
   const [expandedName, setExpandedName] = useState(null);
+
+  /* Arriving with filters named in the address: select them. Each
+     value is checked against the options above, so a mistyped or
+     made-up value is ignored rather than leaving the page empty.
+     This reads the address once, on arrival, because the address is
+     only known in the browser. */
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const fromAddress = {};
+
+    for (const group of filterGroups) {
+      const value = params.get(group.key);
+      const isKnown = group.options.some((option) => option.value === value);
+      if (isKnown) fromAddress[group.key] = value;
+    }
+
+    if (Object.keys(fromAddress).length === 0) return;
+
+    setFilters({ ...emptyFilters, ...fromAddress });
+  }, []);
 
   function handleFilter(key, value) {
     setFilters((prev) => ({

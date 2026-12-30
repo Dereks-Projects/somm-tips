@@ -1,93 +1,64 @@
-"use client";
+/* src/app/ordering-wine/page.js */
 
-import { useState } from "react";
-import { useLanguage } from "@/components/LanguageContext";
-import { translations } from "@/data/translations";
-import orderingDataEn from "@/data/orderingWine.json";
-import orderingDataEs from "@/data/orderingWine.es.json";
-import styles from "@/components/Subpage.module.css";
+import OrderingWine from "./OrderingWine";
+import orderingStyles from "@/data/orderingWine.json";
+import wineDataEn from "@/data/wineRecommendations.json";
+import wineDataEs from "@/data/wineRecommendations.es.json";
+
+/*
+  Ordering Wine: the route file.
+
+  This file runs on the server. It does two jobs and leaves everything
+  the guest touches to OrderingWine.js:
+
+  1. It holds the page's title and description for search engines.
+     A page that starts with "use client" cannot export metadata, so
+     the interactive part lives in its own file.
+
+  2. It counts how many wines on the Wine Recommendations page belong
+     to each ordering style, so the "See 14 wines in this style" button
+     can show a real number. Counting here means the wine data files
+     (about 57 KB together) are read at build time and never sent to
+     the guest's phone. Only the nine small numbers are.
+
+  The count uses the same three English filter keys the Wine
+  Recommendations page filters on (color, body, origin), so the number
+  on the button always matches the list the guest lands on. It is
+  counted once per language because each language reads its own wine
+  data file.
+*/
+
+export const metadata = {
+  title: "Ordering Wine: Find Your Style and What to Say | Somm.Tips",
+  description:
+    "Answer three questions and leave with one line to say to your sommelier. Nine wine styles, explained simply. Free, no signup.",
+};
+
+/* Returns { [styleId]: numberOfMatchingWines } for one wine data file.
+   A style with no body or origin (Off-Dry Whites) has no clean match
+   in the wine filters, so it is left out and gets no button. */
+function countWinesByStyle(wineData) {
+  const counts = {};
+
+  for (const style of orderingStyles) {
+    if (!style.body || !style.origin) continue;
+
+    counts[style.id] = wineData.filter(
+      (wine) =>
+        wine.color === style.color &&
+        wine.body === style.body &&
+        wine.origin === style.origin
+    ).length;
+  }
+
+  return counts;
+}
+
+const wineCounts = {
+  en: countWinesByStyle(wineDataEn),
+  es: countWinesByStyle(wineDataEs),
+};
 
 export default function OrderingWinePage() {
-  const { language } = useLanguage();
-  const t = translations[language].ordering;
-  const orderingData = language === "es" ? orderingDataEs : orderingDataEn;
-
-  const [expandedIndex, setExpandedIndex] = useState(null);
-
-  return (
-    <main className={styles.main}>
-      <section className={styles.header}>
-        <h1 className={styles.title}>{t.title}</h1>
-        <p className={styles.subtitle}>{t.subtitle}</p>
-      </section>
-
-      <section className={styles.results}>
-        {orderingData.map((item, index) => (
-          <div
-            key={item.category}
-            className={`${styles.card} ${
-              expandedIndex === index ? styles.cardExpanded : ""
-            }`}
-          >
-            <button
-              className={styles.cardHeader}
-              onClick={() =>
-                setExpandedIndex(expandedIndex === index ? null : index)
-              }
-              aria-expanded={expandedIndex === index}
-            >
-              <span className={styles.cardName}>{item.category}</span>
-              <svg
-                className={`${styles.chevron} ${
-                  expandedIndex === index ? styles.chevronOpen : ""
-                }`}
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-
-            {expandedIndex === index && (
-              <div className={styles.cardDetail}>
-                <p className={styles.detailPrimary}>{item.preferred}</p>
-                <p className={styles.detailSecondary}>{item.traits}</p>
-                <div className={styles.detailDivider}></div>
-                <p className={styles.detailLabel}>{t.tryThese}</p>
-                <div className={styles.inlineList}>
-                  {item.recommendations.map((rec) => (
-                    <span key={rec} className={styles.inlineListItem}>
-                      {rec}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-        ))}
-      </section>
-
-      <p className={styles.tip}>{t.tip}</p>
-
-      <footer className={styles.ecosystemLink}>
-        <p>
-          {t.ecosystemText}{" "}
-          <a
-            href="https://somm.site"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Somm.Site
-          </a>
-          .
-        </p>
-      </footer>
-    </main>
-  );
+  return <OrderingWine wineCounts={wineCounts} />;
 }
