@@ -1098,12 +1098,30 @@
     ]
   },
   {
+    "id":"caipirinha",
+    "cocktail":"Caipirinha",
+    "hook":"Cacha\u00e7a, muddled lime, and sugar. Brazil's national drink: grassy, tart, and stronger than it looks.",
+    "recipe1":"2 oz cacha\u00e7a, half a lime cut into wedges, 2 tsp sugar",
+    "recipe2":"Muddle the lime wedges and sugar in a rocks glass, fill with ice, add the cacha\u00e7a, and stir.",
+    "baseSpirit":"Rum",
+    "tryNext":[
+      {
+        "id":"daiquiri",
+        "why":"Rum, lime, and sugar, shaken and strained."
+      },
+      {
+        "id":"ti-punch",
+        "why":"Rhum agricole with cane syrup and lime. No ice."
+      }
+    ]
+  },
+  {
     "id":"margarita",
     "cocktail":"Margarita",
     "hook":"Lime, salt, and tequila with nothing to hide. Bright, sharp, and gone too fast.",
     "recipe1":"2 oz tequila, 1 oz lime juice, 0.75 oz triple sec",
     "recipe2":"Shake with ice, strain into a rocks glass with a salted rim, and garnish with a lime wheel.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"paloma",
@@ -1121,7 +1139,7 @@
     "hook":"Tequila and orange juice with grenadine sinking to the bottom. Sweet, easy, and built to be looked at.",
     "recipe1":"2 oz tequila, 4 oz orange juice, 0.5 oz grenadine",
     "recipe2":"Build tequila and orange juice over ice in a highball glass, slowly pour grenadine to sink, and garnish with an orange slice and cherry.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"screwdriver",
@@ -1139,7 +1157,7 @@
     "hook":"Tequila, lime, and grapefruit soda with a pinch of salt. Tall, bittersweet, and easier to love than a Margarita.",
     "recipe1":"2 oz tequila, 0.5 oz lime juice, pinch of salt, top with grapefruit soda",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"cantarito",
@@ -1157,7 +1175,7 @@
     "hook":"Tequila, lime, and sparkling mineral water. Bone dry, ice cold, and pure West Texas.",
     "recipe1":"2 oz tequila, 0.5 oz lime juice, top with sparkling mineral water",
     "recipe2":"Build over ice in a highball glass and garnish with lime.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"tequila-highball",
@@ -1175,7 +1193,7 @@
     "hook":"Tequila, lime, and ginger beer in a copper mug. Earthy, spicy, and very cold.",
     "recipe1":"2 oz tequila, 0.5 oz lime juice, 4 oz ginger beer",
     "recipe2":"Build in a copper mug over ice and garnish with lime and mint.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"moscow-mule",
@@ -1193,7 +1211,7 @@
     "hook":"Tequila, pineapple, and lime, shaken and served up. A Margarita that went to the tropics.",
     "recipe1":"2 oz tequila, 1 oz pineapple juice, 0.5 oz lime juice",
     "recipe2":"Shake with ice, strain into a coupe, and garnish with lime.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"margarita",
@@ -1211,7 +1229,7 @@
     "hook":"A Bloody Mary made with tequila. Tomato, spice, and an earthy kick the vodka never had.",
     "recipe1":"2 oz tequila, 4 oz tomato juice, 0.5 oz lime juice, 2 dashes Worcestershire, 2 dashes hot sauce, salt and pepper",
     "recipe2":"Build over ice in a pint glass, stir gently, and garnish with celery and lime.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"bloody-mary",
@@ -1229,7 +1247,7 @@
     "hook":"Tequila, blackcurrant, lime, and ginger beer. Fruity, spicy, and deep red.",
     "recipe1":"2 oz tequila, 0.5 oz cr\u00e8me de cassis, 0.5 oz lime juice, top with ginger beer",
     "recipe2":"Build over ice in a highball glass and garnish with a lime wedge.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"tequila-mule",
@@ -1247,7 +1265,7 @@
     "hook":"Tequila, lemon, and a little sugar. Bright, tart, and silky if you add the egg white.",
     "recipe1":"2 oz tequila, 0.75 oz lemon juice, 0.5 oz simple syrup, optional egg white",
     "recipe2":"Shake (dry first if using egg white), strain into a coupe glass, and garnish with a lemon twist.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"margarita",
@@ -1265,7 +1283,7 @@
     "hook":"Tequila, lemon, sugar, and soda in a tall glass. A Tom Collins with an agave accent.",
     "recipe1":"2 oz tequila, 1 oz lemon juice, 0.5 oz simple syrup, top with club soda",
     "recipe2":"Shake first three ingredients with ice, strain into a Collins glass, and top with soda and lemon.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"tom-collins",
@@ -1283,7 +1301,7 @@
     "hook":"A Margarita with fresh jalape\u00f1o. The same bright lime, with heat that builds.",
     "recipe1":"2 oz tequila, 1 oz lime juice, 0.75 oz triple sec, 2 to 3 jalape\u00f1o slices",
     "recipe2":"Muddle jalape\u00f1o, shake all ingredients with ice, strain into a rocks glass, and garnish with lime.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"margarita",
@@ -1301,7 +1319,7 @@
     "hook":"A Negroni made with tequila. Bitter, sweet, and earthier than the original.",
     "recipe1":"1 oz tequila, 1 oz Campari, 1 oz sweet vermouth",
     "recipe2":"Stir with ice, strain into a rocks glass, and garnish with orange peel.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"negroni",
@@ -1319,7 +1337,7 @@
     "hook":"Tequila, lime, and a handful of fresh herbs. Green, bright, and very easy to finish.",
     "recipe1":"2 oz tequila, 1 oz lime juice, 0.75 oz simple syrup, handful of mint or basil",
     "recipe2":"Muddle herbs, shake with other ingredients and ice, strain into a rocks glass, and garnish with herbs.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"whiskey-smash",
@@ -1337,7 +1355,7 @@
     "hook":"Reposado tequila and mezcal with agave and bitters. An Old Fashioned with smoke in it.",
     "recipe1":"1.5 oz reposado tequila, 0.5 oz mezcal, 1 tsp agave syrup, 2 dashes Angostura bitters",
     "recipe2":"Stir with ice, strain into a rocks glass, and garnish with orange twist.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"old-fashioned",
@@ -1355,7 +1373,7 @@
     "hook":"Tequila, Campari, and two vermouths. A softer, more layered take on the Negroni.",
     "recipe1":"1.5 oz tequila, 0.5 oz sweet vermouth, 0.5 oz dry vermouth, 0.5 oz Campari, dash Angostura bitters",
     "recipe2":"Stir with ice, strain into a rocks glass, and garnish with a grapefruit twist.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"tequila-negroni",
@@ -1373,7 +1391,7 @@
     "hook":"Tequila, lime, and cola with a salted rim. Simple, salty, and a legend in the town of Tequila.",
     "recipe1":"2 oz tequila, 0.5 oz lime juice, top with cola",
     "recipe2":"Build over ice in a salt-rimmed highball glass and stir.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"cuba-libre",
@@ -1391,7 +1409,7 @@
     "hook":"A Mojito made with tequila. Mint, lime, and soda with an agave backbone.",
     "recipe1":"2 oz tequila, 0.75 oz lime juice, 0.5 oz simple syrup, 6 mint leaves, top with soda",
     "recipe2":"Gently muddle mint with lime juice and syrup in a highball glass, add tequila and crushed ice, stir, top with soda, and garnish with a mint sprig.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"mojito",
@@ -1409,7 +1427,7 @@
     "hook":"Tequila and soda over ice, with a wedge of citrus. As simple as a drink gets, so the tequila has to be good.",
     "recipe1":"2 oz tequila, top with soda water",
     "recipe2":"Build over ice in a highball glass and garnish with a grapefruit or lime wedge.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"ranch-water",
@@ -1427,7 +1445,7 @@
     "hook":"Tequila, lime, agave, and fresh cucumber. A cooler, greener Margarita for hot days.",
     "recipe1":"2 oz tequila, 0.75 oz lime juice, 0.5 oz agave syrup, 3 cucumber slices",
     "recipe2":"Muddle cucumber, shake with remaining ingredients and ice, strain into a rocks glass, and garnish with cucumber wheel.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"spicy-margarita",
@@ -1445,7 +1463,7 @@
     "hook":"Tequila with lime, orange, and grapefruit, topped with grapefruit soda in a clay cup. A Paloma dressed for a party.",
     "recipe1":"2 oz tequila, 1 oz lime juice, 1 oz orange juice, 1 oz grapefruit juice, pinch of salt, top with grapefruit soda",
     "recipe2":"Build in a clay cup or highball glass over ice and garnish with citrus slices.",
-    "baseSpirit":"Tequila",
+    "baseSpirit":"Agave",
     "tryNext":[
       {
         "id":"paloma",
@@ -1454,6 +1472,168 @@
       {
         "id":"tequila-sunrise",
         "why":"Tequila and orange juice, sweeter."
+      }
+    ]
+  },
+  {
+    "id":"tommys-margarita",
+    "cocktail":"Tommy's Margarita",
+    "hook":"Tequila, lime, and agave syrup, with no orange liqueur. A cleaner Margarita that lets the tequila talk.",
+    "recipe1":"2 oz tequila, 1 oz lime juice, 0.5 oz agave syrup",
+    "recipe2":"Shake with ice, strain into a rocks glass over fresh ice, and garnish with a lime wheel.",
+    "baseSpirit":"Agave",
+    "tryNext":[
+      {
+        "id":"margarita",
+        "why":"The classic, with orange liqueur and salt."
+      },
+      {
+        "id":"mezcal-margarita",
+        "why":"Mezcal in place of tequila. Smoky."
+      }
+    ]
+  },
+  {
+    "id":"mezcal-margarita",
+    "cocktail":"Mezcal Margarita",
+    "hook":"A Margarita made with mezcal. The same lime and salt, wrapped in smoke.",
+    "recipe1":"2 oz mezcal, 1 oz lime juice, 0.75 oz triple sec",
+    "recipe2":"Shake with ice, strain into a rocks glass with a salted rim, and garnish with a lime wheel.",
+    "baseSpirit":"Agave",
+    "tryNext":[
+      {
+        "id":"margarita",
+        "why":"The original, with tequila. Brighter."
+      },
+      {
+        "id":"mezcal-paloma",
+        "why":"Mezcal with grapefruit soda. Taller."
+      }
+    ]
+  },
+  {
+    "id":"mezcal-negroni",
+    "cocktail":"Mezcal Negroni",
+    "hook":"A Negroni made with mezcal. Bitter, sweet, and smoky in equal thirds.",
+    "recipe1":"1 oz mezcal, 1 oz Campari, 1 oz sweet vermouth",
+    "recipe2":"Stir with ice, strain into a rocks glass over ice, and garnish with an orange peel.",
+    "baseSpirit":"Agave",
+    "tryNext":[
+      {
+        "id":"negroni",
+        "why":"The original, with gin."
+      },
+      {
+        "id":"tequila-negroni",
+        "why":"Tequila in place of mezcal. Earthy, no smoke."
+      }
+    ]
+  },
+  {
+    "id":"mezcal-mule",
+    "cocktail":"Mezcal Mule",
+    "hook":"Mezcal, lime, and ginger beer. Smoke and spice over ice, and better together than either alone.",
+    "recipe1":"2 oz mezcal, 0.5 oz lime juice, 4 oz ginger beer",
+    "recipe2":"Build over ice in a copper mug or highball glass and garnish with a lime wheel.",
+    "baseSpirit":"Agave",
+    "tryNext":[
+      {
+        "id":"tequila-mule",
+        "why":"Tequila in place of mezcal. No smoke."
+      },
+      {
+        "id":"moscow-mule",
+        "why":"The original, with vodka."
+      }
+    ]
+  },
+  {
+    "id":"mezcal-paloma",
+    "cocktail":"Mezcal Paloma",
+    "hook":"A Paloma made with mezcal. Grapefruit, lime, and salt with smoke running through it.",
+    "recipe1":"2 oz mezcal, 0.5 oz lime juice, pinch of salt, top with grapefruit soda",
+    "recipe2":"Build over ice in a highball glass and garnish with a grapefruit wedge.",
+    "baseSpirit":"Agave",
+    "tryNext":[
+      {
+        "id":"paloma",
+        "why":"The original, with tequila."
+      },
+      {
+        "id":"mezcal-margarita",
+        "why":"Lime and orange liqueur, shorter and stronger."
+      }
+    ]
+  },
+  {
+    "id":"naked-and-famous",
+    "cocktail":"Naked and Famous",
+    "hook":"Mezcal, Aperol, yellow Chartreuse, and lime in equal parts. Smoky, bitter, herbal, and bright all at once.",
+    "recipe1":"0.75 oz mezcal, 0.75 oz Aperol, 0.75 oz yellow Chartreuse, 0.75 oz lime juice",
+    "recipe2":"Shake with ice and strain into a chilled coupe. No garnish.",
+    "baseSpirit":"Agave",
+    "tryNext":[
+      {
+        "id":"last-word",
+        "why":"The gin and green Chartreuse ancestor."
+      },
+      {
+        "id":"paper-plane",
+        "why":"Bourbon, Aperol, and amaro. The same balance, no smoke."
+      }
+    ]
+  },
+  {
+    "id":"division-bell",
+    "cocktail":"Division Bell",
+    "hook":"Mezcal, Aperol, maraschino, and lime. Smoky and bittersweet, with a cherry note underneath.",
+    "recipe1":"1 oz mezcal, 0.75 oz Aperol, 0.5 oz maraschino liqueur, 0.75 oz lime juice",
+    "recipe2":"Shake with ice, strain into a chilled coupe, and garnish with a grapefruit twist.",
+    "baseSpirit":"Agave",
+    "tryNext":[
+      {
+        "id":"naked-and-famous",
+        "why":"Equal parts, with yellow Chartreuse. More herbal."
+      },
+      {
+        "id":"last-word",
+        "why":"Gin, Chartreuse, and maraschino."
+      }
+    ]
+  },
+  {
+    "id":"siesta",
+    "cocktail":"Siesta",
+    "hook":"Tequila, Campari, lime, and grapefruit. A Hemingway Daiquiri reworked with tequila and a bitter edge.",
+    "recipe1":"1.5 oz tequila, 0.5 oz Campari, 0.5 oz lime juice, 0.5 oz grapefruit juice, 0.5 oz simple syrup",
+    "recipe2":"Shake with ice, strain into a chilled coupe, and garnish with a grapefruit twist.",
+    "baseSpirit":"Agave",
+    "tryNext":[
+      {
+        "id":"hemingway-daiquiri",
+        "why":"Rum and maraschino in place of tequila and Campari."
+      },
+      {
+        "id":"paloma",
+        "why":"Tequila and grapefruit, tall and easy."
+      }
+    ]
+  },
+  {
+    "id":"mexican-firing-squad",
+    "cocktail":"Mexican Firing Squad",
+    "hook":"Tequila, lime, grenadine, and a heavy hand of bitters. Tart, spiced, and the color of pomegranate.",
+    "recipe1":"2 oz tequila, 0.75 oz lime juice, 0.75 oz grenadine, 4 dashes Angostura bitters",
+    "recipe2":"Shake with ice, strain into a rocks glass over fresh ice, and garnish with a lime wheel.",
+    "baseSpirit":"Agave",
+    "tryNext":[
+      {
+        "id":"margarita",
+        "why":"Orange liqueur in place of grenadine. No bitters."
+      },
+      {
+        "id":"el-diablo",
+        "why":"Tequila with blackcurrant and ginger beer."
       }
     ]
   },
@@ -1890,6 +2070,60 @@
     ]
   },
   {
+    "id":"pisco-sour",
+    "cocktail":"Pisco Sour",
+    "hook":"Pisco, lime, and sugar under a thick white foam dotted with bitters. Silky, tart, and claimed by two countries.",
+    "recipe1":"2 oz pisco, 1 oz lime juice, 0.75 oz simple syrup, 1 egg white, 3 drops Angostura bitters",
+    "recipe2":"Dry shake, then shake with ice, strain into a chilled coupe, and dot the foam with the bitters.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"whiskey-sour",
+        "why":"Bourbon in place of pisco. Richer."
+      },
+      {
+        "id":"chilcano",
+        "why":"Pisco with ginger ale. Tall and light."
+      }
+    ]
+  },
+  {
+    "id":"chilcano",
+    "cocktail":"Chilcano",
+    "hook":"Pisco, lime, and ginger ale with a dash of bitters. Peru's easygoing highball, light and aromatic.",
+    "recipe1":"2 oz pisco, 0.5 oz lime juice, 4 oz ginger ale, 2 dashes Angostura bitters",
+    "recipe2":"Build over ice in a highball glass, stir gently, and garnish with a lime wheel.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"pisco-sour",
+        "why":"Shaken with egg white. Richer and stronger."
+      },
+      {
+        "id":"moscow-mule",
+        "why":"Vodka and ginger beer. Spicier."
+      }
+    ]
+  },
+  {
+    "id":"piscola",
+    "cocktail":"Piscola",
+    "hook":"Pisco and cola over ice. Chile's everyday drink, and as simple as it sounds.",
+    "recipe1":"2 oz pisco, 4 oz cola",
+    "recipe2":"Build over ice in a highball glass and stir gently.",
+    "baseSpirit":"Brandy",
+    "tryNext":[
+      {
+        "id":"cuba-libre",
+        "why":"Rum and cola with lime."
+      },
+      {
+        "id":"chilcano",
+        "why":"Pisco with ginger ale and lime."
+      }
+    ]
+  },
+  {
     "id":"b-52",
     "cocktail":"B-52",
     "hook":"Coffee liqueur, Irish cream, and orange liqueur in three clean layers. A dessert you finish in one go.",
@@ -2066,6 +2300,42 @@
       {
         "id":"screwdriver",
         "why":"Vodka in place of Campari. No bitterness."
+      }
+    ]
+  },
+  {
+    "id":"carajillo",
+    "cocktail":"Carajillo",
+    "hook":"Espresso and Licor 43, shaken until frothy and poured over ice. Mexico's favorite way to end a meal.",
+    "recipe1":"2 oz Licor 43, 2 oz espresso",
+    "recipe2":"Shake hard with ice until frothy and strain into a rocks glass over fresh ice.",
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"espresso-martini",
+        "why":"Vodka and coffee liqueur, served up."
+      },
+      {
+        "id":"white-russian",
+        "why":"Coffee liqueur and cream over ice."
+      }
+    ]
+  },
+  {
+    "id":"fernet-con-coca",
+    "cocktail":"Fernet con Coca",
+    "hook":"Bitter, minty fernet and cola over ice. Argentina's obsession, and an acquired taste worth acquiring.",
+    "recipe1":"2 oz fernet, 4 to 6 oz cola",
+    "recipe2":"Build over ice in a highball glass and stir gently, letting the foam settle before topping up.",
+    "baseSpirit":"Liqueur",
+    "tryNext":[
+      {
+        "id":"americano",
+        "why":"Campari, vermouth, and soda. Gentler bitterness."
+      },
+      {
+        "id":"kalimotxo",
+        "why":"Red wine and cola. Another odd pairing that works."
       }
     ]
   },

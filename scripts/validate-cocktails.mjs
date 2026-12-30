@@ -51,7 +51,7 @@ const ALLOWED_BASE_SPIRITS = [
   "Vodka",
   "Gin",
   "Rum",
-  "Tequila",
+  "Agave",
   "Whiskey",
   "Brandy",
   "Liqueur",

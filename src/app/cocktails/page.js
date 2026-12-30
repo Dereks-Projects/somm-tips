@@ -34,7 +34,7 @@ const spiritOptions = [
   { value: "Vodka", labelKey: "vodka" },
   { value: "Gin", labelKey: "gin" },
   { value: "Rum", labelKey: "rum" },
-  { value: "Tequila", labelKey: "tequila" },
+  { value: "Agave", labelKey: "agave" },
   { value: "Whiskey", labelKey: "whiskey" },
   { value: "Brandy", labelKey: "brandy" },
   { value: "Liqueur", labelKey: "liqueur" },
