@@ -84,8 +84,8 @@
         "why":"Drop the cream. Darker and stronger."
       },
       {
-        "id":"mudslide",
-        "why":"Irish cream in place of cream. Even richer."
+        "id":"nutty-russian",
+        "why":"Hazelnut liqueur in place of coffee. Like praline."
       }
     ]
   },
@@ -102,8 +102,8 @@
         "why":"Gin in place of vodka. More flavor in the glass."
       },
       {
-        "id":"lemon-drop-martini",
-        "why":"Same glass, sweet and sour instead of dry."
+        "id":"vesper",
+        "why":"Gin and vodka together, with Lillet. Stronger."
       }
     ]
   },
@@ -120,8 +120,8 @@
         "why":"Add a float of Galliano. Vanilla and herbs."
       },
       {
-        "id":"tequila-sunrise",
-        "why":"Tequila, orange juice, and a red sunrise of grenadine."
+        "id":"garibaldi",
+        "why":"Campari in place of vodka. Bitter and bright."
       }
     ]
   },
@@ -174,8 +174,8 @@
         "why":"The original, made with gin."
       },
       {
-        "id":"moscow-mule",
-        "why":"Ginger beer in place of soda. Spicier."
+        "id":"john-collins",
+        "why":"Whiskey in place of vodka. More weight."
       }
     ]
   },
@@ -188,8 +188,8 @@
     "baseSpirit":"Vodka",
     "tryNext":[
       {
-        "id":"white-russian",
-        "why":"Add cream. Softer and richer."
+        "id":"carajillo",
+        "why":"Espresso and Licor 43, shaken over ice."
       },
       {
         "id":"espresso-martini",
@@ -210,8 +210,8 @@
         "why":"Grapefruit in place of pineapple. Drier."
       },
       {
-        "id":"chi-chi",
-        "why":"Pineapple and coconut, blended. Fully tropical."
+        "id":"sex-on-the-beach",
+        "why":"Peach and orange in place of pineapple. Sweeter."
       }
     ]
   },
@@ -354,8 +354,8 @@
         "why":"The original, with rum."
       },
       {
-        "id":"bay-breeze",
-        "why":"Pineapple and cranberry. Lighter, no blender."
+        "id":"painkiller",
+        "why":"Navy rum, pineapple, orange, and coconut. Darker and richer."
       }
     ]
   },
@@ -602,8 +602,8 @@
     "baseSpirit":"Gin",
     "tryNext":[
       {
-        "id":"tom-collins",
-        "why":"Taller, over ice. Slower to drink."
+        "id":"bramble",
+        "why":"Gin and lemon over crushed ice with blackberry liqueur."
       },
       {
         "id":"ramos-gin-fizz",
@@ -624,8 +624,8 @@
         "why":"Raspberry in place of grenadine. Tarter."
       },
       {
-        "id":"white-lady",
-        "why":"No pink, no apple. Gin, orange, and lemon."
+        "id":"jack-rose",
+        "why":"Apple brandy, lemon, and grenadine. No gin, no foam."
       }
     ]
   },
@@ -660,8 +660,8 @@
         "why":"Equal parts again, with Chartreuse. Bolder."
       },
       {
-        "id":"white-lady",
-        "why":"Simpler: gin, orange, and lemon."
+        "id":"aviation",
+        "why":"Gin, lemon, and maraschino with a touch of violet. Floral."
       }
     ]
   },
@@ -782,8 +782,8 @@
     "baseSpirit":"Gin",
     "tryNext":[
       {
-        "id":"manhattan",
-        "why":"Rye in place of gin. Darker."
+        "id":"hanky-panky",
+        "why":"Fernet in place of maraschino. Bitter and minty."
       },
       {
         "id":"dry-martini",
@@ -912,8 +912,8 @@
         "why":"Tequila and cola with a salted rim."
       },
       {
-        "id":"dark-n-stormy",
-        "why":"Ginger beer in place of cola. Spicier."
+        "id":"long-island-iced-tea",
+        "why":"Four spirits and a splash of cola. Far stronger."
       }
     ]
   },
@@ -948,8 +948,8 @@
         "why":"Dark rum, lime, and bitters. Drier."
       },
       {
-        "id":"mai-tai",
-        "why":"Aged rum, lime, and almond. More serious."
+        "id":"singapore-sling",
+        "why":"Gin with cherry and pineapple. Tall and pink."
       }
     ]
   },
@@ -966,8 +966,8 @@
         "why":"The original. Just rum, lime, and sugar."
       },
       {
-        "id":"last-word",
-        "why":"Gin, maraschino, and Chartreuse. Bolder."
+        "id":"bacardi-cocktail",
+        "why":"A Daiquiri with grenadine. Pink and a little sweeter."
       }
     ]
   },
@@ -1002,8 +1002,8 @@
         "why":"More juice, more fruit, easier going."
       },
       {
-        "id":"jungle-bird",
-        "why":"Rum and pineapple with bitter Campari."
+        "id":"hurricane",
+        "why":"Two rums, passion fruit, and citrus. Bigger and sweeter."
       }
     ]
   },
@@ -1110,8 +1110,8 @@
         "why":"The same three ideas, shaken and softened."
       },
       {
-        "id":"old-fashioned",
-        "why":"Spirit, sugar, and little else. The whiskey way."
+        "id":"caipirinha",
+        "why":"Cacha\u00e7a with muddled lime and sugar, over ice."
       }
     ]
   },
@@ -1182,8 +1182,8 @@
         "why":"No grenadine. Cleaner and sharper."
       },
       {
-        "id":"hemingway-daiquiri",
-        "why":"Grapefruit and maraschino in place of grenadine."
+        "id":"el-presidente",
+        "why":"White rum and grenadine again, stirred with vermouth. No citrus."
       }
     ]
   },
@@ -1290,8 +1290,8 @@
         "why":"Three citrus juices, served in clay. The festive version."
       },
       {
-        "id":"salty-dog",
-        "why":"Vodka and grapefruit with a salted rim."
+        "id":"siesta",
+        "why":"Tequila, Campari, and grapefruit, served up. Bitter."
       }
     ]
   },
@@ -1322,8 +1322,8 @@
     "baseSpirit":"Agave",
     "tryNext":[
       {
-        "id":"moscow-mule",
-        "why":"The original, with vodka. Cleaner."
+        "id":"mezcal-mule",
+        "why":"Mezcal in place of tequila. Smoky."
       },
       {
         "id":"el-diablo",
@@ -1380,8 +1380,8 @@
         "why":"The same drink without the blackcurrant."
       },
       {
-        "id":"dark-n-stormy",
-        "why":"Dark rum and ginger beer. Richer."
+        "id":"mexican-firing-squad",
+        "why":"Tequila, lime, and grenadine with bitters. No ginger."
       }
     ]
   },
@@ -1394,8 +1394,8 @@
     "baseSpirit":"Agave",
     "tryNext":[
       {
-        "id":"margarita",
-        "why":"Lime and orange liqueur, with salt."
+        "id":"rum-sour",
+        "why":"Aged rum in place of tequila. Rounder."
       },
       {
         "id":"whiskey-sour",
@@ -1448,8 +1448,8 @@
     "baseSpirit":"Agave",
     "tryNext":[
       {
-        "id":"negroni",
-        "why":"The original, with gin."
+        "id":"mezcal-negroni",
+        "why":"Mezcal in place of tequila. Smokier."
       },
       {
         "id":"rosita",
@@ -1578,8 +1578,8 @@
         "why":"Jalape\u00f1o in place of cucumber. Hot instead of cool."
       },
       {
-        "id":"margarita",
-        "why":"The original, with orange liqueur and salt."
+        "id":"tommys-margarita",
+        "why":"Agave syrup and no cucumber. The purist's version."
       }
     ]
   },
@@ -1704,8 +1704,8 @@
         "why":"The gin and green Chartreuse ancestor."
       },
       {
-        "id":"paper-plane",
-        "why":"Bourbon, Aperol, and amaro. The same balance, no smoke."
+        "id":"division-bell",
+        "why":"Maraschino in place of Chartreuse. A cherry note."
       }
     ]
   },
@@ -1848,8 +1848,8 @@
         "why":"Gin in place of whiskey. Brighter and more bitter."
       },
       {
-        "id":"manhattan",
-        "why":"No Campari. Smoother and rounder."
+        "id":"old-pal",
+        "why":"Dry vermouth in place of sweet. Leaner."
       }
     ]
   },
@@ -1866,8 +1866,8 @@
         "why":"Bourbon and Angostura, over ice. Friendlier."
       },
       {
-        "id":"manhattan",
-        "why":"Rye and sweet vermouth, served up."
+        "id":"vieux-carre",
+        "why":"Rye and Cognac with vermouth. The other New Orleans classic."
       }
     ]
   },
@@ -1880,8 +1880,8 @@
     "baseSpirit":"Whiskey",
     "tryNext":[
       {
-        "id":"espresso-martini",
-        "why":"Cold coffee, shaken with vodka."
+        "id":"hot-toddy",
+        "why":"Whiskey, honey, lemon, and hot water. No coffee."
       },
       {
         "id":"hot-buttered-rum",
@@ -1898,8 +1898,8 @@
     "baseSpirit":"Whiskey",
     "tryNext":[
       {
-        "id":"manhattan",
-        "why":"The original, with rye."
+        "id":"blood-and-sand",
+        "why":"Scotch with cherry liqueur and orange juice. Fruitier."
       },
       {
         "id":"rusty-nail",
@@ -1956,8 +1956,8 @@
         "why":"Lemon in place of grapefruit. Tarter."
       },
       {
-        "id":"hemingway-daiquiri",
-        "why":"Rum with grapefruit and lime."
+        "id":"man-o-war",
+        "why":"Bourbon with orange liqueur, vermouth, and lemon."
       }
     ]
   },
@@ -2046,8 +2046,8 @@
         "why":"The original, with gin. Lighter."
       },
       {
-        "id":"whiskey-sour",
-        "why":"No soda. Shorter and stronger."
+        "id":"tequila-collins",
+        "why":"Tequila in place of whiskey. Brighter."
       }
     ]
   },
@@ -2208,8 +2208,8 @@
         "why":"Add rum. Stronger and a little wilder."
       },
       {
-        "id":"white-lady",
-        "why":"Gin in place of Cognac. Crisper."
+        "id":"brandy-crusta",
+        "why":"The ancestor, with maraschino and a sugar crust."
       }
     ]
   },
@@ -2258,8 +2258,8 @@
     "baseSpirit":"Brandy",
     "tryNext":[
       {
-        "id":"whiskey-sour",
-        "why":"Bourbon in place of pisco. Richer."
+        "id":"tequila-sour",
+        "why":"Tequila and lemon. Earthier, with or without the foam."
       },
       {
         "id":"chilcano",
@@ -2280,8 +2280,8 @@
         "why":"Shaken with egg white. Richer and stronger."
       },
       {
-        "id":"moscow-mule",
-        "why":"Vodka and ginger beer. Spicier."
+        "id":"piscola",
+        "why":"Pisco and cola. Even simpler."
       }
     ]
   },
@@ -2478,8 +2478,8 @@
         "why":"Galliano in place of mint. Vanilla and chocolate."
       },
       {
-        "id":"stinger",
-        "why":"Mint and Cognac. No cream, much stronger."
+        "id":"brandy-alexander",
+        "why":"Cognac in place of mint. Richer and stronger."
       }
     ]
   },
@@ -2658,8 +2658,8 @@
         "why":"Aperol in place of elderflower. Bitter and orange."
       },
       {
-        "id":"mojito",
-        "why":"Mint and lime with rum. Stronger."
+        "id":"pimms-cup",
+        "why":"Pimm's with lemonade, cucumber, and mint. The English answer."
       }
     ]
   },
@@ -2694,8 +2694,8 @@
         "why":"Peach in place of orange. Softer and more elegant."
       },
       {
-        "id":"screwdriver",
-        "why":"Vodka and orange juice. No bubbles."
+        "id":"agua-de-valencia",
+        "why":"Cava and orange juice with gin and vodka. Stronger."
       }
     ]
   },
@@ -2744,8 +2744,8 @@
     "baseSpirit":"Wine",
     "tryNext":[
       {
-        "id":"french-75",
-        "why":"Champagne with gin and lemon. Stronger."
+        "id":"death-in-the-afternoon",
+        "why":"Absinthe in place of sugar and bitters. Far stronger."
       },
       {
         "id":"kir-royale",
@@ -2820,8 +2820,8 @@
         "why":"Lemon soda in place of cola. Fresher."
       },
       {
-        "id":"cuba-libre",
-        "why":"Rum and cola with lime."
+        "id":"fernet-con-coca",
+        "why":"Fernet and cola. Bitter and minty."
       }
     ]
   },
@@ -2834,8 +2834,8 @@
     "baseSpirit":"Wine",
     "tryNext":[
       {
-        "id":"tinto-de-verano",
-        "why":"Red wine and lemon soda. Just as easy."
+        "id":"sherry-cobbler",
+        "why":"Sherry over crushed ice with orange. Richer."
       },
       {
         "id":"hugo-spritz",
@@ -2888,8 +2888,8 @@
     "baseSpirit":"Light",
     "tryNext":[
       {
-        "id":"bloody-maria",
-        "why":"Tequila and tomato. The stronger cousin."
+        "id":"virgin-mary",
+        "why":"Tomato and spice with no alcohol at all."
       },
       {
         "id":"shandy",
@@ -3032,8 +3032,8 @@
     "baseSpirit":"Light",
     "tryNext":[
       {
-        "id":"shandy",
-        "why":"Lager in place of iced tea."
+        "id":"virgin-mojito",
+        "why":"Mint, lime, and soda. Also alcohol-free."
       },
       {
         "id":"shirley-temple",

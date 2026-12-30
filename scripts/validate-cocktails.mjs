@@ -253,6 +253,23 @@ function checkFile(lang, drinks) {
     if (count > 1) error(`[${lang}] the name "${name}" appears ${count} times`);
   }
 
+  /* A drink nobody points to can only be found by scrolling. Worth a
+     look whenever drinks are added, but not a reason to block a commit. */
+  const suggested = new Set();
+  for (const drink of drinks) {
+    if (!Array.isArray(drink?.tryNext)) continue;
+    for (const next of drink.tryNext) {
+      if (isNonEmptyString(next?.id)) suggested.add(next.id);
+    }
+  }
+  if (lang === "en") {
+    for (const drink of drinks) {
+      if (isNonEmptyString(drink?.id) && !suggested.has(drink.id)) {
+        warn(`${drink.cocktail || drink.id}: no other drink suggests it under "try next"`);
+      }
+    }
+  }
+
   /* "Try next" links must point at a real drink. */
   drinks.forEach((drink, index) => {
     if (!Array.isArray(drink?.tryNext)) return;

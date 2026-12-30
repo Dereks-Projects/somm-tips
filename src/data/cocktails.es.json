@@ -84,8 +84,8 @@
         "why":"Sin la crema. Más oscuro y más fuerte."
       },
       {
-        "id":"mudslide",
-        "why":"Crema irlandesa en lugar de crema. Aún más rico."
+        "id":"nutty-russian",
+        "why":"Licor de avellana en lugar de café. Como praliné."
       }
     ]
   },
@@ -102,8 +102,8 @@
         "why":"Ginebra en lugar de vodka. Más sabor en la copa."
       },
       {
-        "id":"lemon-drop-martini",
-        "why":"La misma copa, pero agridulce en vez de seco."
+        "id":"vesper",
+        "why":"Ginebra y vodka juntos, con Lillet. Más fuerte."
       }
     ]
   },
@@ -120,8 +120,8 @@
         "why":"Suma un toque de Galliano encima. Vainilla y hierbas."
       },
       {
-        "id":"tequila-sunrise",
-        "why":"Tequila, jugo de naranja y un amanecer rojo de granadina."
+        "id":"garibaldi",
+        "why":"Campari en lugar de vodka. Amargo y brillante."
       }
     ]
   },
@@ -174,8 +174,8 @@
         "why":"El original, hecho con ginebra."
       },
       {
-        "id":"moscow-mule",
-        "why":"Cerveza de jengibre en lugar de soda. Más picante."
+        "id":"john-collins",
+        "why":"Whiskey en lugar de vodka. Con más peso."
       }
     ]
   },
@@ -188,8 +188,8 @@
     "baseSpirit":"Vodka",
     "tryNext":[
       {
-        "id":"white-russian",
-        "why":"Suma crema. Más suave y más rico."
+        "id":"carajillo",
+        "why":"Espresso y Licor 43, agitados y servidos sobre hielo."
       },
       {
         "id":"espresso-martini",
@@ -210,8 +210,8 @@
         "why":"Toronja en lugar de piña. Más seco."
       },
       {
-        "id":"chi-chi",
-        "why":"Piña y coco, licuados. Totalmente tropical."
+        "id":"sex-on-the-beach",
+        "why":"Durazno y naranja en lugar de piña. Más dulce."
       }
     ]
   },
@@ -354,8 +354,8 @@
         "why":"La original, con ron."
       },
       {
-        "id":"bay-breeze",
-        "why":"Piña y arándano. Más ligero, sin licuadora."
+        "id":"painkiller",
+        "why":"Ron navy, piña, naranja y coco. Más oscuro y más intenso."
       }
     ]
   },
@@ -602,8 +602,8 @@
     "baseSpirit":"Gin",
     "tryNext":[
       {
-        "id":"tom-collins",
-        "why":"Más largo y con hielo. Para beber despacio."
+        "id":"bramble",
+        "why":"Ginebra y limón amarillo sobre hielo picado, con licor de mora."
       },
       {
         "id":"ramos-gin-fizz",
@@ -624,8 +624,8 @@
         "why":"Frambuesa en lugar de granadina. Más ácido."
       },
       {
-        "id":"white-lady",
-        "why":"Sin rosa y sin manzana. Ginebra, naranja y limón amarillo."
+        "id":"jack-rose",
+        "why":"Brandy de manzana, limón amarillo y granadina. Sin ginebra y sin espuma."
       }
     ]
   },
@@ -660,8 +660,8 @@
         "why":"Partes iguales otra vez, con Chartreuse. Más audaz."
       },
       {
-        "id":"white-lady",
-        "why":"Más simple: ginebra, naranja y limón amarillo."
+        "id":"aviation",
+        "why":"Ginebra, limón amarillo y marrasquino con un toque de violeta. Floral."
       }
     ]
   },
@@ -782,8 +782,8 @@
     "baseSpirit":"Gin",
     "tryNext":[
       {
-        "id":"manhattan",
-        "why":"Whiskey rye en lugar de ginebra. Más oscuro."
+        "id":"hanky-panky",
+        "why":"Fernet en lugar de marrasquino. Amargo y mentolado."
       },
       {
         "id":"dry-martini",
@@ -912,8 +912,8 @@
         "why":"Tequila y cola con borde de sal."
       },
       {
-        "id":"dark-n-stormy",
-        "why":"Cerveza de jengibre en lugar de cola. Más picante."
+        "id":"long-island-iced-tea",
+        "why":"Cuatro destilados y un chorrito de cola. Mucho más fuerte."
       }
     ]
   },
@@ -948,8 +948,8 @@
         "why":"Ron oscuro, limón y amargo. Más seco."
       },
       {
-        "id":"mai-tai",
-        "why":"Ron añejo, limón y almendra. Más serio."
+        "id":"singapore-sling",
+        "why":"Ginebra con cereza y piña. Largo y rosado."
       }
     ]
   },
@@ -966,8 +966,8 @@
         "why":"El original. Solo ron, limón y azúcar."
       },
       {
-        "id":"last-word",
-        "why":"Ginebra, marrasquino y Chartreuse. Más audaz."
+        "id":"bacardi-cocktail",
+        "why":"Un Daiquiri con granadina. Rosado y un poco más dulce."
       }
     ]
   },
@@ -1002,8 +1002,8 @@
         "why":"Más jugo, más fruta, más relajado."
       },
       {
-        "id":"jungle-bird",
-        "why":"Ron y piña con el amargo del Campari."
+        "id":"hurricane",
+        "why":"Dos rones, maracuyá y cítricos. Más grande y más dulce."
       }
     ]
   },
@@ -1110,8 +1110,8 @@
         "why":"Las mismas tres ideas, agitadas y suavizadas."
       },
       {
-        "id":"old-fashioned",
-        "why":"Destilado, azúcar y poco más. A la manera del whiskey."
+        "id":"caipirinha",
+        "why":"Cachaça con limón machacado y azúcar, sobre hielo."
       }
     ]
   },
@@ -1182,8 +1182,8 @@
         "why":"Sin granadina. Más limpio y filoso."
       },
       {
-        "id":"hemingway-daiquiri",
-        "why":"Toronja y marrasquino en lugar de granadina."
+        "id":"el-presidente",
+        "why":"Ron blanco y granadina otra vez, revueltos con vermut. Sin cítricos."
       }
     ]
   },
@@ -1290,8 +1290,8 @@
         "why":"Tres jugos cítricos, servido en barro. La versión de fiesta."
       },
       {
-        "id":"salty-dog",
-        "why":"Vodka y toronja con borde de sal."
+        "id":"siesta",
+        "why":"Tequila, Campari y toronja, servida en copa. Amarga."
       }
     ]
   },
@@ -1322,8 +1322,8 @@
     "baseSpirit":"Agave",
     "tryNext":[
       {
-        "id":"moscow-mule",
-        "why":"El original, con vodka. Más limpio."
+        "id":"mezcal-mule",
+        "why":"Mezcal en lugar de tequila. Ahumado."
       },
       {
         "id":"el-diablo",
@@ -1380,8 +1380,8 @@
         "why":"El mismo trago, sin la grosella negra."
       },
       {
-        "id":"dark-n-stormy",
-        "why":"Ron oscuro y cerveza de jengibre. Más intenso."
+        "id":"mexican-firing-squad",
+        "why":"Tequila, limón y granadina con amargo. Sin jengibre."
       }
     ]
   },
@@ -1394,8 +1394,8 @@
     "baseSpirit":"Agave",
     "tryNext":[
       {
-        "id":"margarita",
-        "why":"Limón y licor de naranja, con sal."
+        "id":"rum-sour",
+        "why":"Ron añejo en lugar de tequila. Más redondo."
       },
       {
         "id":"whiskey-sour",
@@ -1448,8 +1448,8 @@
     "baseSpirit":"Agave",
     "tryNext":[
       {
-        "id":"negroni",
-        "why":"El original, con ginebra."
+        "id":"mezcal-negroni",
+        "why":"Mezcal en lugar de tequila. Más ahumado."
       },
       {
         "id":"rosita",
@@ -1578,8 +1578,8 @@
         "why":"Jalapeño en lugar de pepino. Picante en vez de fresca."
       },
       {
-        "id":"margarita",
-        "why":"La original, con licor de naranja y sal."
+        "id":"tommys-margarita",
+        "why":"Jarabe de agave, sin pepino. La versión del purista."
       }
     ]
   },
@@ -1704,8 +1704,8 @@
         "why":"El antepasado con ginebra y Chartreuse verde."
       },
       {
-        "id":"paper-plane",
-        "why":"Bourbon, Aperol y amaro. El mismo equilibrio, sin humo."
+        "id":"division-bell",
+        "why":"Marrasquino en lugar de Chartreuse. Una nota de cereza."
       }
     ]
   },
@@ -1848,8 +1848,8 @@
         "why":"Ginebra en lugar de whiskey. Más brillante y más amargo."
       },
       {
-        "id":"manhattan",
-        "why":"Sin Campari. Más suave y más redondo."
+        "id":"old-pal",
+        "why":"Vermut seco en lugar de dulce. Más ligero."
       }
     ]
   },
@@ -1866,8 +1866,8 @@
         "why":"Bourbon y Angostura, con hielo. Más amable."
       },
       {
-        "id":"manhattan",
-        "why":"Whiskey rye y vermut dulce, servido en copa."
+        "id":"vieux-carre",
+        "why":"Whiskey rye y Cognac con vermut. El otro clásico de Nueva Orleans."
       }
     ]
   },
@@ -1880,8 +1880,8 @@
     "baseSpirit":"Whiskey",
     "tryNext":[
       {
-        "id":"espresso-martini",
-        "why":"Café frío, agitado con vodka."
+        "id":"hot-toddy",
+        "why":"Whiskey, miel, limón amarillo y agua caliente. Sin café."
       },
       {
         "id":"hot-buttered-rum",
@@ -1898,8 +1898,8 @@
     "baseSpirit":"Whiskey",
     "tryNext":[
       {
-        "id":"manhattan",
-        "why":"El original, con whiskey rye."
+        "id":"blood-and-sand",
+        "why":"Whisky escocés con licor de cereza y jugo de naranja. Más frutal."
       },
       {
         "id":"rusty-nail",
@@ -1956,8 +1956,8 @@
         "why":"Limón amarillo en lugar de toronja. Más ácido."
       },
       {
-        "id":"hemingway-daiquiri",
-        "why":"Ron con toronja y limón."
+        "id":"man-o-war",
+        "why":"Bourbon con licor de naranja, vermut y limón amarillo."
       }
     ]
   },
@@ -2046,8 +2046,8 @@
         "why":"El original, con ginebra. Más ligero."
       },
       {
-        "id":"whiskey-sour",
-        "why":"Sin soda. Más corto y más fuerte."
+        "id":"tequila-collins",
+        "why":"Tequila en lugar de whiskey. Más brillante."
       }
     ]
   },
@@ -2208,8 +2208,8 @@
         "why":"Suma ron. Más fuerte y un poco más atrevido."
       },
       {
-        "id":"white-lady",
-        "why":"Ginebra en lugar de Cognac. Más fresco."
+        "id":"brandy-crusta",
+        "why":"El antepasado, con marrasquino y costra de azúcar."
       }
     ]
   },
@@ -2258,8 +2258,8 @@
     "baseSpirit":"Brandy",
     "tryNext":[
       {
-        "id":"whiskey-sour",
-        "why":"Bourbon en lugar de pisco. Más intenso."
+        "id":"tequila-sour",
+        "why":"Tequila y limón amarillo. Más terroso, con o sin espuma."
       },
       {
         "id":"chilcano",
@@ -2280,8 +2280,8 @@
         "why":"Agitado con clara de huevo. Más intenso y más fuerte."
       },
       {
-        "id":"moscow-mule",
-        "why":"Vodka y cerveza de jengibre. Más picante."
+        "id":"piscola",
+        "why":"Pisco y cola. Aún más simple."
       }
     ]
   },
@@ -2478,8 +2478,8 @@
         "why":"Galliano en lugar de menta. Vainilla y chocolate."
       },
       {
-        "id":"stinger",
-        "why":"Menta y Cognac. Sin crema y mucho más fuerte."
+        "id":"brandy-alexander",
+        "why":"Cognac en lugar de menta. Más intenso y más fuerte."
       }
     ]
   },
@@ -2658,8 +2658,8 @@
         "why":"Aperol en lugar de flor de saúco. Amargo y anaranjado."
       },
       {
-        "id":"mojito",
-        "why":"Menta y limón con ron. Más fuerte."
+        "id":"pimms-cup",
+        "why":"Pimm's con limonada, pepino y menta. La respuesta inglesa."
       }
     ]
   },
@@ -2694,8 +2694,8 @@
         "why":"Durazno en lugar de naranja. Más suave y elegante."
       },
       {
-        "id":"screwdriver",
-        "why":"Vodka y jugo de naranja. Sin burbujas."
+        "id":"agua-de-valencia",
+        "why":"Cava y jugo de naranja con ginebra y vodka. Más fuerte."
       }
     ]
   },
@@ -2744,8 +2744,8 @@
     "baseSpirit":"Wine",
     "tryNext":[
       {
-        "id":"french-75",
-        "why":"Champagne con ginebra y limón amarillo. Más fuerte."
+        "id":"death-in-the-afternoon",
+        "why":"Absenta en lugar de azúcar y amargo. Mucho más fuerte."
       },
       {
         "id":"kir-royale",
@@ -2820,8 +2820,8 @@
         "why":"Refresco de limón en lugar de cola. Más fresco."
       },
       {
-        "id":"cuba-libre",
-        "why":"Ron y cola con limón."
+        "id":"fernet-con-coca",
+        "why":"Fernet y cola. Amargo y mentolado."
       }
     ]
   },
@@ -2834,8 +2834,8 @@
     "baseSpirit":"Wine",
     "tryNext":[
       {
-        "id":"tinto-de-verano",
-        "why":"Vino tinto y refresco de limón. Igual de fácil."
+        "id":"sherry-cobbler",
+        "why":"Jerez sobre hielo picado con naranja. Más intenso."
       },
       {
         "id":"hugo-spritz",
@@ -2888,8 +2888,8 @@
     "baseSpirit":"Light",
     "tryNext":[
       {
-        "id":"bloody-maria",
-        "why":"Tequila y tomate. La prima más fuerte."
+        "id":"virgin-mary",
+        "why":"Tomate y especias, sin nada de alcohol."
       },
       {
         "id":"shandy",
@@ -3032,8 +3032,8 @@
     "baseSpirit":"Light",
     "tryNext":[
       {
-        "id":"shandy",
-        "why":"Cerveza lager en lugar de té helado."
+        "id":"virgin-mojito",
+        "why":"Menta, limón y soda. También sin alcohol."
       },
       {
         "id":"shirley-temple",
