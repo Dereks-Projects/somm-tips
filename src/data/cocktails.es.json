@@ -2878,5 +2878,167 @@
         "why":"Prosecco con flor de saúco y menta."
       }
     ]
+  },
+  {
+    "id":"michelada",
+    "cocktail":"Michelada",
+    "hook":"Cerveza mexicana bien fría con limón, salsa picante y sal con chile. Salada, picante y lo mejor que le ha pasado a una cerveza.",
+    "recipe1":"360 ml (12 oz) cerveza lager mexicana, 30 ml (1 oz) jugo de limón, 2 golpes de salsa picante, 2 golpes de salsa Worcestershire, pizca de sal",
+    "recipe2":"Escarcha un vaso de pinta con sal con chile, añade hielo, el jugo de limón, las salsas y la sal, completa con cerveza fría y revuelve suavemente.",
+    "baseSpirit":"Light",
+    "tryNext":[
+      {
+        "id":"bloody-maria",
+        "why":"Tequila y tomate. La prima más fuerte."
+      },
+      {
+        "id":"shandy",
+        "why":"Cerveza y limonada. Sin picante."
+      }
+    ]
+  },
+  {
+    "id":"shandy",
+    "cocktail":"Shandy",
+    "hook":"Cerveza lager y limonada en partes iguales. Ligera, brillante y hecha para tomarse al aire libre.",
+    "recipe1":"180 ml (6 oz) cerveza lager, 180 ml (6 oz) limonada",
+    "recipe2":"Sirve la limonada fría en un vaso de pinta y completa lentamente con cerveza lager fría.",
+    "baseSpirit":"Light",
+    "tryNext":[
+      {
+        "id":"michelada",
+        "why":"Limón, picante y sal en lugar de limonada."
+      },
+      {
+        "id":"tinto-de-verano",
+        "why":"Vino tinto y refresco de limón. La versión española de la idea."
+      }
+    ]
+  },
+  {
+    "id":"bamboo",
+    "cocktail":"Bamboo",
+    "hook":"Jerez fino y vermut seco, revueltos con amargo. Toda la elegancia de un Martini con la mitad de la fuerza.",
+    "recipe1":"45 ml (1.5 oz) jerez fino, 45 ml (1.5 oz) vermut seco, 1 golpe de amargo de naranja, 1 golpe de amargo de Angostura",
+    "recipe2":"Revuelve con hielo, cuela en una copa coupe fría, y decora con un twist de limón amarillo.",
+    "baseSpirit":"Light",
+    "tryNext":[
+      {
+        "id":"adonis",
+        "why":"Vermut dulce en lugar de seco. Más redondo."
+      },
+      {
+        "id":"dry-martini",
+        "why":"Ginebra en lugar de jerez. Con toda su fuerza."
+      }
+    ]
+  },
+  {
+    "id":"adonis",
+    "cocktail":"Adonis",
+    "hook":"Jerez fino y vermut dulce con amargo de naranja. Con notas de nuez, apenas dulce y amable con la noche.",
+    "recipe1":"45 ml (1.5 oz) jerez fino, 45 ml (1.5 oz) vermut dulce, 2 golpes de amargo de naranja",
+    "recipe2":"Revuelve con hielo, cuela en una copa coupe fría, y decora con un twist de naranja.",
+    "baseSpirit":"Light",
+    "tryNext":[
+      {
+        "id":"bamboo",
+        "why":"Vermut seco en lugar de dulce. Más fresco."
+      },
+      {
+        "id":"manhattan",
+        "why":"Whiskey rye en lugar de jerez. Mucho más fuerte."
+      }
+    ]
+  },
+  {
+    "id":"sherry-cobbler",
+    "cocktail":"Sherry Cobbler",
+    "hook":"Jerez, azúcar y naranja sobre una montaña de hielo picado. El trago que hizo famoso al popote, y todavía un placer.",
+    "recipe1":"90 ml (3 oz) jerez amontillado, 15 ml (0.5 oz) jarabe simple, 2 rodajas de naranja",
+    "recipe2":"Agita el jerez, el jarabe y las rodajas de naranja con hielo, cuela en un vaso highball sobre hielo picado, y decora con frutos rojos y menta.",
+    "baseSpirit":"Light",
+    "tryNext":[
+      {
+        "id":"rebujito",
+        "why":"Jerez fino con refresco de limón y menta."
+      },
+      {
+        "id":"mint-julep",
+        "why":"Bourbon sobre hielo picado. Mucho más fuerte."
+      }
+    ]
+  },
+  {
+    "id":"virgin-mojito",
+    "cocktail":"Virgin Mojito",
+    "hook":"Menta, limón, azúcar y soda sobre hielo picado. Todo lo refrescante de un Mojito, sin nada de qué arrepentirse.",
+    "recipe1":"30 ml (1 oz) jugo de limón, 22.5 ml (0.75 oz) jarabe simple, 8 a 10 hojas de menta, 120 ml (4 oz) soda",
+    "recipe2":"Machaca suavemente la menta con el jugo de limón y el jarabe en un vaso highball, añade hielo picado, completa con soda y decora con una ramita de menta.",
+    "baseSpirit":"Light",
+    "tryNext":[
+      {
+        "id":"mojito",
+        "why":"El original, con ron."
+      },
+      {
+        "id":"arnold-palmer",
+        "why":"Té helado y limonada. También sin alcohol."
+      }
+    ]
+  },
+  {
+    "id":"virgin-mary",
+    "cocktail":"Virgin Mary",
+    "hook":"Un Bloody Mary sin el vodka. Tomate, especias y toda la decoración, sin ninguna de las consecuencias.",
+    "recipe1":"150 ml (5 oz) jugo de tomate, 15 ml (0.5 oz) jugo de limón amarillo, 2 golpes de salsa Worcestershire, 2 golpes de salsa picante, pizca de sal y pimienta",
+    "recipe2":"Prepara en un vaso de pinta con hielo, revuelve suavemente, y decora con apio, limón amarillo o pepinillos.",
+    "baseSpirit":"Light",
+    "tryNext":[
+      {
+        "id":"bloody-mary",
+        "why":"El original, con vodka."
+      },
+      {
+        "id":"michelada",
+        "why":"Cerveza con limón, picante y sal."
+      }
+    ]
+  },
+  {
+    "id":"shirley-temple",
+    "cocktail":"Shirley Temple",
+    "hook":"Ginger ale, granadina y una cereza encima. El primer cóctel que casi todos pedimos alguna vez.",
+    "recipe1":"180 ml (6 oz) ginger ale, 15 ml (0.5 oz) granadina, 7.5 ml (0.25 oz) jugo de limón",
+    "recipe2":"Prepara sobre hielo en un vaso highball, revuelve suavemente y decora con una cereza.",
+    "baseSpirit":"Light",
+    "tryNext":[
+      {
+        "id":"arnold-palmer",
+        "why":"Té helado y limonada. Menos dulce."
+      },
+      {
+        "id":"tequila-sunrise",
+        "why":"Granadina otra vez, ahora con tequila."
+      }
+    ]
+  },
+  {
+    "id":"arnold-palmer",
+    "cocktail":"Arnold Palmer",
+    "hook":"Té helado y limonada, mitad y mitad. Lleva el nombre del golfista que lo pedía, y es imposible de mejorar.",
+    "recipe1":"120 ml (4 oz) té helado sin azúcar, 120 ml (4 oz) limonada",
+    "recipe2":"Prepara sobre hielo en un vaso highball, revuelve y decora con una rodaja de limón amarillo.",
+    "baseSpirit":"Light",
+    "tryNext":[
+      {
+        "id":"shandy",
+        "why":"Cerveza lager en lugar de té helado."
+      },
+      {
+        "id":"shirley-temple",
+        "why":"Ginger ale y granadina. Más dulce."
+      }
+    ]
   }
 ]

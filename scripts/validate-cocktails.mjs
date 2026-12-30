@@ -56,6 +56,7 @@ const ALLOWED_BASE_SPIRITS = [
   "Brandy",
   "Liqueur",
   "Wine",
+  "Light",
 ];
 
 const REQUIRED_FIELDS = ["id", "cocktail", "recipe1", "recipe2", "baseSpirit"];
