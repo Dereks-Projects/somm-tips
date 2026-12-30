@@ -1,9 +1,19 @@
+/* src/components/Header.module.css */
+
 /* ============================================
-   Header — Header.module.css
+   Header
    ============================================
    Fixed at top. Three-column grid:
-   left (ecosystem dropdown + language toggle), center (title), right (hamburger).
-   Glassmorphic backdrop blur for depth.
+   left (Somm.Site promo chevron + language toggle),
+   center (title), right (site menu).
+
+   Both buttons open a panel. On mobile the panel spans the
+   width of the screen under the header. On desktop it becomes
+   a fixed-width card under its own button.
+
+   Colors and spacing come from the tokens in globals.css.
+   Motion is switched off for reduced-motion users by the
+   global rule in globals.css, so nothing is repeated here.
    ============================================ */
 
 .header {
@@ -31,7 +41,7 @@
   justify-self: start;
 }
 
-/* --- Right side alignment (hamburger) --- */
+/* --- Right side alignment (menu button) --- */
 .rightGroup {
   justify-self: end;
 }
@@ -50,7 +60,7 @@
   opacity: 0.8;
 }
 
-/* --- Icon Buttons (chevron & hamburger) --- */
+/* --- Icon Buttons (chevron & menu) --- */
 .iconButton {
   display: flex;
   align-items: center;
@@ -68,32 +78,52 @@
   background: var(--color-surface);
 }
 
-/* --- Dropdown Wrapper (positions the dropdown relative to the button) --- */
-.dropdownWrapper {
-  position: relative;
+/* Open state turns gold so it is clear which button owns the panel.
+   The :hover selector is repeated so hover does not undo the gold. */
+.iconButtonOpen,
+.iconButtonOpen:hover {
+  color: var(--color-accent);
+  background: var(--color-accent-soft);
 }
 
-/* --- Dropdown Panel --- */
-.dropdown {
+/* The chevron flips to point up while its panel is open. */
+.chevron {
+  transition: transform var(--transition-fast);
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+/* --- Panel Wrapper ---
+   Holds a button and its panel. It is deliberately not positioned:
+   the panel measures itself against the fixed header instead, which
+   lets it span the screen on mobile and keeps the same gap under
+   the header at every screen size. */
+.panelWrapper {
+  display: flex;
+}
+
+/* --- Panel (shared by the promo card and the site menu) --- */
+.panel {
   position: absolute;
   top: calc(100% + var(--space-sm));
-  left: 0;
-  min-width: 220px;
-  padding: var(--space-sm);
+  left: var(--space-md);
+  right: var(--space-md);
+  /* Never taller than the space between the header and the bottom
+     nav. On a short screen the panel scrolls instead of being cut off. */
+  max-height: calc(
+    100dvh - var(--header-height) - var(--bottom-nav-height) - var(--space-lg)
+  );
+  overflow-y: auto;
   background: var(--color-primary);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-lg);
-  animation: dropdownFade 200ms ease;
+  animation: panelFade 200ms ease;
 }
 
-/* Right-aligned dropdown (for hamburger) */
-.dropdownRight {
-  left: auto;
-  right: 0;
-}
-
-@keyframes dropdownFade {
+@keyframes panelFade {
   from {
     opacity: 0;
     transform: translateY(-4px);
@@ -104,64 +134,173 @@
   }
 }
 
-/* --- Dropdown Label (e.g. "Explore") --- */
-.dropdownLabel {
-  display: block;
-  padding: var(--space-xs) var(--space-sm);
+/* ============================================
+   Somm.Site promo card (chevron)
+   ============================================ */
+
+.promoPanel {
+  padding: var(--space-lg) var(--space-lg) var(--space-sm);
+  border-color: var(--color-accent-border);
+}
+
+.promoEyebrow {
+  margin-bottom: var(--space-sm);
   font-size: 0.6875rem;
   font-weight: 600;
-  text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-text-muted);
+  text-transform: uppercase;
+  color: var(--color-accent);
 }
 
-/* --- Dropdown Links --- */
-.dropdownLink {
-  display: block;
-  padding: var(--space-sm);
-  border-radius: var(--radius-sm);
-  transition: background-color var(--transition-fast);
-}
-
-.dropdownLink:hover {
-  background: var(--color-surface);
-}
-
-.linkTitle {
-  display: block;
-  font-size: 0.875rem;
-  font-weight: 500;
+.promoName {
+  margin-bottom: var(--space-sm);
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
   color: var(--color-text-primary);
 }
 
-.linkDesc {
-  display: block;
-  font-size: 0.75rem;
-  color: var(--color-text-muted);
-  margin-top: 1px;
+.promoBody {
+  margin-bottom: var(--space-md);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
 }
 
-/* --- Dropdown Divider --- */
-.dropdownDivider {
-  height: 1px;
-  background: var(--color-border-light);
-  margin: var(--space-xs) var(--space-sm);
-}
-
-/* --- Gold Accent Divider (between primary and legal links) --- */
-.dropdownAccent {
-  height: 2px;
+/* The one gold button in the header. 44px tall for a comfortable tap. */
+.promoCta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 44px;
+  padding: 0 var(--space-md);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-primary);
   background: var(--color-accent);
-  margin: var(--space-md) var(--space-sm) var(--space-sm);
+  border-radius: var(--radius-sm);
+  transition: opacity var(--transition-fast);
 }
 
-/* --- Legal Links (smaller, muted, below accent line) --- */
+.promoCta:hover {
+  opacity: 0.9;
+}
+
+/* Small parent-company line under the button. */
+.promoParent {
+  display: block;
+  margin-top: var(--space-md);
+  padding: 0.625rem 0 var(--space-sm);
+  border-top: 1px solid var(--color-border-light);
+  font-size: 0.75rem;
+  text-align: center;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.promoParent:hover {
+  color: var(--color-text-secondary);
+}
+
+/* ============================================
+   Site menu (hamburger)
+   ============================================ */
+
+.menuPanel {
+  padding: var(--space-sm);
+}
+
+/* --- Section links --- */
+.sectionLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  min-height: 44px;
+  padding: 0 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  transition: background-color var(--transition-fast);
+}
+
+.sectionLink:hover {
+  background: var(--color-surface);
+}
+
+/* The page the user is on. Repeats :hover so hover keeps the gold. */
+.sectionLinkCurrent,
+.sectionLinkCurrent:hover {
+  color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+.currentDot {
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+/* --- Divider between sections and the secondary links --- */
+.menuRule {
+  height: 1px;
+  margin: var(--space-sm) 0.75rem;
+  background: var(--color-border-light);
+}
+
+/* --- About and Contact --- */
+.secondaryRow {
+  display: flex;
+  gap: var(--space-sm);
+  padding: 0 var(--space-xs);
+}
+
+.secondaryLink {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 var(--space-sm);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.secondaryLink:hover {
+  color: var(--color-text-primary);
+  background: var(--color-surface);
+}
+
+.secondaryLinkCurrent,
+.secondaryLinkCurrent:hover {
+  color: var(--color-accent);
+  border-color: var(--color-accent-border);
+}
+
+/* --- Legal links: one small row that wraps when it has to --- */
+.legalRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 0.875rem;
+  padding: var(--space-sm) var(--space-sm) var(--space-xs);
+}
+
 .legalLink {
   display: block;
-  padding: var(--space-xs) var(--space-sm);
-  font-size: 0.70rem;
-  color: #b1b0b0;
-  border-radius: var(--radius-sm);
+  padding: 0.375rem 0;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
   transition: color var(--transition-fast);
 }
 
@@ -169,22 +308,45 @@
   color: var(--color-text-secondary);
 }
 
-/* --- Small link (Informative Media corporate) --- */
-.dropdownLinkSmall {
-  display: block;
-  padding: var(--space-xs) var(--space-sm);
-  font-size: 0.75rem;
-  color: var(--color-text-muted);
-  border-radius: var(--radius-sm);
-  transition: color var(--transition-fast);
+.legalLinkCurrent,
+.legalLinkCurrent:hover {
+  color: var(--color-accent);
 }
 
-.dropdownLinkSmall:hover {
-  color: var(--color-text-secondary);
+/* --- Screen-reader-only text (the "opens in a new tab" notes) --- */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
+/* ============================================
+   Desktop
+   ============================================ */
 @media (min-width: 769px) {
   .title {
     font-size: 1.8rem;
+  }
+
+  /* Fixed-width cards instead of spanning the screen. The buttons sit
+     on the header's side padding, so lining the panels up with that
+     padding puts each one directly under its own button. */
+  .panel {
+    right: auto;
+    width: 340px;
+    /* No bottom nav on desktop, so only the header is subtracted. */
+    max-height: calc(100dvh - var(--header-height) - var(--space-lg));
+  }
+
+  .menuPanel {
+    left: auto;
+    right: var(--space-md);
+    width: 300px;
   }
 }

@@ -1,3 +1,5 @@
+/* src/data/translations.js */
+
 /*
   translations.js — All guest-facing UI strings for Somm.Tips
   
@@ -32,6 +34,17 @@ export const translations = {
       terms: "Terms",
       cookies: "Cookies",
       contact: "Contact",
+
+      /* Somm.Site promo card (chevron) and site menu (hamburger).
+         promoButton and menuButton are the screen-reader names of
+         the two header buttons. newTab is read after external links. */
+      promoButton: "Explore Somm.Site",
+      promoEyebrow: "Explore Wine Culture",
+      promoBody: "Wine education, courses, and study guides from an Advanced Sommelier.",
+      promoCta: "Visit Somm.Site",
+      promoParent: "Part of Informative Media",
+      newTab: "opens in a new tab",
+      menuButton: "Menu",
     },
 
     /* ──────────────────────────────────────
@@ -205,7 +218,7 @@ export const translations = {
       explore: "Explorar",
       sommSiteDesc: "Educación y cursos de vino",
       beverageFyiDesc: "Referencia enciclopédica",
-      hospitalityFyiDesc: "Revista en linea",
+      hospitalityFyiDesc: "Revista en línea",
       backbarFyiDesc: "Destilados y cócteles",
       home: "Inicio",
       about: "Acerca de",
@@ -214,6 +227,15 @@ export const translations = {
       terms: "Términos",
       cookies: "Cookies",
       contact: "Contacto",
+
+      /* Tarjeta de Somm.Site (chevron) y menú del sitio. */
+      promoButton: "Explorar Somm.Site",
+      promoEyebrow: "Explora la cultura del vino",
+      promoBody: "Educación, cursos y guías de estudio sobre vino, de un Advanced Sommelier.",
+      promoCta: "Visitar Somm.Site",
+      promoParent: "Parte de Informative Media",
+      newTab: "se abre en una pestaña nueva",
+      menuButton: "Menú",
     },
 
     /* ──────────────────────────────────────
