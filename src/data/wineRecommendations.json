@@ -16,7 +16,7 @@
     "dryness": "Less Dry",
     "origin": "New World",
     "style notes": ["fuller body", "fruit flavors", "rich texture"],
-    "description": "California Viognier typically offers very ripe tropical fruit flavors, high-tone floral aromas, and noticeable oak from barrel aging. Produced in regions like the    Central Coast and Sonoma County, it's known for its bold, aromatic style influenced by California's warm climate.",
+    "description": "California Viognier typically offers very ripe tropical fruit flavors, high-tone floral aromas, and noticeable oak from barrel aging. Produced in regions like the Central Coast and Sonoma County, it's known for its bold, aromatic style influenced by California's warm climate.",
     "description2":"If this wine sees oak treatment, it will have the buttery and creamy aromas and flavors often associated with California Chardonnay."
   },
   {
@@ -36,7 +36,7 @@
     "dryness": "More Dry",
     "origin": "Old World",
     "style notes": ["full body", "non-fruit aromas", "oak treatment"],
-    "description": "White Bordeaux is a blend often made with Sauvignon Blanc and Semillon, offering grapefruit, herbs, and a touch of oak. ",
+    "description": "White Bordeaux is a blend often made with Sauvignon Blanc and Semillon, offering grapefruit, herbs, and a touch of oak.",
     "description2": "These wines hail from regions like Pessac-L\u00e9ognan and Graves and balance acidity with richness. These wines can be extremely aromatic, and are usually an acquired taste."
   },
   {
@@ -190,7 +190,7 @@
     "origin": "Old World",
     "style notes": ["light body", "moderate aromatics", "elevated acidity"],
     "description": "Rueda is a Spanish wine region in Castilla y León, best known for its crisp, aromatic white wines made primarily from the native Verdejo grape, which thrives in the region’s high-altitude, continental climate.",
-    "description2": "These wines are typically fresh and zesty with notes of lime, fennel, and bitter almond, often showing a slight herbaceous edge and excellent value for everyday enjoyment. "
+    "description2": "These wines are typically fresh and zesty with notes of lime, fennel, and bitter almond, often showing a slight herbaceous edge and excellent value for everyday enjoyment."
   },
   {
     "name": "Vermentino",
@@ -229,11 +229,11 @@
     "dryness": "Less Dry",
     "origin": "New World",
     "style notes": ["medium body", "elevated acidity", "moderately dry"],
-    "description": "Willamette Valley Pinot Noir is known for its elegance, red fruit flavors, and earthy undertones. ",
+    "description": "Willamette Valley Pinot Noir is known for its elegance, red fruit flavors, and earthy undertones.",
     "description2": "Oregon's cool climate and volcanic soils help produce balanced wines with finesse and complexity. These wines are some of the best examples of Pinot Noir produced in America."
   },
   {
-    "name": "California  Pinot Noir",
+    "name": "California Pinot Noir",
     "color": "Red",
     "body": "Lighter Body",
     "dryness": "Less Dry",
@@ -259,7 +259,7 @@
     "dryness": "More Dry",
     "origin": "New World",
     "style notes": ["medium body", "elevated acidity", "moderately dry"],
-    "description": "New Zealand Pinot Noir, particularly from Central Otago and Martinborough, offers red fruit flavors with herbal and spice notes. ",
+    "description": "New Zealand Pinot Noir, particularly from Central Otago and Martinborough, offers red fruit flavors with herbal and spice notes.",
     "description2": "The wines have bright acidity and a smooth texture, shaped by a cool, maritime climate. These wines can be a great find, and are highly recommended for Pinor Noir lovers to try."
   },
   {
@@ -309,7 +309,7 @@
     "dryness": "More Dry",
     "origin": "New World",
     "style notes": ["full body", "powerful", "elevated fruit flavors"],
-    "description": "California Cabernet Sauvignon is known for its bold structure, ripe blackberry and cassis flavors, and firm tannins. ",
+    "description": "California Cabernet Sauvignon is known for its bold structure, ripe blackberry and cassis flavors, and firm tannins.",
     "description2": "Regions like Napa Valley produce powerful, age-worthy versions with oak and spice. These wines are less dry than their Bordeaux counterparts. Areas in Sonoma County produce a slightly lighter version, with a lower pricetag than Napa Valley."
   },
   {

@@ -480,14 +480,24 @@
     "description2": "Desafían las reglas tradicionales italianas de DOC para crear vinos ricos y pulidos con atractivo internacional."
   },
   {
-    "name": "South African Red Blend",
+    "name": "Beaujolais (Gamay from Burgundy)",
+    "color": "Red",
+    "body": "Lighter Body",
+    "dryness": "Less Dry",
+    "origin": "Old World",
+    "style notes": ["cuerpo ligero", "fruta madura", "fresco y accesible"],
+    "description": "Beaujolais es un vino tinto vibrante de la parte sur de Borgoña en el este de Francia, elaborado principalmente con la uva Gamay.",
+    "description2": "Conocido por su cuerpo ligero, taninos bajos y sabores brillantes de frutos rojos, violetas y sutiles especias, ofrece un perfil fresco y accesible que a menudo se disfruta ligeramente frío."
+  },
+  {
+    "name": "Amarone della Valpolicella (blend)",
     "color": "Red",
     "body": "Fuller Body",
     "dryness": "More Dry",
-    "origin": "New World",
+    "origin": "Old World",
     "style notes": ["cuerpo medio a amplio", "fruta madura", "potente y suave"],
-    "description": "Los blends tintos sudafricanos comúnmente presentan variedades bordelesas con una mezcla de frutas oscuras maduras, especias terrosas y estructura firme.",
-    "description2": "Estos vinos reflejan los diversos terruños del país y un estilo entre el viejo y el nuevo mundo."
+    "description": "Amarone es un vino aterciopelado elaborado principalmente con uvas Corvina, cultivadas en las colinas de la región del Véneto, en Italia.",
+    "description2": "Este vino es bastante potente, con niveles elevados de alcohol y glicerina. El Amarone suele pedir un plato contundente que equilibre la potencia del vino."
   },
   {
     "name": "South African Pinotage",
@@ -498,15 +508,5 @@
     "style notes": ["cuerpo medio a amplio", "fruta madura", "sabores no frutales"],
     "description": "El Pinotage sudafricano es una uva exclusivamente sudafricana conocida por sus sabores ahumados y silvestres de fruta oscura, café y tierra.",
     "description2": "Es un cruce entre Pinot Noir y Cinsault, que produce tintos audaces y rústicos cultivados principalmente en el Cabo Occidental."
-  },
-  {
-    "name": "Beaujolais (Gamay from Burgundy)",
-    "color": "Red",
-    "body": "Lighter Body",
-    "dryness": "Less Dry",
-    "origin": "Old World",
-    "style notes": ["cuerpo ligero", "fruta madura", "fresco y accesible"],
-    "description": "Beaujolais es un vino tinto vibrante de la parte sur de Borgoña en el este de Francia, elaborado principalmente con la uva Gamay.",
-    "description2": "Conocido por su cuerpo ligero, taninos bajos y sabores brillantes de frutos rojos, violetas y sutiles especias, ofrece un perfil fresco y accesible que a menudo se disfruta ligeramente frío."
   }
 ]
