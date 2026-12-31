@@ -1,7 +1,7 @@
 import styles from "@/components/StaticPage.module.css";
 
 export const metadata = {
-  title: "Privacy Policy — Somm.Tips",
+  title: "Privacy Policy | Somm.Tips",
   description: "Privacy policy for Somm.Tips, a product of Informative Media.",
 };
 

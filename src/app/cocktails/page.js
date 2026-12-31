@@ -4,6 +4,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLanguage } from "@/components/LanguageContext";
+import { useAddressFragment } from "@/components/useAddress";
 import { translations } from "@/data/translations";
 import cocktailsDataEn from "@/data/cocktails.json";
 import cocktailsDataEs from "@/data/cocktails.es.json";
@@ -67,13 +68,52 @@ function cardDomId(cocktailId) {
    English file is enough to tell whether an id is real. */
 const knownCocktailIds = new Set(cocktailsDataEn.map((item) => item.id));
 
+/* The drink an address fragment names, or null when it names none. */
+function cocktailIdFromFragment(fragment) {
+  if (!fragment.startsWith(CARD_DOM_ID_PREFIX)) return null;
+
+  const cocktailId = fragment.slice(CARD_DOM_ID_PREFIX.length);
+  return knownCocktailIds.has(cocktailId) ? cocktailId : null;
+}
+
+/* Scrolls a drink's card to the top of the screen and moves keyboard
+   focus to its header. Does nothing if the card is not on the page. */
+function scrollToCard(cocktailId) {
+  const card = document.getElementById(cardDomId(cocktailId));
+  if (!card) return;
+
+  const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  card.scrollIntoView({
+    behavior: reduceMotion ? "auto" : "smooth",
+    block: "start",
+  });
+
+  const header = card.querySelector("button");
+  if (header) header.focus({ preventScroll: true });
+}
+
 export default function CocktailsPage() {
   const { language } = useLanguage();
   const t = translations[language].cocktails;
   const cocktailsData = language === "es" ? cocktailsDataEs : cocktailsDataEn;
 
   const [activeFilter, setActiveFilter] = useState("All");
-  const [expandedId, setExpandedId] = useState(null);
+
+  /* Arriving with a drink named in the address opens that drink's
+     card. The address is a starting point: the page follows it only
+     until the guest opens or closes a card here. So the state below
+     starts as undefined, meaning "nothing picked on this page yet".
+     After that it holds the open card's id, or null when every card
+     is closed. */
+  const addressFragment = useAddressFragment();
+  const arrivalId = cocktailIdFromFragment(addressFragment);
+
+  const [pickedExpandedId, setExpandedId] = useState(undefined);
+  const expandedId =
+    pickedExpandedId === undefined ? arrivalId : pickedExpandedId;
 
   /* Holds the id of a card that should be scrolled into view once
      the next render has placed it on the page. A ref, not state,
@@ -98,36 +138,40 @@ export default function CocktailsPage() {
     if (!targetId || targetId !== expandedId) return;
     pendingScrollId.current = null;
 
-    const card = document.getElementById(cardDomId(targetId));
-    if (!card) return;
-
-    const reduceMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    card.scrollIntoView({
-      behavior: reduceMotion ? "auto" : "smooth",
-      block: "start",
-    });
-
-    const header = card.querySelector("button");
-    if (header) header.focus({ preventScroll: true });
+    scrollToCard(targetId);
   }, [expandedId, activeFilter]);
 
-  /* Arriving with a drink named in the address: open that card. The
-     effect above then scrolls to it and moves focus, exactly as it
-     does for a "try next" jump. This reads the address once, on
-     arrival, because the address is only known in the browser. */
+  /* Arriving with a drink named in the address: its card is already
+     open (see expandedId above), so scroll to it and move focus,
+     exactly as a "try next" jump does. This runs once the address is
+     known in the browser, and again only if the address changes.
+
+     The jump waits until the page has finished loading, plus one
+     frame. On a fresh page load the browser makes its own jump to the
+     address fragment and clears keyboard focus as it does. Going
+     after it means the focus set here is the one that stays. Arriving
+     from another page of the app, the page is already loaded and the
+     wait is a single frame. */
   useEffect(() => {
-    const fragment = decodeURIComponent(window.location.hash.slice(1));
-    if (!fragment.startsWith(CARD_DOM_ID_PREFIX)) return;
+    if (!arrivalId) return undefined;
 
-    const targetId = fragment.slice(CARD_DOM_ID_PREFIX.length);
-    if (!knownCocktailIds.has(targetId)) return;
+    let frame = 0;
 
-    pendingScrollId.current = targetId;
-    setExpandedId(targetId);
-  }, []);
+    function jumpOnNextFrame() {
+      frame = window.requestAnimationFrame(() => scrollToCard(arrivalId));
+    }
+
+    if (document.readyState === "complete") {
+      jumpOnNextFrame();
+    } else {
+      window.addEventListener("load", jumpOnNextFrame, { once: true });
+    }
+
+    return () => {
+      window.removeEventListener("load", jumpOnNextFrame);
+      window.cancelAnimationFrame(frame);
+    };
+  }, [arrivalId]);
 
   function handleFilter(value) {
     setActiveFilter(value);
@@ -135,7 +179,7 @@ export default function CocktailsPage() {
   }
 
   function toggleExpand(id) {
-    setExpandedId((prev) => (prev === id ? null : id));
+    setExpandedId(expandedId === id ? null : id);
   }
 
   function handleTryNext(targetId) {

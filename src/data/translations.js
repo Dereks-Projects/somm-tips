@@ -2,14 +2,14 @@
 
 /*
   translations.js: all guest-facing UI strings for Somm.Tips
-  
+
   How it works:
   - Every translatable string lives here in both languages.
   - Components import this file and use the current language key
     (from LanguageContext) to pull the correct string.
   - Data-level translations (wine descriptions, pairings, etc.)
     live in separate .es.json files. This file covers UI only.
-  
+
   Usage in a component:
     import { translations } from "@/data/translations";
     const { language } = useLanguage();
@@ -367,7 +367,7 @@ export const translations = {
       subtitle: "Demystifying wine, one recommendation at a time.",
       aboutAppTitle: "About the App",
       aboutAppP1: "Somm Tips transforms the often intimidating world of wine into an accessible, enjoyable experience. Whether you're ordering at a restaurant, shopping for a dinner party, or simply curious about wine, our app provides clear, practical guidance without the pretension.",
-      aboutAppP2: "Using simple filters and straightforward language, we help you discover wines that match your taste preferences, learn classic food pairings, and understand what makes certain vintages special — all in the palm of your hand.",
+      aboutAppP2: "Using simple filters and straightforward language, we help you discover wines that match your taste preferences, learn classic food pairings, and understand what makes certain vintages special, all in the palm of your hand.",
       philosophyTitle: "Our Philosophy",
       philosophyP1: "Wine should be a pleasure, not a puzzle. We believe everyone deserves to feel confident when choosing wine, whether you're a complete beginner or an enthusiastic amateur. Our approach strips away unnecessary jargon while preserving the knowledge that actually matters for your enjoyment.",
       ecosystemTitle: "The Ecosystem",
@@ -725,7 +725,7 @@ export const translations = {
       subtitle: "Desmitificando el vino, una recomendación a la vez.",
       aboutAppTitle: "Acerca de la App",
       aboutAppP1: "Somm Tips transforma el mundo a menudo intimidante del vino en una experiencia accesible y agradable. Ya sea que estés pidiendo en un restaurante, comprando para una cena, o simplemente tengas curiosidad sobre el vino, nuestra app proporciona orientación clara y práctica sin pretensión.",
-      aboutAppP2: "Usando filtros simples y un lenguaje directo, te ayudamos a descubrir vinos que coincidan con tus preferencias de sabor, aprender maridajes clásicos y entender qué hace especiales a ciertas añadas — todo en la palma de tu mano.",
+      aboutAppP2: "Usando filtros simples y un lenguaje directo, te ayudamos a descubrir vinos que coincidan con tus preferencias de sabor, aprender maridajes clásicos y entender qué hace especiales a ciertas añadas, todo en la palma de tu mano.",
       philosophyTitle: "Nuestra Filosofía",
       philosophyP1: "El vino debería ser un placer, no un rompecabezas. Creemos que todos merecen sentirse seguros al elegir vino, ya seas un principiante o un aficionado entusiasta. Nuestro enfoque elimina la jerga innecesaria mientras preserva el conocimiento que realmente importa para tu disfrute.",
       ecosystemTitle: "El Ecosistema",

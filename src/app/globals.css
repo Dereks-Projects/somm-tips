@@ -1,7 +1,7 @@
 /* src/app/globals.css */
 
 /* ============================================
-   SOMM.TIPS — Global Design System
+   SOMM.TIPS: Global Design System
    ============================================ */
 
 /* --- Design Tokens --- */
@@ -11,13 +11,13 @@
   --color-primary-light: #111111;
   --color-primary-lighter: #202020;
 
-  /* Surfaces — for cards, overlays */
+  /* Surfaces: for cards, overlays */
   --color-surface: rgba(255, 255, 255, 0.06);
   --color-surface-hover: rgba(255, 255, 255, 0.1);
   --color-surface-active: rgba(255, 255, 255, 0.14);
   --color-surface-card: rgba(255, 255, 255, 0.08);
 
-  /* Text ladder — depth comes from dimming support text,
+  /* Text ladder: depth comes from dimming support text,
      not from brightening surfaces. */
   --color-text-primary: rgba(255, 255, 255, 0.94);
   --color-text-secondary: rgba(255, 255, 255, 0.72);
@@ -29,7 +29,7 @@
      value down without failing contrast. */
   --color-nav-inactive: rgba(255, 255, 255, 0.62);
 
-  /* Accent — single canonical gold */
+  /* Accent: single canonical gold */
   --color-accent: #ddb853;
   --color-accent-light: #ddb853; /* alias, retire in drop three */
   --color-accent-soft: rgba(221, 184, 83, 0.12);
@@ -40,7 +40,7 @@
   --color-border-light: rgba(255, 255, 255, 0.06);
   --color-border-strong: rgba(255, 255, 255, 0.18);
 
-  /* Scrollbar — decoupled from the text ladder */
+  /* Scrollbar: decoupled from the text ladder */
   --color-scrollbar: rgba(255, 255, 255, 0.18);
   --color-scrollbar-hover: rgba(255, 255, 255, 0.28);
 

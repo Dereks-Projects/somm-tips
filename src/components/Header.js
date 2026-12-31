@@ -46,8 +46,8 @@ const CONTACT_HREF = "mailto:derek@informativemedia.com";
 const SECTIONS = [
   { href: "/wine-recommendations", labelKey: "primaryTitle" },
   { href: "/cocktails", labelKey: "cocktails" },
-  { href: "/classic-pairings", labelKey: "classicPairings" },
   { href: "/ordering-wine", labelKey: "orderingWine" },
+  { href: "/classic-pairings", labelKey: "classicPairings" },
   { href: "/vintages", labelKey: "vintages" },
   { href: "/education", labelKey: "reference" },
 ];

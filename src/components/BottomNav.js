@@ -7,7 +7,7 @@ import { translations } from "@/data/translations";
 import styles from "./BottomNav.module.css";
 
 /*
-  Navigation items — 4 items max.
+  Navigation items: 4 items max.
   Defined inside the component so labels can be translated.
 */
 

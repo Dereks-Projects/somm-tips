@@ -5,6 +5,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useLanguage } from "@/components/LanguageContext";
+import { useAddressFragment } from "@/components/useAddress";
 import { translations } from "@/data/translations";
 import stylesDataEn from "@/data/orderingWine.json";
 import stylesDataEs from "@/data/orderingWine.es.json";
@@ -44,7 +45,8 @@ import styles from "./OrderingWine.module.css";
 
   A style can be opened from outside the page. An address that ends
   in a style's fragment, such as /ordering-wine#style-nw-full-red,
-  opens that style's card on arrival.
+  opens that style's card on arrival. The Classic Pairings page links
+  here this way from its "How to order it" button.
 */
 
 /* The one style that is not a combination of body and origin. */
@@ -63,9 +65,8 @@ const WINE_PAGE_PATH = "/wine-recommendations";
 
 const emptyAnswers = { color: null, body: null, origin: null, sweet: false };
 
-/* The ids are the same in both language files, so the English file is
-   enough to tell whether an id is real. */
-const knownStyleIds = new Set(stylesDataEn.map((item) => item.id));
+/* The option in question two that is not a body. */
+const SWEET_OPTION_KEY = "sweet";
 
 /* The map lists each color as a grid: light on the first row, full on
    the second, New World in the first column, Old World in the second. */
@@ -107,6 +108,16 @@ function answersForStyle(item) {
     origin: item.origin,
     sweet: item.id === OFF_DRY_ID,
   };
+}
+
+/* The style an address fragment names, or null when it names none.
+   The ids and filter keys are the same in both language files, so the
+   English record is enough to work out the answers that lead to it. */
+function styleFromFragment(fragment) {
+  if (!fragment.startsWith(STYLE_HASH_PREFIX)) return null;
+
+  const styleId = fragment.slice(STYLE_HASH_PREFIX.length);
+  return stylesDataEn.find((item) => item.id === styleId) ?? null;
 }
 
 /* Puts a number into a translated string that contains "{n}". */
@@ -286,11 +297,24 @@ export default function OrderingWine({ wineCounts }) {
   const t = translations[language].ordering;
   const stylesData = language === "es" ? stylesDataEs : stylesDataEn;
 
-  const [answers, setAnswers] = useState(emptyAnswers);
+  /* Arriving with a style named in the address opens that style's
+     card. The address is a starting point: the page follows it only
+     until the guest picks something here. So each piece of state
+     below starts as null, meaning "nothing picked on this page yet",
+     and the value the page uses falls back to the address, then to
+     the page's normal start. */
+  const addressFragment = useAddressFragment();
+  const arrivalStyle = styleFromFragment(addressFragment);
+
+  const [pickedAnswers, setAnswers] = useState(null);
+  const answers =
+    pickedAnswers ??
+    (arrivalStyle ? answersForStyle(arrivalStyle) : emptyAnswers);
 
   /* Which single thing a phone shows: "quiz", "result", or "map".
      Desktop shows everything and ignores this. */
-  const [view, setView] = useState("quiz");
+  const [pickedView, setView] = useState(null);
+  const view = pickedView ?? (arrivalStyle ? "result" : "quiz");
 
   const [isServerOpen, setIsServerOpen] = useState(false);
   const [isCopied, setIsCopied] = useState(false);
@@ -351,21 +375,6 @@ export default function OrderingWine({ wineCounts }) {
     if (heading) heading.focus({ preventScroll: true });
   }, [view, activeStyleId]);
 
-  /* Arriving with a style named in the address: open that card. This
-     reads the address once, on arrival, because the address is only
-     known in the browser. */
-  useEffect(() => {
-    const fragment = decodeURIComponent(window.location.hash.slice(1));
-    if (!fragment.startsWith(STYLE_HASH_PREFIX)) return;
-
-    const targetId = fragment.slice(STYLE_HASH_PREFIX.length);
-    if (!knownStyleIds.has(targetId)) return;
-
-    const target = stylesDataEn.find((item) => item.id === targetId);
-    setAnswers(answersForStyle(target));
-    setView("result");
-  }, []);
-
   /* Put the copy button's label back after a short confirmation. */
   useEffect(() => {
     if (!isCopied) return;
@@ -404,6 +413,20 @@ export default function OrderingWine({ wineCounts }) {
 
   function pickOrigin(origin) {
     commitAnswers({ ...answers, origin });
+  }
+
+  /* Runs the pick for one option of one question. The questions list
+     further down carries only what is shown, so this is the one place
+     that says what picking an option does. */
+  function pickOption(questionKey, optionKey) {
+    if (questionKey === "color") {
+      pickColor(optionKey);
+    } else if (questionKey === "feel") {
+      if (optionKey === SWEET_OPTION_KEY) pickSweet();
+      else pickBody(optionKey);
+    } else if (questionKey === "lead") {
+      pickOrigin(optionKey);
+    }
   }
 
   /* Opens a style directly, from the map or a "stretch" link. */
@@ -461,8 +484,9 @@ export default function OrderingWine({ wineCounts }) {
   }
 
   /* The three questions. Each option knows its label, its one-line
-     description, whether it is the current answer, and what picking
-     it does. */
+     description, and whether it is the current answer. The option's
+     key is the English filter value it stands for, and pickOption()
+     above turns a key into the pick. */
   const questions = [
     {
       key: "color",
@@ -475,14 +499,12 @@ export default function OrderingWine({ wineCounts }) {
           label: t.white,
           desc: t.whiteDesc,
           isActive: answers.color === "White",
-          onPick: () => pickColor("White"),
         },
         {
           key: "Red",
           label: t.red,
           desc: t.redDesc,
           isActive: answers.color === "Red",
-          onPick: () => pickColor("Red"),
         },
       ],
     },
@@ -497,24 +519,21 @@ export default function OrderingWine({ wineCounts }) {
           label: t.light,
           desc: isRed ? t.lightDescRed : t.lightDescWhite,
           isActive: !answers.sweet && answers.body === "Lighter Body",
-          onPick: () => pickBody("Lighter Body"),
         },
         {
           key: "Fuller Body",
           label: t.full,
           desc: isRed ? t.fullDescRed : t.fullDescWhite,
           isActive: !answers.sweet && answers.body === "Fuller Body",
-          onPick: () => pickBody("Fuller Body"),
         },
         /* Offered for whites only. */
         ...(answers.color === "White"
           ? [
               {
-                key: "sweet",
+                key: SWEET_OPTION_KEY,
                 label: t.sweet,
                 desc: t.sweetDesc,
                 isActive: answers.sweet,
-                onPick: pickSweet,
               },
             ]
           : []),
@@ -532,14 +551,12 @@ export default function OrderingWine({ wineCounts }) {
           label: t.fruit,
           desc: t.fruitDesc,
           isActive: !answers.sweet && answers.origin === "New World",
-          onPick: () => pickOrigin("New World"),
         },
         {
           key: "Old World",
           label: t.earth,
           desc: t.earthDesc,
           isActive: !answers.sweet && answers.origin === "Old World",
-          onPick: () => pickOrigin("Old World"),
         },
       ],
     },
@@ -664,7 +681,9 @@ export default function OrderingWine({ wineCounts }) {
                         }`}
                         aria-pressed={option.isActive}
                         disabled={question.isDisabled}
-                        onClick={option.onPick}
+                        onClick={() =>
+                          pickOption(question.key, option.key)
+                        }
                       >
                         <span className={styles.optionText}>
                           <span className={styles.optionLabel}>

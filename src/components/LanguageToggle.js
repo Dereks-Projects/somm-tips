@@ -4,7 +4,7 @@ import { useLanguage } from "./LanguageContext";
 import styles from "./LanguageToggle.module.css";
 
 /*
-  LanguageToggle — the guest-facing language switch.
+  LanguageToggle: the guest-facing language switch.
 
   How it works:
   - Displays the CURRENT language as a compact pill button (EN / ES).

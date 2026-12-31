@@ -16,7 +16,7 @@ const inter = Inter({
 
 export const metadata = {
   metadataBase: new URL("https://somm.tips"),
-  title: "Somm.Tips — A Sommelier in Your Pocket",
+  title: "Somm.Tips: A Sommelier in Your Pocket",
   description:
     "Wine recommendations, classic pairings, cocktails, and beverage education. No signup required.",
   icons: {
@@ -24,7 +24,7 @@ export const metadata = {
     apple: "/somm-favicon.png",
   },
   openGraph: {
-    title: "Somm.Tips — A Sommelier in Your Pocket",
+    title: "Somm.Tips: A Sommelier in Your Pocket",
     description:
       "Wine recommendations, classic pairings, cocktails, and beverage education. No signup required.",
     url: "https://somm.tips",
@@ -34,14 +34,14 @@ export const metadata = {
         url: "/somm-socialcard.png",
         width: 1200,
         height: 630,
-        alt: "Somm.Tips — A Sommelier in Your Pocket",
+        alt: "Somm.Tips: A Sommelier in Your Pocket",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Somm.Tips — A Sommelier in Your Pocket",
+    title: "Somm.Tips: A Sommelier in Your Pocket",
     description:
       "Wine recommendations, classic pairings, cocktails, and beverage education. No signup required.",
     images: ["/somm-socialcard.png"],

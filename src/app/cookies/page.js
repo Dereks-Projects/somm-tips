@@ -1,7 +1,7 @@
 import styles from "@/components/StaticPage.module.css";
 
 export const metadata = {
-  title: "Cookies Policy — Somm.Tips",
+  title: "Cookies Policy | Somm.Tips",
   description: "How Somm.Tips uses cookies and similar technologies.",
 };
 
@@ -50,7 +50,7 @@ export default function CookiesPage() {
         <p className={styles.paragraph}>
           Some third-party services, such as hosting providers or analytics
           tools, may place their own cookies on your device. These cookies are
-          governed by the respective third party's privacy and cookie policies.
+          governed by the respective third party&apos;s privacy and cookie policies.
           We do not control these cookies and recommend reviewing those policies
           independently.
         </p>
@@ -61,7 +61,7 @@ export default function CookiesPage() {
         <p className={styles.paragraph}>
           Most web browsers allow you to control cookies through their settings.
           You can choose to block or delete cookies, though doing so may affect
-          your experience on some websites. Refer to your browser's help
+          your experience on some websites. Refer to your browser&apos;s help
           documentation for instructions on managing cookie preferences.
         </p>
       </section>

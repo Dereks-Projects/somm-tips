@@ -2,15 +2,16 @@
 
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useLanguage } from "@/components/LanguageContext";
+import { useAddressQuery } from "@/components/useAddress";
 import { translations } from "@/data/translations";
 import wineDataEn from "@/data/wineRecommendations.json";
 import wineDataEs from "@/data/wineRecommendations.es.json";
 import styles from "./page.module.css";
 
 /*
-  Wine Recommendations — the flagship subpage.
+  Wine Recommendations: the flagship subpage.
 
   Four questions, two answers each. Each pair renders as one segmented
   control so it reads as a single either/or choice rather than two
@@ -70,42 +71,53 @@ const emptyFilters = {
   origin: null,
 };
 
+/* The filters an address query names, such as "?color=Red", or null
+   when it names none. Each value is checked against the options
+   above, so a mistyped or made-up value is ignored rather than
+   leaving the page empty. */
+function filtersFromQuery(query) {
+  const params = new URLSearchParams(query);
+  const fromAddress = {};
+
+  for (const group of filterGroups) {
+    const value = params.get(group.key);
+    const isKnown = group.options.some((option) => option.value === value);
+    if (isKnown) fromAddress[group.key] = value;
+  }
+
+  if (Object.keys(fromAddress).length === 0) return null;
+
+  return { ...emptyFilters, ...fromAddress };
+}
+
 export default function WineRecommendationsPage() {
   const { language } = useLanguage();
   const t = translations[language].wineRecs;
   const wineData = language === "es" ? wineDataEs : wineDataEn;
 
-  const [filters, setFilters] = useState(emptyFilters);
+  /* Arriving with filters named in the address selects them. The
+     address is a starting point: the page follows it only until the
+     guest changes a filter here. So the state below starts as null,
+     meaning "nothing picked on this page yet", and the filters the
+     page uses fall back to the address, then to no filters. */
+  const addressQuery = useAddressQuery();
+  const arrivalFilters = useMemo(
+    () => filtersFromQuery(addressQuery),
+    [addressQuery]
+  );
+
+  const [pickedFilters, setFilters] = useState(null);
+  const filters = pickedFilters ?? arrivalFilters ?? emptyFilters;
 
   /* Track the expanded card by name rather than index, so the open
      card cannot follow a stale position when the result set changes. */
   const [expandedName, setExpandedName] = useState(null);
 
-  /* Arriving with filters named in the address: select them. Each
-     value is checked against the options above, so a mistyped or
-     made-up value is ignored rather than leaving the page empty.
-     This reads the address once, on arrival, because the address is
-     only known in the browser. */
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const fromAddress = {};
-
-    for (const group of filterGroups) {
-      const value = params.get(group.key);
-      const isKnown = group.options.some((option) => option.value === value);
-      if (isKnown) fromAddress[group.key] = value;
-    }
-
-    if (Object.keys(fromAddress).length === 0) return;
-
-    setFilters({ ...emptyFilters, ...fromAddress });
-  }, []);
-
   function handleFilter(key, value) {
-    setFilters((prev) => ({
-      ...prev,
-      [key]: prev[key] === value ? null : value,
-    }));
+    setFilters({
+      ...filters,
+      [key]: filters[key] === value ? null : value,
+    });
     setExpandedName(null);
   }
 

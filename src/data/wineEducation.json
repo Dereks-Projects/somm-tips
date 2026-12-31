@@ -7,12 +7,12 @@
   {
     "category":"White Grapes",
     "topic":"Sauvignon Blanc",
-    "info":"Sauvignon Blanc is a high-acid white grape known for its vivid aromatics\u2014think grapefruit, gooseberry, lime, and freshly cut grass\u2014especially in cooler climates like the Loire Valley and New Zealand. It typically produces dry, zesty wines with sharp freshness, though it can also be aged in oak (like in Bordeaux\u2019s white blends) to add texture and complexity. Loved for its mouthwatering brightness, Sauvignon Blanc pairs well with foods like goat cheese, salads, and seafood thanks to its refreshing, palate-cleansing acidity."
+    "info":"Sauvignon Blanc is a high-acid white grape known for its vivid aromatics (think grapefruit, gooseberry, lime, and freshly cut grass), especially in cooler climates like the Loire Valley and New Zealand. It typically produces dry, zesty wines with sharp freshness, though it can also be aged in oak (like in Bordeaux\u2019s white blends) to add texture and complexity. Loved for its mouthwatering brightness, Sauvignon Blanc pairs well with foods like goat cheese, salads, and seafood thanks to its refreshing, palate-cleansing acidity."
   },
   {
     "category":"White Grapes",
     "topic":"Riesling",
-    "info":"Riesling is a highly aromatic grape variety that ranges in style from bone-dry to lusciously sweet, often showcasing flavors of green apple, lime, jasmine, and a signature hint of petrol as it ages. It performs best in cool climates like Germany\u2019s Mosel and the Alsace region of France, where its naturally high acidity preserves the wine's structure and aging potential. Riesling is a sommelier favorite because its balance of sweetness and acidity makes it incredibly food-friendly\u2014especially with spicy cuisine like Thai or Indian dishes."
+    "info":"Riesling is a highly aromatic grape variety that ranges in style from bone-dry to lusciously sweet, often showcasing flavors of green apple, lime, jasmine, and a signature hint of petrol as it ages. It performs best in cool climates like Germany\u2019s Mosel and the Alsace region of France, where its naturally high acidity preserves the wine's structure and aging potential. Riesling is a sommelier favorite because its balance of sweetness and acidity makes it incredibly food-friendly, especially with spicy cuisine like Thai or Indian dishes."
   },
   {
     "category":"White Grapes",
@@ -27,12 +27,12 @@
   {
     "category":"White Grapes",
     "topic":"Chenin Blanc",
-    "info":"Chenin Blanc is a chameleon-like grape that can produce dry, off-dry, sparkling, and sweet wines, with hallmark notes of green apple, quince, honey, and sometimes a lanolin or wool-like nuance. It is most famously grown in the Loire Valley\u2014particularly Vouvray and Savenni\u00e8res\u2014but also thrives in South Africa, where it is the most widely planted grape. Known for its high acidity and aging potential, Chenin Blanc is a sommelier favorite for pairing with a wide range of dishes, from roast poultry to Asian cuisine."
+    "info":"Chenin Blanc is a chameleon-like grape that can produce dry, off-dry, sparkling, and sweet wines, with hallmark notes of green apple, quince, honey, and sometimes a lanolin or wool-like nuance. It is most famously grown in the Loire Valley, particularly Vouvray and Savenni\u00e8res, but also thrives in South Africa, where it is the most widely planted grape. Known for its high acidity and aging potential, Chenin Blanc is a sommelier favorite for pairing with a wide range of dishes, from roast poultry to Asian cuisine."
   },
   {
     "category":"White Grapes",
     "topic":"Albari\u00f1o",
-    "info":"Albari\u00f1o is a crisp, aromatic white grape native to Galicia in northwest Spain, particularly in the R\u00edas Baixas region, where it thrives in coastal climates and produces wines with zesty acidity and flavors of lime, peach, and saline minerality. It often has a slightly waxy texture and floral notes, making it both refreshing and subtly complex. Albari\u00f1o is a natural match for seafood\u2014especially shellfish\u2014due to its bright, ocean-kissed character."
+    "info":"Albari\u00f1o is a crisp, aromatic white grape native to Galicia in northwest Spain, particularly in the R\u00edas Baixas region, where it thrives in coastal climates and produces wines with zesty acidity and flavors of lime, peach, and saline minerality. It often has a slightly waxy texture and floral notes, making it both refreshing and subtly complex. Albari\u00f1o is a natural match for seafood, especially shellfish, due to its bright, ocean-kissed character."
   },
   {
     "category":"White Grapes",
@@ -42,7 +42,7 @@
   {
     "category":"White Grapes",
     "topic":"Viognier",
-    "info":"Viognier is a lush, full-bodied white grape known for its seductive aromatics\u2014think honeysuckle, apricot, and ripe peach\u2014with a rounded, sometimes oily texture and lower acidity. It is traditionally associated with the Rh\u00f4ne Valley in France, particularly Condrieu, but is also grown successfully in California and Australia. Viognier shines when served slightly chilled and pairs well with richly spiced dishes, creamy sauces, and roasted poultry."
+    "info":"Viognier is a lush, full-bodied white grape known for its seductive aromatics (think honeysuckle, apricot, and ripe peach), with a rounded, sometimes oily texture and lower acidity. It is traditionally associated with the Rh\u00f4ne Valley in France, particularly Condrieu, but is also grown successfully in California and Australia. Viognier shines when served slightly chilled and pairs well with richly spiced dishes, creamy sauces, and roasted poultry."
   },
   {
     "category":"Red Grapes",
@@ -52,7 +52,7 @@
   {
     "category":"Red Grapes",
     "topic":"Merlot",
-    "info":"Merlot is a soft, approachable red grape that produces medium to full-bodied wines with plush tannins and flavors of plum, black cherry, and chocolate. Often used in blends with Cabernet Sauvignon\u2014especially in Bordeaux\u2019s Right Bank\u2014it also stands beautifully on its own, offering a more supple and fruit-forward alternative. Merlot\u2019s easygoing style makes it a favorite among new wine drinkers and a reliable pairing for roasted poultry, pork, and pasta dishes."
+    "info":"Merlot is a soft, approachable red grape that produces medium to full-bodied wines with plush tannins and flavors of plum, black cherry, and chocolate. Often used in blends with Cabernet Sauvignon, especially in Bordeaux\u2019s Right Bank, it also stands beautifully on its own, offering a more supple and fruit-forward alternative. Merlot\u2019s easygoing style makes it a favorite among new wine drinkers and a reliable pairing for roasted poultry, pork, and pasta dishes."
   },
   {
     "category":"Red Grapes",
@@ -67,7 +67,7 @@
   {
     "category":"Red Grapes",
     "topic":"Grenache",
-    "info":"Grenache (Garnacha in Spain) is a warm-climate red grape known for its juicy red fruit flavors\u2014like strawberry and raspberry\u2014along with hints of white pepper and dried herbs. It plays a central role in Southern Rh\u00f4ne blends and Spanish regions like Priorat, where it contributes body, sweetness, and alcohol. Despite its softness, Grenache can age well and pairs beautifully with Mediterranean cuisine, grilled vegetables, and spicy dishes.\n"
+    "info":"Grenache (Garnacha in Spain) is a warm-climate red grape known for its juicy red fruit flavors, like strawberry and raspberry, along with hints of white pepper and dried herbs. It plays a central role in Southern Rh\u00f4ne blends and Spanish regions like Priorat, where it contributes body, sweetness, and alcohol. Despite its softness, Grenache can age well and pairs beautifully with Mediterranean cuisine, grilled vegetables, and spicy dishes.\n"
   },
   {
     "category":"Red Grapes",
@@ -107,7 +107,7 @@
   {
     "category":"Wine Regions",
     "topic":"Bordeaux, France",
-    "info":"Bordeaux, located in southwestern France, is one of the world’s most famous wine regions, known for its elegant and age-worthy red blends. The region is divided by the Gironde River into the Left Bank (featuring Cabernet Sauvignon–dominant wines from areas like Médoc and Graves) and the Right Bank (with Merlot-driven wines from places like Saint-Émilion and Pomerol). Bordeaux also produces exceptional dry whites and sweet wines, particularly from the Sauternes region. These wines pair beautifully with everything from roast meats and stews to seafood and rich cheeses, making Bordeaux a versatile and essential region for any wine lover to explore."
+    "info":"Bordeaux, located in southwestern France, is one of the world’s most famous wine regions, known for its elegant and age-worthy red blends. The region is divided by the Gironde River into the Left Bank (featuring Cabernet Sauvignon-dominant wines from areas like Médoc and Graves) and the Right Bank (with Merlot-driven wines from places like Saint-Émilion and Pomerol). Bordeaux also produces exceptional dry whites and sweet wines, particularly from the Sauternes region. These wines pair beautifully with everything from roast meats and stews to seafood and rich cheeses, making Bordeaux a versatile and essential region for any wine lover to explore."
   },
   {
     "category":"Wine Regions",
@@ -122,12 +122,12 @@
   {
     "category":"Wine Regions",
     "topic":"Rhône Valley, France ",
-    "info":"The Rhône Valley in France is a renowned wine region divided into two distinct parts: the Northern Rhône and the Southern Rhône. The north is famous for single-varietal Syrah wines from subregions like Côte-Rôtie and Hermitage, which are bold, peppery, and elegant. In the south, blends dominate—Grenache leads the way in warm, fruit-forward wines from areas like Châteauneuf-du-Pape and Côtes du Rhône. Rhône wines pair well with grilled meats, hearty stews, and Mediterranean dishes, making them approachable and food-friendly for wine lovers at any level."
+    "info":"The Rhône Valley in France is a renowned wine region divided into two distinct parts: the Northern Rhône and the Southern Rhône. The north is famous for single-varietal Syrah wines from subregions like Côte-Rôtie and Hermitage, which are bold, peppery, and elegant. In the south, blends dominate: Grenache leads the way in warm, fruit-forward wines from areas like Châteauneuf-du-Pape and Côtes du Rhône. Rhône wines pair well with grilled meats, hearty stews, and Mediterranean dishes, making them approachable and food-friendly for wine lovers at any level."
   },
   {
     "category":"Wine Regions",
     "topic":"Rioja, Spain",
-    "info":"Rioja lies in north-central Spain, nestled along the Ebro River and bordered by the Sierra de Cantabria mountains. Its diverse geography includes three main zones—Rioja Alta, Rioja Alavesa, and Rioja Oriental—each offering slightly different elevations, soils, and microclimates. The region is renowned for its age-worthy red wines, primarily made from Tempranillo, often blended with Garnacha and matured in American oak, yielding flavors of dried cherry, vanilla, and leather. Rioja wines pair beautifully with grilled lamb, jamón ibérico, Manchego cheese, and hearty stews like lamb or oxtail."
+    "info":"Rioja lies in north-central Spain, nestled along the Ebro River and bordered by the Sierra de Cantabria mountains. Its diverse geography includes three main zones (Rioja Alta, Rioja Alavesa, and Rioja Oriental), each offering slightly different elevations, soils, and microclimates. The region is renowned for its age-worthy red wines, primarily made from Tempranillo, often blended with Garnacha and matured in American oak, yielding flavors of dried cherry, vanilla, and leather. Rioja wines pair beautifully with grilled lamb, jamón ibérico, Manchego cheese, and hearty stews like lamb or oxtail."
   },
   {
     "category":"Wine Regions",
@@ -137,7 +137,7 @@
   {
     "category":"Wine Regions",
     "topic":"Tuscany, Italy",
-    "info":"Tuscany is in central Italy, with vineyards spread across rolling hills and sun-drenched slopes between Florence and Siena. The region benefits from a Mediterranean climate and clay-limestone soils, offering optimal conditions for the Sangiovese grape. Chianti (and Chianti Classico) tends to be bright and food-friendly, while Brunello di Montalcino and Vino Nobile of the Montelpuciano area offer more power, depth, and aging potential—each expressing Sangiovese differently through their local terroirs. These wines complement classic Italian fare like Bistecca alla Fiorentina, tomato-based pastas, aged Pecorino, and roasted game meats."
+    "info":"Tuscany is in central Italy, with vineyards spread across rolling hills and sun-drenched slopes between Florence and Siena. The region benefits from a Mediterranean climate and clay-limestone soils, offering optimal conditions for the Sangiovese grape. Chianti (and Chianti Classico) tends to be bright and food-friendly, while Brunello di Montalcino and Vino Nobile of the Montepulciano area offer more power, depth, and aging potential, each expressing Sangiovese differently through their local terroirs. These wines complement classic Italian fare like Bistecca alla Fiorentina, tomato-based pastas, aged Pecorino, and roasted game meats."
   },
   {
     "category":"Wine Regions",
@@ -212,7 +212,7 @@
   {
     "category":"Tasting Terms",
     "topic":"Off-Dry",
-    "info":"Off-dry wines have a small but perceptible amount of residual sugar\u2014more than dry, but less than sweet. This slight sweetness can soften acidity and enhance approachability, especially in aromatic white wines like Riesling."
+    "info":"Off-dry wines have a small but perceptible amount of residual sugar: more than dry, but less than sweet. This slight sweetness can soften acidity and enhance approachability, especially in aromatic white wines like Riesling."
   },
   {
     "category":"Tasting Terms",
@@ -277,7 +277,7 @@
   {
     "category":"Tasting Terms",
     "topic":"Malolactic Fermentation",
-    "info":"A secondary fermentation that softens a wine\u2019s acidity by converting tart malic acid into creamy lactic acid\u2014common in many Chardonnays."
+    "info":"A secondary fermentation that softens a wine\u2019s acidity by converting tart malic acid into creamy lactic acid, common in many Chardonnays."
   },
   {
     "category":"Tasting Terms",

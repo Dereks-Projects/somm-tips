@@ -72,7 +72,7 @@
     "place": "Francia",
     "rule": "local",
     "orderStyle": null,
-    "about": "Originario de la región de Île-de-France en Francia, el Brie es un queso de corteza blanda con un interior mantecoso y ligeramente anisado.",
+    "about": "Originario de la región de Île-de-France en Francia, el Brie es un queso de corteza blanda con un interior mantecoso y un ligero sabor a nuez.",
     "pairing": "Prueba un Champagne o un Chablis.",
     "why": "Un vino de la misma región de donde proviene la comida siempre es una gran idea."
   },
@@ -161,7 +161,7 @@
     "rule": "local",
     "orderStyle": "ow-light-white",
     "about": "Originario de Grecia, el feta es un queso blanco en salmuera tradicionalmente hecho con leche de oveja o una mezcla de leche de oveja y cabra. Tiene una textura desmenuzable y un sabor ácido y salado con un final ligeramente cremoso.",
-    "pairing": "Prueba un vino blanco de Grecia (Moscofilero o Assyrtiko).",
+    "pairing": "Prueba un vino blanco de Grecia (Moschofilero o Assyrtiko).",
     "why": "Los aromas y sabores salados del queso se encuentran en algunas de las ofertas de vino blanco de todo el país."
   },
   {
@@ -292,7 +292,7 @@
     "place": "España",
     "rule": "local",
     "orderStyle": null,
-    "about": "Originario de la región de La Mancha en España, el Manchego es un queso de leche de oveja envejecido de 2 meses a más de un año. Ofrece una textura firme pero mantecosa con sabores que van de suaves y anisados en las versiones jóvenes a intensos, herbáceos y ácidos conforme madura.",
+    "about": "Originario de la región de La Mancha en España, el Manchego es un queso de leche de oveja envejecido de 2 meses a más de un año. Ofrece una textura firme pero mantecosa con sabores que van de suaves y con notas de nuez en las versiones jóvenes a intensos, herbáceos y ácidos conforme madura.",
     "pairing": "Prueba un Cava o un vino blanco español.",
     "why": "Para versiones jóvenes de este queso, prueba un vino espumoso de España. Si el queso es añejo, pasa a un Godello o Chardonnay."
   },
@@ -304,7 +304,7 @@
     "rule": "local",
     "orderStyle": "ow-light-white",
     "about": "La Moussaka es un plato griego de capas de berenjena y carne, a menudo cubierto con salsa bechamel. Ofrece especias mediterráneas cálidas, carne molida sabrosa y texturas cremosas.",
-    "pairing": "Prueba un Moscofilero o Xinomavro.",
+    "pairing": "Prueba un Moschofilero o Xinomavro.",
     "why": "Elige un vino de Grecia aquí, o un ejemplar del Viejo Mundo con poco roble y terrosidad."
   },
   {
@@ -347,7 +347,7 @@
     "place": "Italia",
     "rule": "weight",
     "orderStyle": "ow-full-red",
-    "about": "Elaborado exclusivamente en regiones específicas del norte de Italia, el Parmigiano Reggiano es un queso duro y añejo hecho con leche cruda de vaca y madurado de 12 a 36 meses. Su sabor es profundamente sabroso, anisado y cristalino, con una compleja riqueza umami ideal para rallar.",
+    "about": "Elaborado exclusivamente en regiones específicas del norte de Italia, el Parmigiano Reggiano es un queso duro y añejo hecho con leche cruda de vaca y madurado de 12 a 36 meses. Su sabor es profundamente sabroso, con notas de nuez y textura cristalina, y una compleja riqueza umami ideal para rallar.",
     "pairing": "Prueba un Vermentino o Sangiovese de la Toscana.",
     "why": "Equilibra la riqueza de este queso con un vino que pueda hacer frente a los sabores intensos y ricos."
   },
@@ -430,7 +430,7 @@
   },
   {
     "id": "shawarma",
-    "continent": "Africa",
+    "continent": "Asia",
     "food": "Shawarma",
     "place": "Medio Oriente",
     "rule": "heat",

@@ -161,7 +161,7 @@
     "rule": "local",
     "orderStyle": "ow-light-white",
     "about": "Originating in Greece, feta is a brined white cheese traditionally made from sheep's milk or a mix of sheep and goat's milk. It has a crumbly texture and a tangy, salty flavor with a slightly creamy finish.",
-    "pairing": "Try a white wine from Greece (Moscofilero or Assyrtiko).",
+    "pairing": "Try a white wine from Greece (Moschofilero or Assyrtiko).",
     "why": "The salty aromas and flavors of the cheese are found in some of the white wine offerings from around the country."
   },
   {
@@ -304,7 +304,7 @@
     "rule": "local",
     "orderStyle": "ow-light-white",
     "about": "Moussaka is a layered eggplant and meat dish from Greece, often topped with b\u00e9chamel sauce. It offers warm Mediterranean spices, savory ground meat, and creamy textures.",
-    "pairing": "Try a Moscofilero or Xinomavro.",
+    "pairing": "Try a Moschofilero or Xinomavro.",
     "why": "Choose a wine from Greece here, or an Old World example that has low oak and earthiness."
   },
   {
@@ -430,7 +430,7 @@
   },
   {
     "id": "shawarma",
-    "continent": "Africa",
+    "continent": "Asia",
     "food": "Shawarma",
     "place": "Middle East",
     "rule": "heat",

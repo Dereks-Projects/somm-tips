@@ -5,7 +5,7 @@
 import { createContext, useContext, useState, useCallback, useEffect } from "react";
 
 /*
-  LanguageContext — the single source of truth for the active language.
+  LanguageContext: the single source of truth for the active language.
 
   - The LanguageProvider wraps the entire app in layout.js.
   - Any component can call useLanguage() to read the current language

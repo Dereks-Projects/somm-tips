@@ -7,7 +7,7 @@
   {
     "category":"White Grapes",
     "topic":"Sauvignon Blanc",
-    "info":"Sauvignon Blanc es una uva blanca de alta acidez conocida por sus aromas vívidos —piensa en pomelo, grosella espinosa, lima y hierba recién cortada— especialmente en climas frescos como el Valle del Loira y Nueva Zelanda. Típicamente produce vinos secos y vibrantes con una frescura marcada, aunque también puede envejecerse en roble (como en los blends blancos de Burdeos) para añadir textura y complejidad. Apreciado por su frescura estimulante, el Sauvignon Blanc marida bien con alimentos como queso de cabra, ensaladas y mariscos gracias a su acidez refrescante que limpia el paladar."
+    "info":"Sauvignon Blanc es una uva blanca de alta acidez conocida por sus aromas vívidos (piensa en pomelo, grosella espinosa, lima y hierba recién cortada), especialmente en climas frescos como el Valle del Loira y Nueva Zelanda. Típicamente produce vinos secos y vibrantes con una frescura marcada, aunque también puede envejecerse en roble (como en los blends blancos de Burdeos) para añadir textura y complejidad. Apreciado por su frescura estimulante, el Sauvignon Blanc marida bien con alimentos como queso de cabra, ensaladas y mariscos gracias a su acidez refrescante que limpia el paladar."
   },
   {
     "category":"White Grapes",
@@ -27,12 +27,12 @@
   {
     "category":"White Grapes",
     "topic":"Chenin Blanc",
-    "info":"Chenin Blanc es una uva camaleónica que puede producir vinos secos, semisecos, espumosos y dulces, con notas características de manzana verde, membrillo, miel y a veces un matiz lanolina o de lana. Se cultiva más famosamente en el Valle del Loira —particularmente en Vouvray y Savennières— pero también prospera en Sudáfrica, donde es la uva más plantada. Conocido por su alta acidez y potencial de envejecimiento, el Chenin Blanc es un favorito entre sommeliers para maridar con una amplia gama de platos, desde pollo asado hasta cocina asiática."
+    "info":"Chenin Blanc es una uva camaleónica que puede producir vinos secos, semisecos, espumosos y dulces, con notas características de manzana verde, membrillo, miel y a veces un matiz lanolina o de lana. Se cultiva más famosamente en el Valle del Loira, particularmente en Vouvray y Savennières, pero también prospera en Sudáfrica, donde es la uva más plantada. Conocido por su alta acidez y potencial de envejecimiento, el Chenin Blanc es un favorito entre sommeliers para maridar con una amplia gama de platos, desde pollo asado hasta cocina asiática."
   },
   {
     "category":"White Grapes",
     "topic":"Albariño",
-    "info":"Albariño es una uva blanca fresca y aromática nativa de Galicia en el noroeste de España, particularmente en la región de Rías Baixas, donde prospera en climas costeros y produce vinos con acidez vibrante y sabores de lima, durazno y mineralidad salina. A menudo tiene una textura ligeramente cerosa y notas florales, haciéndolo refrescante y sutilmente complejo. Albariño es un acompañante natural para mariscos —especialmente moluscos— debido a su carácter brillante y con toques marinos."
+    "info":"Albariño es una uva blanca fresca y aromática nativa de Galicia en el noroeste de España, particularmente en la región de Rías Baixas, donde prospera en climas costeros y produce vinos con acidez vibrante y sabores de lima, durazno y mineralidad salina. A menudo tiene una textura ligeramente cerosa y notas florales, haciéndolo refrescante y sutilmente complejo. Albariño es un acompañante natural para mariscos, especialmente moluscos, debido a su carácter brillante y con toques marinos."
   },
   {
     "category":"White Grapes",
@@ -42,7 +42,7 @@
   {
     "category":"White Grapes",
     "topic":"Viognier",
-    "info":"Viognier es una uva blanca exuberante y de cuerpo amplio conocida por sus aromáticos seductores —piensa en madreselva, albaricoque y durazno maduro— con una textura redondeada, a veces aceitosa, y menor acidez. Está tradicionalmente asociada con el Valle del Ródano en Francia, particularmente con Condrieu, pero también se cultiva exitosamente en California y Australia. Viognier brilla cuando se sirve ligeramente frío y marida bien con platos ricamente especiados, salsas cremosas y aves asadas."
+    "info":"Viognier es una uva blanca exuberante y de cuerpo amplio conocida por sus aromáticos seductores (piensa en madreselva, albaricoque y durazno maduro), con una textura redondeada, a veces aceitosa, y menor acidez. Está tradicionalmente asociada con el Valle del Ródano en Francia, particularmente con Condrieu, pero también se cultiva exitosamente en California y Australia. Viognier brilla cuando se sirve ligeramente frío y marida bien con platos ricamente especiados, salsas cremosas y aves asadas."
   },
   {
     "category":"Red Grapes",
@@ -52,7 +52,7 @@
   {
     "category":"Red Grapes",
     "topic":"Merlot",
-    "info":"Merlot es una uva tinta suave y accesible que produce vinos de cuerpo medio a amplio con taninos suaves y sabores de ciruela, cereza negra y chocolate. A menudo se usa en mezclas con Cabernet Sauvignon —especialmente en la Margen Derecha de Burdeos— pero también destaca por sí solo, ofreciendo una alternativa más flexible y frutal. El estilo accesible del Merlot lo convierte en un favorito entre los nuevos bebedores de vino y un maridaje confiable para aves asadas, cerdo y platos de pasta."
+    "info":"Merlot es una uva tinta suave y accesible que produce vinos de cuerpo medio a amplio con taninos suaves y sabores de ciruela, cereza negra y chocolate. A menudo se usa en mezclas con Cabernet Sauvignon, especialmente en la Margen Derecha de Burdeos, pero también destaca por sí solo, ofreciendo una alternativa más flexible y frutal. El estilo accesible del Merlot lo convierte en un favorito entre los nuevos bebedores de vino y un maridaje confiable para aves asadas, cerdo y platos de pasta."
   },
   {
     "category":"Red Grapes",
@@ -67,7 +67,7 @@
   {
     "category":"Red Grapes",
     "topic":"Grenache",
-    "info":"Grenache (Garnacha en España) es una uva tinta de clima cálido conocida por sus sabores jugosos de frutas rojas —como fresa y frambuesa— junto con toques de pimienta blanca y hierbas secas. Desempeña un papel central en los blends del sur del Ródano y en regiones españolas como el Priorat, donde aporta cuerpo, dulzura y alcohol. A pesar de su suavidad, el Grenache puede envejecer bien y marida maravillosamente con cocina mediterránea, verduras a la parrilla y platos picantes."
+    "info":"Grenache (Garnacha en España) es una uva tinta de clima cálido conocida por sus sabores jugosos de frutas rojas, como fresa y frambuesa, junto con toques de pimienta blanca y hierbas secas. Desempeña un papel central en los blends del sur del Ródano y en regiones españolas como el Priorat, donde aporta cuerpo, dulzura y alcohol. A pesar de su suavidad, el Grenache puede envejecer bien y marida maravillosamente con cocina mediterránea, verduras a la parrilla y platos picantes."
   },
   {
     "category":"Red Grapes",
@@ -122,12 +122,12 @@
   {
     "category":"Wine Regions",
     "topic":"Rhône Valley, France ",
-    "info":"El Valle del Ródano en Francia es una reconocida región vinícola dividida en dos partes distintas: el norte del Ródano y el sur del Ródano. El norte es famoso por los vinos monovarietales de Syrah de subregiones como Côte-Rôtie y Hermitage, que son audaces, con pimienta y elegantes. En el sur, dominan los blends — Grenache lidera el camino en vinos cálidos y frutales de áreas como Châteauneuf-du-Pape y Côtes du Rhône. Los vinos del Ródano mariadan bien con carnes a la parrilla, guisos sustanciosos y platos mediterráneos, haciéndolos accesibles y versátiles con la comida para amantes del vino de cualquier nivel."
+    "info":"El Valle del Ródano en Francia es una reconocida región vinícola dividida en dos partes distintas: el norte del Ródano y el sur del Ródano. El norte es famoso por los vinos monovarietales de Syrah de subregiones como Côte-Rôtie y Hermitage, que son audaces, con pimienta y elegantes. En el sur, dominan los blends: Grenache lidera el camino en vinos cálidos y frutales de áreas como Châteauneuf-du-Pape y Côtes du Rhône. Los vinos del Ródano mariadan bien con carnes a la parrilla, guisos sustanciosos y platos mediterráneos, haciéndolos accesibles y versátiles con la comida para amantes del vino de cualquier nivel."
   },
   {
     "category":"Wine Regions",
     "topic":"Rioja, Spain",
-    "info":"Rioja se encuentra en el centro-norte de España, asentada a lo largo del río Ebro y bordeada por las montañas de la Sierra de Cantabria. Su geografía diversa incluye tres zonas principales — Rioja Alta, Rioja Alavesa y Rioja Oriental — cada una ofreciendo elevaciones, suelos y microclimas ligeramente diferentes. La región es reconocida por sus vinos tintos aptos para envejecer, elaborados principalmente con Tempranillo, a menudo mezclados con Garnacha y madurados en roble americano, produciendo sabores de cereza seca, vainilla y cuero. Los vinos de Rioja mariadan maravillosamente con cordero a la parrilla, jamón ibérico, queso Manchego y guisos sustanciosos como cordero o rabo de toro."
+    "info":"Rioja se encuentra en el centro-norte de España, asentada a lo largo del río Ebro y bordeada por las montañas de la Sierra de Cantabria. Su geografía diversa incluye tres zonas principales (Rioja Alta, Rioja Alavesa y Rioja Oriental), cada una ofreciendo elevaciones, suelos y microclimas ligeramente diferentes. La región es reconocida por sus vinos tintos aptos para envejecer, elaborados principalmente con Tempranillo, a menudo mezclados con Garnacha y madurados en roble americano, produciendo sabores de cereza seca, vainilla y cuero. Los vinos de Rioja mariadan maravillosamente con cordero a la parrilla, jamón ibérico, queso Manchego y guisos sustanciosos como cordero o rabo de toro."
   },
   {
     "category":"Wine Regions",
@@ -137,7 +137,7 @@
   {
     "category":"Wine Regions",
     "topic":"Tuscany, Italy",
-    "info":"La Toscana está en el centro de Italia, con viñedos extendidos por colinas ondulantes y laderas bañadas por el sol entre Florencia y Siena. La región se beneficia de un clima mediterráneo y suelos de arcilla-caliza, ofreciendo condiciones óptimas para la uva Sangiovese. El Chianti (y Chianti Classico) tiende a ser brillante y versátil con la comida, mientras que Brunello di Montalcino y Vino Nobile de la zona de Montepulciano ofrecen más potencia, profundidad y potencial de envejecimiento — cada uno expresando la Sangiovese de manera diferente a través de sus terruños locales. Estos vinos complementan la cocina italiana clásica como la Bistecca alla Fiorentina, pastas con base de tomate, Pecorino añejo y carnes de caza asadas."
+    "info":"La Toscana está en el centro de Italia, con viñedos extendidos por colinas ondulantes y laderas bañadas por el sol entre Florencia y Siena. La región se beneficia de un clima mediterráneo y suelos de arcilla-caliza, ofreciendo condiciones óptimas para la uva Sangiovese. El Chianti (y Chianti Classico) tiende a ser brillante y versátil con la comida, mientras que Brunello di Montalcino y Vino Nobile de la zona de Montepulciano ofrecen más potencia, profundidad y potencial de envejecimiento, cada uno expresando la Sangiovese de manera diferente a través de sus terruños locales. Estos vinos complementan la cocina italiana clásica como la Bistecca alla Fiorentina, pastas con base de tomate, Pecorino añejo y carnes de caza asadas."
   },
   {
     "category":"Wine Regions",
@@ -212,7 +212,7 @@
   {
     "category":"Tasting Terms",
     "topic":"Off-Dry",
-    "info":"Los vinos semisecos tienen una pequeña pero perceptible cantidad de azúcar residual — más que los secos, pero menos que los dulces. Esta ligera dulzura puede suavizar la acidez y mejorar la accesibilidad, especialmente en vinos blancos aromáticos como el Riesling."
+    "info":"Los vinos semisecos tienen una pequeña pero perceptible cantidad de azúcar residual: más que los secos, pero menos que los dulces. Esta ligera dulzura puede suavizar la acidez y mejorar la accesibilidad, especialmente en vinos blancos aromáticos como el Riesling."
   },
   {
     "category":"Tasting Terms",
@@ -277,7 +277,7 @@
   {
     "category":"Tasting Terms",
     "topic":"Malolactic Fermentation",
-    "info":"Una fermentación secundaria que suaviza la acidez del vino al convertir el ácido málico agrio en ácido láctico cremoso — común en muchos Chardonnays."
+    "info":"Una fermentación secundaria que suaviza la acidez del vino al convertir el ácido málico agrio en ácido láctico cremoso, común en muchos Chardonnays."
   },
   {
     "category":"Tasting Terms",

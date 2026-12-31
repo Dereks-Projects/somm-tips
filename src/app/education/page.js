@@ -8,7 +8,7 @@ import educationDataEs from "@/data/wineEducation.es.json";
 import styles from "@/components/Subpage.module.css";
 
 /*
-  Education — bilingual version.
+  Education: bilingual version.
   
   Filter pills display translated labels but compare
   against English category keys in the JSON data.

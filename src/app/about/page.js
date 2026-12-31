@@ -5,7 +5,7 @@ import { translations } from "@/data/translations";
 import styles from "@/components/StaticPage.module.css";
 
 /*
-  About page — bilingual version.
+  About page: bilingual version.
   
   NOTE: This was previously a server component with export const metadata.
   Now it's a client component (for useLanguage), so metadata must live

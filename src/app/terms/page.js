@@ -1,7 +1,7 @@
 import styles from "@/components/StaticPage.module.css";
 
 export const metadata = {
-  title: "Terms of Use — Somm.Tips",
+  title: "Terms of Use | Somm.Tips",
   description: "Terms and conditions for using Somm.Tips.",
 };
 
@@ -34,7 +34,7 @@ export default function TermsPage() {
         </p>
         <p className={styles.paragraph}>
           You agree to use the site in a lawful manner and not to engage in any
-          activity that disrupts or interferes with the site's functionality,
+          activity that disrupts or interferes with the site&apos;s functionality,
           security, or availability.
         </p>
       </section>
@@ -53,7 +53,7 @@ export default function TermsPage() {
       <section className={styles.section}>
         <h2 className={styles.sectionTitle}>Disclaimer of Warranties</h2>
         <p className={styles.paragraph}>
-          Somm.Tips is provided on an "as is" and "as available" basis.
+          Somm.Tips is provided on an &quot;as is&quot; and &quot;as available&quot; basis.
           Informative Media makes no warranties, expressed or implied, regarding
           the accuracy, reliability, or completeness of the content. We do not
           guarantee that the site will be uninterrupted, error-free, or free of

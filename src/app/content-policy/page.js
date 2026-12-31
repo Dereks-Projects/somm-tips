@@ -1,7 +1,7 @@
 import styles from "@/components/StaticPage.module.css";
 
 export const metadata = {
-  title: "Content Policy — Somm.Tips",
+  title: "Content Policy | Somm.Tips",
   description: "Content standards and editorial guidelines for Somm.Tips.",
 };
 

@@ -3,7 +3,7 @@
 import styles from "./PortfolioLink.module.css";
 
 /*
-  PortfolioLink — the outbound card at the bottom of a subpage.
+  PortfolioLink: the outbound card at the bottom of a subpage.
 
   One card, pointing at whichever property matches the page content.
   Wine Recommendations points at Somm.Site. Cocktails and Pairings
