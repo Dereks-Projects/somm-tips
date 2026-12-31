@@ -1,0 +1,1209 @@
+/* src/app/classic-pairings/ClassicPairings.module.css */
+
+/* ============================================
+   Classic Pairings: ClassicPairings.module.css
+   ============================================
+   One set of markup, two layouts.
+
+   Phone (default): one thing on screen at a time.
+   The page wrapper carries one of four classes
+   (.viewHome, .viewRule, .viewDish, .viewAll)
+   and the rules in "Phone views" show the
+   matching parts.
+
+   Desktop (769px and up): the five rules, the
+   selected rule, and the pairing card are on
+   screen together. The view classes are ignored
+   there.
+
+   From 769px to 1023px there is room for two
+   columns: the rules rail, and one main column
+   that stacks the rule, its classics, and the
+   pairing card.
+
+   Wide desktop (1024px and up): three columns.
+   Rules rail, rule detail, pairing card. The
+   card stays in view while the page scrolls.
+
+   Full desktop (1200px and up): the same three
+   columns at their full widths.
+
+   Sections, in order:
+   - Page wrapper and layout
+   - Phone views
+   - Shared small text (eyebrow, label)
+   - Intro and search
+   - The five rules
+   - Dish rows (search results, all classics)
+   - One rule
+   - The pairing card
+   - All classics
+   - Ecosystem link
+   - Desktop
+   - Wide desktop
+   - Full desktop
+   ============================================ */
+
+/* --- Page wrapper and layout --- */
+.main {
+  padding-top: calc(var(--header-height) + var(--space-xl));
+  padding-bottom: calc(var(--bottom-nav-height) + var(--space-xl));
+  padding-left: var(--space-lg);
+  padding-right: var(--space-lg);
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Phone views ---
+   Everything starts hidden; each view turns on its own parts. */
+.intro,
+.rules,
+.results,
+.rule,
+.card,
+.all {
+  display: none;
+}
+
+.viewHome .results {
+  display: block;
+}
+
+.viewHome .intro,
+.viewHome .rules,
+.viewRule .rule,
+.viewDish .card,
+.viewAll .all {
+  display: flex;
+}
+
+/* While a search is showing results, they take the place of the
+   rule tiles. */
+.viewHome .rulesSearching {
+  display: none;
+}
+
+/* The "How this works" card is for desktop. A phone only opens the
+   card with a dish in it. */
+.viewDish .cardEmpty {
+  display: none;
+}
+
+/* --- Shared small text --- */
+.eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  margin-bottom: 6px;
+}
+
+.label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
+}
+
+/* On the page for screen readers, off the screen for everyone else. */
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Text that differs between the two layouts. */
+.desktopOnly {
+  display: none;
+}
+
+/* Headings that receive focus from the script when a phone changes
+   view. They are not controls, so they show no focus ring. */
+.title:focus,
+.ruleName:focus,
+.dishName:focus,
+.allTitle:focus {
+  outline: none;
+}
+
+/* --- Intro and search --- */
+.intro {
+  flex-direction: column;
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.introText {
+  text-align: center;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+}
+
+/* Desktop only. */
+.headline,
+.lede {
+  display: none;
+}
+
+.search {
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  color: var(--color-text-muted);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* 16px text, so iOS does not zoom the page when the field is tapped.
+   The focus ring comes from the site-wide rule in globals.css. */
+.searchInput {
+  width: 100%;
+  height: 52px;
+  padding: 0 var(--space-md) 0 44px;
+  font-family: inherit;
+  font-size: 1rem;
+  text-overflow: ellipsis;
+  color: var(--color-text-primary);
+  background: var(--color-surface-card);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 100px;
+  -webkit-appearance: none;
+  appearance: none;
+  transition: background-color var(--transition-fast);
+}
+
+/* Once there is text, leave room for the clear button. */
+.searchInput:not(:placeholder-shown) {
+  padding-right: 52px;
+}
+
+.searchInput::placeholder {
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+
+.searchInput:hover {
+  background: var(--color-surface-hover);
+}
+
+/* The page draws its own clear button, the same in every browser. */
+.searchInput::-webkit-search-cancel-button,
+.searchInput::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+.searchClear {
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--color-text-secondary);
+  border-radius: 50%;
+  transform: translateY(-50%);
+  transition: color var(--transition-fast),
+    background-color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.searchClear:hover {
+  color: var(--color-text-primary);
+  background: var(--color-surface-hover);
+}
+
+/* --- The five rules --- */
+.rules {
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rulesLabel {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  color: var(--color-accent);
+  margin-bottom: 2px;
+}
+
+.ruleList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ruleButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  width: 100%;
+  min-height: 76px;
+  padding: 14px 18px;
+  text-align: left;
+  color: var(--color-text-primary);
+  background: var(--color-surface-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  transition: background-color var(--transition-fast),
+    border-color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ruleButton:hover {
+  background: var(--color-surface-hover);
+  border-color: var(--color-border-strong);
+}
+
+.ruleButton:active {
+  background: var(--color-surface-active);
+}
+
+.ruleButtonText {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.rulePlate {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.ruleMeta {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+}
+
+.ruleMetaName {
+  font-weight: 500;
+  color: var(--color-accent);
+}
+
+.ruleArrow {
+  flex-shrink: 0;
+  color: var(--color-accent);
+}
+
+.browseButton {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 12px;
+  padding: 12px var(--space-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border-strong);
+  border-radius: 100px;
+  transition: background-color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.browseButton:hover {
+  background: var(--color-surface-hover);
+}
+
+/* --- Dish rows (search results, all classics) --- */
+
+/* How many dishes match. A phone leaves this to screen readers,
+   because the list itself shows the answer. Desktop shows it as the
+   label over the results. */
+.matchCount {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Shown when nothing matches, and under the results on a phone. */
+.searchNone,
+.searchNote {
+  font-size: 0.84375rem;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+.searchNote {
+  margin-top: 14px;
+}
+
+.dishList {
+  border-top: 1px solid var(--color-border);
+}
+
+.dishRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 60px;
+  padding: 10px 0;
+  text-align: left;
+  color: var(--color-text-primary);
+  border-bottom: 1px solid var(--color-border);
+  transition: color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.dishRow:hover .dishRowName {
+  color: var(--color-accent);
+}
+
+.dishRowText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dishRowName {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  transition: color var(--transition-fast);
+}
+
+.dishRowPlace {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+}
+
+.ruleChip {
+  flex-shrink: 0;
+  padding: 3px 10px;
+  font-size: 0.71875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent-border);
+  border-radius: 100px;
+}
+
+/* --- One rule --- */
+.rule {
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* The negative margins pull the 44px touch target in, so the link
+   sits close to the heading under it. */
+.backButton {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 6px;
+  min-height: 44px;
+  margin: -12px 0 -14px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition: color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.backButton:hover {
+  color: var(--color-text-primary);
+}
+
+.ruleName,
+.dishName {
+  font-size: 1.875rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+/* The rule on the rule view, the pour on the pairing card. */
+.goldBox {
+  padding: 20px;
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
+  border-radius: var(--radius-lg);
+}
+
+.goldBox .eyebrow {
+  margin-bottom: 10px;
+}
+
+.statement {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.ruleNotes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.bodyText {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+/* The classics that prove the rule */
+.classics {
+  border-top: 1px solid var(--color-border);
+}
+
+.classic {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 64px;
+  padding: 11px 0;
+  text-align: left;
+  color: var(--color-text-primary);
+  border-bottom: 1px solid var(--color-border);
+  transition: background-color var(--transition-fast),
+    border-color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.classic:hover .classicName {
+  color: var(--color-accent);
+}
+
+.classicText {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.classicName {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  transition: color var(--transition-fast);
+}
+
+.classicPour {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+}
+
+.classicChevron {
+  flex-shrink: 0;
+  color: var(--color-text-muted);
+}
+
+/* --- The pairing card --- */
+.card {
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* "The rule: Tame the heat". Opens the rule. The pill is 36px tall;
+   the invisible layer around it brings the touch target to 44px. */
+.ruleLink {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  margin-bottom: 12px;
+  padding: 6px 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: left;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent-border);
+  border-radius: 100px;
+  transition: background-color var(--transition-fast),
+    border-color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ruleLink::after {
+  content: "";
+  position: absolute;
+  inset: -4px 0;
+}
+
+.ruleLink:hover {
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+}
+
+.why {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.whyRule {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+/* About this dish */
+.about {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.aboutSummary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  min-height: 48px;
+  padding: 0 var(--space-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  list-style: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.aboutSummary::-webkit-details-marker {
+  display: none;
+}
+
+/* The icon points right as drawn. Turned down when closed, up when
+   open. */
+.aboutChevron {
+  flex-shrink: 0;
+  color: var(--color-text-muted);
+  transform: rotate(90deg);
+  transition: transform var(--transition-base), color var(--transition-fast);
+}
+
+.about[open] .aboutChevron {
+  transform: rotate(-90deg);
+  color: var(--color-accent);
+}
+
+.aboutText {
+  padding: 0 var(--space-md) var(--space-md);
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+
+/* How to order it: the hand-off to the Ordering Wine page */
+.orderLink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  width: 100%;
+  min-height: 56px;
+  padding: 9px 22px;
+  text-align: center;
+  color: var(--color-primary);
+  background: var(--color-accent);
+  border-radius: 28px;
+  transition: background-color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.orderLink:hover {
+  background: #e6c670;
+}
+
+.orderLinkTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.orderLinkNote {
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+/* Same rule, other plates */
+.siblings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.sibling {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 13px var(--space-md);
+  text-align: left;
+  color: var(--color-text-primary);
+  background: var(--color-surface-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition: background-color var(--transition-fast),
+    border-color var(--transition-fast);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sibling:hover {
+  background: var(--color-surface-hover);
+  border-color: var(--color-accent-border);
+}
+
+.sibling:active {
+  background: var(--color-surface-active);
+}
+
+.siblingText {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.siblingName {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.siblingPour {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-text-secondary);
+}
+
+.siblingArrow {
+  flex-shrink: 0;
+  color: var(--color-accent);
+}
+
+/* How this works (desktop, before a dish is picked) */
+.howList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.howStep {
+  display: flex;
+  gap: 12px;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--color-text-primary);
+}
+
+.howNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  border-radius: 50%;
+}
+
+/* --- All classics --- */
+.all {
+  flex-direction: column;
+  gap: 18px;
+}
+
+.allTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* --- Ecosystem link --- */
+.ecosystemLink {
+  text-align: center;
+  padding: var(--space-xl) 0 var(--space-lg);
+}
+
+.ecosystemLink p {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.ecosystemLink a {
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+.ecosystemLink a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* --- Desktop ---
+   The rules, the selected rule, and the pairing card are all on
+   screen, so the view classes no longer decide what shows. Each
+   display rule below is written with .main in front so it outranks
+   the phone view rules above. */
+@media (min-width: 769px) {
+  .main {
+    max-width: 1168px;
+    padding-top: calc(var(--header-height) + var(--space-3xl));
+    padding-bottom: var(--space-3xl);
+  }
+
+  .phoneOnly {
+    display: none;
+  }
+
+  .desktopOnly {
+    display: inline;
+  }
+
+  /* Intro: the page name becomes a small label over a large line,
+     with the search field to the right */
+  .main .intro {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-xl);
+    margin-bottom: 44px;
+  }
+
+  .introText {
+    max-width: 640px;
+    text-align: left;
+  }
+
+  .title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-accent);
+    margin-bottom: 10px;
+  }
+
+  .subtitle {
+    display: none;
+  }
+
+  .headline {
+    display: block;
+    font-size: 1.875rem;
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    color: var(--color-text-primary);
+    margin-bottom: 12px;
+  }
+
+  .lede {
+    display: block;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+  }
+
+  .search {
+    flex: none;
+    width: 300px;
+  }
+
+  .searchInput {
+    height: 48px;
+    font-size: 0.9375rem;
+  }
+
+  /* Two columns: the rules rail, and a main column that stacks the
+     rule (or the search results) over the pairing card */
+  .layout {
+    display: grid;
+    grid-template-columns: 232px minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+  }
+
+  /* The rules rail */
+  .main .rules {
+    display: flex;
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    gap: var(--space-sm);
+  }
+
+  .rulesLabel {
+    color: var(--color-text-muted);
+    margin-bottom: 4px;
+  }
+
+  .ruleList {
+    gap: var(--space-sm);
+  }
+
+  .ruleButton {
+    min-height: 0;
+    padding: 14px var(--space-md);
+    background: var(--color-surface);
+    border-radius: var(--radius-md);
+  }
+
+  .ruleButtonActive,
+  .ruleButtonActive:hover {
+    background: var(--color-accent-soft);
+    border-color: var(--color-accent);
+  }
+
+  .rulePlate {
+    font-size: 0.9375rem;
+  }
+
+  /* The rail is narrow, and the label above it already says what
+     these are. */
+  .ruleIs,
+  .ruleArrow,
+  .browseButton {
+    display: none;
+  }
+
+  /* The rule, or the search results in its place */
+  .main .rule {
+    display: flex;
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .main .ruleSearching {
+    display: none;
+  }
+
+  .main .results {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .backButton {
+    display: none;
+  }
+
+  .goldBox {
+    padding: 22px var(--space-lg);
+  }
+
+  .statement {
+    font-size: 1.375rem;
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+  }
+
+  .ruleNotes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+
+  .bodyText {
+    font-size: 0.90625rem;
+  }
+
+  /* The classics: a grid of buttons, the open dish in gold */
+  .classics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-sm);
+    border-top: 0;
+  }
+
+  .classic {
+    align-items: flex-start;
+    height: 100%;
+    min-height: 68px;
+    padding: 12px 14px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+  }
+
+  .classic:hover {
+    background: var(--color-surface-hover);
+    border-color: var(--color-border-strong);
+  }
+
+  .classic:hover .classicName {
+    color: var(--color-text-primary);
+  }
+
+  .classicActive,
+  .classicActive:hover {
+    background: var(--color-accent-soft);
+    border-color: var(--color-accent);
+  }
+
+  .classicName {
+    font-size: 0.9375rem;
+  }
+
+  .classicPour {
+    font-size: 0.78125rem;
+  }
+
+  .classicChevron {
+    display: none;
+  }
+
+  /* Search results: the count as a label, the matches as a grid */
+  .matchCount {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0 0 10px;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+    font-size: 0.6875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-text-muted);
+  }
+
+  .searchNone {
+    font-size: 0.9375rem;
+  }
+
+  /* The rules rail is right beside the results, so the "start with
+     what is on the plate" note is not needed. */
+  .searchNote {
+    display: none;
+  }
+
+  .results .dishList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-sm);
+    border-top: 0;
+  }
+
+  .results .dishRow {
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 6px 12px;
+    height: 100%;
+    min-height: 68px;
+    padding: 12px 14px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    transition: background-color var(--transition-fast),
+      border-color var(--transition-fast);
+  }
+
+  .results .dishRow:hover {
+    background: var(--color-surface-hover);
+    border-color: var(--color-border-strong);
+  }
+
+  .results .dishRow:hover .dishRowName {
+    color: var(--color-text-primary);
+  }
+
+  .results .dishRowName {
+    font-size: 0.9375rem;
+  }
+
+  /* The pairing card: a real card, under the rule at this width */
+  .main .card {
+    display: flex;
+    grid-column: 2;
+    grid-row: 2;
+    gap: 22px;
+    padding: 28px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+
+    /* Where the card stops when the script scrolls it into view:
+       clear of the fixed header. */
+    scroll-margin-top: calc(var(--header-height) + var(--space-lg));
+  }
+
+  /* The card's own gap already separates the label from the steps. */
+  .cardEmpty .label {
+    margin-bottom: 0;
+  }
+
+  .dishName {
+    font-size: 1.625rem;
+    letter-spacing: -0.02em;
+  }
+
+  .card .goldBox {
+    padding: 18px;
+  }
+
+  .card .statement {
+    font-size: 1.125rem;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  .why {
+    font-size: 0.9375rem;
+  }
+
+  .orderLink {
+    min-height: 54px;
+  }
+
+  .orderLinkTitle {
+    font-size: 0.9375rem;
+  }
+
+  .orderLinkNote {
+    font-size: 0.71875rem;
+  }
+
+  /* Same rule, other plates: a row of pills, names only. The
+     invisible layer brings each 36px pill to a 44px touch target. */
+  .siblings {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px var(--space-sm);
+  }
+
+  .sibling {
+    position: relative;
+    width: auto;
+    min-height: 36px;
+    padding: 0 14px;
+    border-color: var(--color-border-strong);
+    border-radius: 100px;
+  }
+
+  .sibling::after {
+    content: "";
+    position: absolute;
+    inset: -4px 0;
+  }
+
+  .siblingName {
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+
+  .siblingPour,
+  .siblingArrow {
+    display: none;
+  }
+
+  /* The full list is a phone view. Desktop reaches every dish through
+     the five rules and the search. */
+  .main .all {
+    display: none;
+  }
+
+  .ecosystemLink {
+    padding-top: var(--space-2xl);
+  }
+}
+
+/* --- Wide desktop ---
+   Room for the third column. The pairing card moves beside the rule
+   and stays in view while the page scrolls, so picking a dish far
+   down the list still shows its card. */
+@media (min-width: 1024px) {
+  .headline {
+    font-size: 2.375rem;
+  }
+
+  .search {
+    width: 360px;
+  }
+
+  .layout {
+    grid-template-columns: 232px minmax(0, 1fr) 312px;
+  }
+
+  .main .rules {
+    grid-row: 1;
+  }
+
+  .main .card {
+    grid-column: 3;
+    grid-row: 1;
+    position: sticky;
+    top: calc(var(--header-height) + var(--space-lg));
+    padding: var(--space-lg);
+  }
+
+  /* The middle column is at its narrowest here, so the two short
+     paragraphs stack. */
+  .ruleNotes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+}
+
+/* --- Full desktop ---
+   The three columns at their full widths. */
+@media (min-width: 1200px) {
+  .layout {
+    grid-template-columns: 264px minmax(0, 1fr) 344px;
+    gap: var(--space-xl);
+  }
+
+  .main .card {
+    padding: 28px;
+  }
+
+  .ruleNotes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+}

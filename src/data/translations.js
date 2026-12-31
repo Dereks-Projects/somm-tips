@@ -122,13 +122,97 @@ export const translations = {
        Classic Pairings Page
        ────────────────────────────────────── */
     pairings: {
+      /* Intro. On a phone the page shows the title and subtitle. On
+         desktop the title becomes a small label over the headline
+         and the lede. */
       title: "Classic Pairings",
-      subtitle: "Timeless food and wine combinations from around the world.",
-      all: "All",
-      americas: "Americas",
-      europe: "Europe",
-      asia: "Asia",
-      africa: "Africa",
+      subtitle: "Five rules explain almost every great pairing. Learn the rule and you can pair any plate.",
+      headline: "Learn the rule and you can pair any plate.",
+      lede: "Five rules explain almost every great pairing. Each one comes with the classics that prove it.",
+
+      /* Search. {n} is the number of matches, {total} the number of
+         dishes on the page. */
+      searchLabel: "Find a dish",
+      searchPlaceholder: "Find a dish, like Pad Thai",
+      searchClear: "Clear the search",
+      searchFound: "Not on the list? Clear the search and start with what is on the plate.",
+      searchNone: "No classic by that name yet. Clear the search and start with what is on the plate.",
+      matchCount: "{n} of {total} classics match",
+      matchCountOne: "1 of {total} classics matches",
+
+      /* The five rule buttons. {n} is the number of dishes. */
+      plateLabelPhone: "Or start with what is on the plate",
+      plateLabelDesktop: "What is on the plate?",
+      ruleIs: "The rule:",
+      classicsCount: "{n} classics",
+      browseAll: "Browse all {n} classics",
+
+      /* One rule */
+      backToRules: "All five rules",
+      theRule: "The rule",
+      whyItWorks: "Why it works",
+      soAskFor: "So ask for",
+      proofLabel: "The {n} classics that prove it",
+
+      /* One dish. {style} is the style's name on the Ordering Wine
+         page, in the same language. */
+      pourThis: "Pour this",
+      aboutDish: "About this dish",
+      howToOrder: "How to order it",
+      opensStyle: "Opens {style} in Ordering Wine",
+      sameRule: "Same rule, other plates",
+
+      /* Every dish */
+      allTitle: "All {n} classics",
+
+      /* Shown on desktop in place of a dish until one is picked. */
+      howLabel: "How this works",
+      howStep1: "Pick what is on your plate, or search for a dish.",
+      howStep2: "Read the rule. It is one sentence, and it works beyond this list.",
+      howStep3: "Open a classic to see the pour and why it works.",
+
+      /* The five rules. The keys are the rule ids used in the pairings
+         data files (the "rule" field) and must not be translated.
+         plate: what the guest sees on the plate. name: the rule.
+         statement: the rule in one sentence. */
+      rules: {
+        heat: {
+          plate: "Spicy or intense",
+          name: "Tame the heat",
+          statement: "Spice wants ripe fruit, little oak, and often a touch of sweetness.",
+          why: "Alcohol and oak make heat feel hotter. Fruit and a little sweetness cool it down.",
+          ask: "An off-dry Riesling or Chenin Blanc. For a red, a Zinfandel or Grenache that is light on oak.",
+        },
+        cut: {
+          plate: "Rich, heavy, or fried",
+          name: "Cut the richness",
+          statement: "Fat and cream want acidity. A crisp wine resets your palate after every bite.",
+          why: "Acidity does for a rich dish what a squeeze of lemon does. It keeps the next bite tasting like the first.",
+          ask: "A crisp white such as Sauvignon Blanc, Muscadet, or White Burgundy. For a red, something lighter with bright acidity, like Chinon.",
+        },
+        weight: {
+          plate: "Big and bold, or light and delicate",
+          name: "Match the weight",
+          statement: "Heavy with heavy, light with light. Neither one should drown out the other.",
+          why: "A delicate dish disappears under a big wine, and a bold dish makes a light wine taste like water.",
+          ask: "For a bold plate, a fuller red such as Zinfandel or Sangiovese. For a delicate plate, a light white with no oak.",
+        },
+        echo: {
+          plate: "Earthy, savory, or buttery",
+          name: "Echo the flavor",
+          statement: "Find the main flavor on the plate and pour a wine that has it too.",
+          why: "When the wine and the dish share a flavor or a texture, each one makes the other taste more like itself.",
+          ask: "For an earthy plate, a Red Burgundy or another Old World red. For a creamy plate, a rounder Chardonnay.",
+        },
+        local: {
+          plate: "A regional classic",
+          name: "Go local",
+          statement: "What grows together goes together. Start with the wine from where the dish was born.",
+          why: "A region's food and wine grew up at the same table, so generations of cooks and winemakers have already done the pairing for you.",
+          ask: "Ask what they have from the dish's home region. No local wine on the list? Pick a neighbor.",
+        },
+      },
+
       ecosystemText: "Visit",
       ecosystemTextEnd: "for more knowledge on topics like this.",
     },
@@ -403,13 +487,90 @@ export const translations = {
        Classic Pairings Page
        ────────────────────────────────────── */
     pairings: {
+      /* Intro */
       title: "Maridajes Clásicos",
-      subtitle: "Combinaciones atemporales de comida y vino de todo el mundo.",
-      all: "Todos",
-      americas: "Américas",
-      europe: "Europa",
-      asia: "Asia",
-      africa: "África",
+      subtitle: "Cinco reglas explican casi todos los grandes maridajes. Aprende la regla y podrás maridar cualquier plato.",
+      headline: "Aprende la regla y podrás maridar cualquier plato.",
+      lede: "Cinco reglas explican casi todos los grandes maridajes. Cada una viene con los clásicos que la demuestran.",
+
+      /* Search */
+      searchLabel: "Busca un plato",
+      searchPlaceholder: "Busca un plato, como Pad Thai",
+      searchClear: "Borrar la búsqueda",
+      searchFound: "¿No está en la lista? Borra la búsqueda y empieza por lo que hay en el plato.",
+      searchNone: "Todavía no hay un clásico con ese nombre. Borra la búsqueda y empieza por lo que hay en el plato.",
+      matchCount: "{n} de {total} clásicos coinciden",
+      matchCountOne: "1 de {total} clásicos coincide",
+
+      /* The five rule buttons */
+      plateLabelPhone: "O empieza por lo que hay en el plato",
+      plateLabelDesktop: "¿Qué hay en el plato?",
+      ruleIs: "La regla:",
+      classicsCount: "{n} clásicos",
+      browseAll: "Ver los {n} clásicos",
+
+      /* One rule */
+      backToRules: "Las cinco reglas",
+      theRule: "La regla",
+      whyItWorks: "Por qué funciona",
+      soAskFor: "Entonces pide",
+      proofLabel: "Los {n} clásicos que la demuestran",
+
+      /* One dish */
+      pourThis: "Sirve esto",
+      aboutDish: "Sobre este plato",
+      howToOrder: "Cómo pedirlo",
+      opensStyle: "Abre {style} en Pedir Vino",
+      sameRule: "Misma regla, otros platos",
+
+      /* Every dish */
+      allTitle: "Los {n} clásicos",
+
+      /* Shown on desktop in place of a dish until one is picked. */
+      howLabel: "Cómo funciona",
+      howStep1: "Elige lo que hay en tu plato, o busca un plato.",
+      howStep2: "Lee la regla. Es una sola frase, y sirve más allá de esta lista.",
+      howStep3: "Abre un clásico para ver qué servir y por qué funciona.",
+
+      /* The five rules. Keys stay in English (see the English block). */
+      rules: {
+        heat: {
+          plate: "Picante o intenso",
+          name: "Doma el picante",
+          statement: "El picante pide fruta madura, poco roble y, muchas veces, un toque de dulzor.",
+          why: "El alcohol y el roble hacen que el picante se sienta más fuerte. La fruta y un poco de dulzor lo calman.",
+          ask: "Un Riesling o un Chenin Blanc semiseco. Si prefieres tinto, un Zinfandel o un Grenache con poco roble.",
+        },
+        cut: {
+          plate: "Sustancioso, pesado o frito",
+          name: "Corta la grasa",
+          statement: "La grasa y la crema piden acidez. Un vino fresco limpia el paladar después de cada bocado.",
+          why: "La acidez hace por un plato pesado lo mismo que unas gotas de limón: mantiene cada bocado tan sabroso como el primero.",
+          ask: "Un blanco fresco como Sauvignon Blanc, Muscadet o Borgoña blanco. Si prefieres tinto, algo ligero y de buena acidez, como un Chinon.",
+        },
+        weight: {
+          plate: "Grande e intenso, o ligero y delicado",
+          name: "Iguala el peso",
+          statement: "Lo pesado con lo pesado, lo ligero con lo ligero. Ninguno debe opacar al otro.",
+          why: "Un plato delicado desaparece bajo un vino grande, y un plato intenso hace que un vino ligero sepa a agua.",
+          ask: "Para un plato intenso, un tinto de cuerpo amplio como Zinfandel o Sangiovese. Para un plato delicado, un blanco ligero y sin roble.",
+        },
+        echo: {
+          plate: "Terroso, sabroso o mantecoso",
+          name: "Repite el sabor",
+          statement: "Encuentra el sabor principal del plato y sirve un vino que también lo tenga.",
+          why: "Cuando el vino y el plato comparten un sabor o una textura, cada uno hace que el otro sepa más a sí mismo.",
+          ask: "Para un plato terroso, un Borgoña tinto u otro tinto del Viejo Mundo. Para un plato cremoso, un Chardonnay más redondo.",
+        },
+        local: {
+          plate: "Un clásico regional",
+          name: "Bebe lo local",
+          statement: "Lo que crece junto, va junto. Empieza por el vino del lugar donde nació el plato.",
+          why: "La comida y el vino de una región crecieron en la misma mesa, así que generaciones de cocineros y viticultores ya hicieron el maridaje por ti.",
+          ask: "Pregunta qué tienen de la región de origen del plato. ¿No hay vino local en la carta? Elige uno de una región vecina.",
+        },
+      },
+
       ecosystemText: "Visita",
       ecosystemTextEnd: "para más conocimiento sobre temas como este.",
     },

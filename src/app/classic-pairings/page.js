@@ -1,126 +1,51 @@
-"use client";
+/* src/app/classic-pairings/page.js */
 
-import { useState, useMemo } from "react";
-import { useLanguage } from "@/components/LanguageContext";
-import { translations } from "@/data/translations";
-import pairingsDataEn from "@/data/classicPairings.json";
-import pairingsDataEs from "@/data/classicPairings.es.json";
-import styles from "@/components/Subpage.module.css";
+import ClassicPairings from "./ClassicPairings";
+import orderingStylesEn from "@/data/orderingWine.json";
+import orderingStylesEs from "@/data/orderingWine.es.json";
 
 /*
-  Classic Pairings — bilingual version.
-  
-  Filter pills display translated labels but compare
-  against English continent keys in the JSON data.
+  Classic Pairings: the route file.
+
+  This file runs on the server. It does two jobs and leaves everything
+  the guest touches to ClassicPairings.js:
+
+  1. It holds the page's title and description for search engines.
+     A page that starts with "use client" cannot export metadata, so
+     the interactive part lives in its own file.
+
+  2. It looks up the display name of each ordering style, once per
+     language. A dish can hand the guest off to its matching style on
+     the Ordering Wine page, and the button says which one ("Opens
+     Off-Dry Whites in Ordering Wine"). Reading the names here means
+     the button always matches the name on the Ordering Wine page, and
+     the ordering data files (about 20 KB together) are read at build
+     time and never sent to the guest's phone. Only the nine short
+     names per language are.
 */
 
-const continentOptions = [
-  { value: "All", labelKey: "all" },
-  { value: "Americas", labelKey: "americas" },
-  { value: "Europe", labelKey: "europe" },
-  { value: "Asia", labelKey: "asia" },
-  { value: "Africa", labelKey: "africa" },
-];
+export const metadata = {
+  title: "Classic Pairings: Five Rules for Food and Wine | Somm.Tips",
+  description:
+    "Five simple rules explain almost every great food and wine pairing. Learn the rule, see the classics that prove it, and pair any plate. Free, no signup.",
+};
 
-export default function ClassicPairingsPage() {
-  const { language } = useLanguage();
-  const t = translations[language].pairings;
-  const pairingsData = language === "es" ? pairingsDataEs : pairingsDataEn;
+/* Returns { [styleId]: displayName } for one ordering data file. */
+function namesByStyleId(orderingStyles) {
+  const names = {};
 
-  const [activeFilter, setActiveFilter] = useState("All");
-  const [expandedIndex, setExpandedIndex] = useState(null);
-
-  const filtered = useMemo(() => {
-    if (activeFilter === "All") return pairingsData;
-    return pairingsData.filter((item) => item.continent === activeFilter);
-  }, [activeFilter, pairingsData]);
-
-  function handleFilter(value) {
-    setActiveFilter(value);
-    setExpandedIndex(null);
+  for (const style of orderingStyles) {
+    names[style.id] = style.name;
   }
 
-  return (
-    <main className={styles.main}>
-      <section className={styles.header}>
-        <h1 className={styles.title}>{t.title}</h1>
-        <p className={styles.subtitle}>{t.subtitle}</p>
-      </section>
+  return names;
+}
 
-      <div className={styles.filterBar}>
-        {continentOptions.map((opt) => (
-          <button
-            key={opt.value}
-            className={`${styles.filterPill} ${
-              activeFilter === opt.value ? styles.filterPillActive : ""
-            }`}
-            onClick={() => handleFilter(opt.value)}
-          >
-            {t[opt.labelKey]}
-          </button>
-        ))}
-      </div>
+const styleNames = {
+  en: namesByStyleId(orderingStylesEn),
+  es: namesByStyleId(orderingStylesEs),
+};
 
-      <section className={styles.results}>
-        {filtered.map((item, index) => (
-          <div
-            key={item.food}
-            className={`${styles.card} ${
-              expandedIndex === index ? styles.cardExpanded : ""
-            }`}
-          >
-            <button
-              className={styles.cardHeader}
-              onClick={() =>
-                setExpandedIndex(expandedIndex === index ? null : index)
-              }
-              aria-expanded={expandedIndex === index}
-            >
-              <div>
-                <span className={styles.cardName}>{item.food}</span>
-                <div className={styles.cardMeta}>{item.continent}</div>
-              </div>
-              <svg
-                className={`${styles.chevron} ${
-                  expandedIndex === index ? styles.chevronOpen : ""
-                }`}
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-
-            {expandedIndex === index && (
-              <div className={styles.cardDetail}>
-                <p className={styles.detailPrimary}>{item.about}</p>
-                <p className={styles.detailHighlight}>{item.pairing}</p>
-                <p className={styles.detailSecondary}>{item.why}</p>
-              </div>
-            )}
-          </div>
-        ))}
-      </section>
-
-      <footer className={styles.ecosystemLink}>
-        <p>
-          {t.ecosystemText}{" "}
-          <a
-            href="https://beverage.fyi"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Beverage.fyi
-          </a>{" "}
-          {t.ecosystemTextEnd}
-        </p>
-      </footer>
-    </main>
-  );
+export default function ClassicPairingsPage() {
+  return <ClassicPairings styleNames={styleNames} />;
 }
