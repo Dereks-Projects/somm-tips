@@ -160,7 +160,7 @@ export const translations = {
        ────────────────────────────────────── */
     ordering: {
       title: "Ordering Wine",
-      headline: "Three answers. One line to say to your sommelier.",
+      headline: "Answer these three questions and get the description you need.",
       lede: "You do not need to know the list. You need to know your style, and how to say it. The service team does the rest.",
 
       /* The three questions. {n} is replaced with the question number. */
@@ -189,11 +189,15 @@ export const translations = {
       seeAll: "Already know your style? See all nine",
       reset: "Start over",
 
-      /* Shown in place of the order card before a style is chosen. */
-      leaveWithLabel: "What you leave with",
-      leaveWithSample: "I like lighter reds that are dry and earthy. Something like a Red Burgundy.",
-      leaveWithNote: "One sentence in your style. Any sommelier or server can run with it.",
-      leaveWithHint: "Answer the three questions, or pick a style below.",
+      /* Shown in place of the order card before a style is chosen:
+         how the page works, then an example of the result. */
+      howLabel: "How this works",
+      howStep1: "Answer three quick questions about what you like to drink.",
+      howStep2: "Your answers become one sentence that describes your wine style.",
+      howStep3: "Say that sentence to your sommelier or server, and they find the bottle.",
+      exampleLabel: "An example of what you get",
+      exampleLine: "I like lighter reds that are dry and earthy. Something like a Red Burgundy.",
+      howHint: "Already know your style? Pick it from the nine styles below.",
 
       /* The order card. {n} is replaced with the number of wines. */
       yourStyle: "Your style",
@@ -437,7 +441,7 @@ export const translations = {
        ────────────────────────────────────── */
     ordering: {
       title: "Pedir Vino",
-      headline: "Tres respuestas. Una frase para decirle a tu sommelier.",
+      headline: "Responde estas tres preguntas y obtén la descripción que necesitas.",
       lede: "No necesitas conocer la carta. Necesitas conocer tu estilo y saber cómo decirlo. El equipo de servicio hace el resto.",
 
       /* The three questions. {n} is replaced with the question number. */
@@ -466,11 +470,15 @@ export const translations = {
       seeAll: "¿Ya conoces tu estilo? Mira los nueve",
       reset: "Empezar de nuevo",
 
-      /* Shown in place of the order card before a style is chosen. */
-      leaveWithLabel: "Lo que te llevas",
-      leaveWithSample: "Me gustan los tintos ligeros, secos y terrosos. Algo como un Borgoña tinto.",
-      leaveWithNote: "Una frase con tu estilo. Cualquier sommelier o mesero sabrá qué hacer con ella.",
-      leaveWithHint: "Responde las tres preguntas o elige un estilo abajo.",
+      /* Shown in place of the order card before a style is chosen:
+         how the page works, then an example of the result. */
+      howLabel: "Cómo funciona",
+      howStep1: "Responde tres preguntas rápidas sobre lo que te gusta beber.",
+      howStep2: "Tus respuestas se convierten en una frase que describe tu estilo de vino.",
+      howStep3: "Dile esa frase a tu sommelier o mesero y ellos encuentran la botella.",
+      exampleLabel: "Un ejemplo de lo que obtienes",
+      exampleLine: "Me gustan los tintos ligeros, secos y terrosos. Algo como un Borgoña tinto.",
+      howHint: "¿Ya conoces tu estilo? Elígelo entre los nueve estilos de abajo.",
 
       /* The order card. {n} is replaced with the number of wines. */
       yourStyle: "Tu estilo",

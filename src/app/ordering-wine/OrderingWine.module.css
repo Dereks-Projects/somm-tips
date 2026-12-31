@@ -567,9 +567,10 @@
   transform: translateX(3px);
 }
 
-/* The card before a style is chosen: a sample of the payoff */
+/* The card before a style is chosen: how the page works, in three
+   steps, followed by an example of the sentence the guest will get */
 .cardEmpty {
-  gap: var(--space-sm);
+  gap: var(--space-md);
   margin-top: var(--space-sm);
   padding-top: 22px;
   border-top: 1px solid var(--color-border);
@@ -579,21 +580,59 @@
   margin-bottom: 0;
 }
 
-.sampleLine {
+.howList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.howStep {
+  display: flex;
+  gap: 12px;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: var(--color-text-primary);
+}
+
+.howNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  border-radius: 50%;
+}
+
+.example {
+  padding: var(--space-md);
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-border);
+  border-radius: var(--radius-md);
+}
+
+.exampleLabel {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-accent);
+  margin-bottom: 6px;
+}
+
+.exampleLine {
   font-size: 1rem;
   font-weight: 500;
   line-height: 1.45;
-  color: var(--color-accent);
-}
-
-.sampleNote {
-  font-size: 0.84375rem;
-  line-height: 1.45;
-  color: var(--color-text-secondary);
+  color: var(--color-text-primary);
 }
 
 /* Desktop only. */
-.sampleHint {
+.howHint {
   display: none;
 }
 
@@ -1054,7 +1093,7 @@
   }
 
   .main .cardEmpty {
-    gap: 12px;
+    gap: 20px;
   }
 
   .styleName {
@@ -1098,23 +1137,15 @@
     background: var(--color-surface-hover);
   }
 
-  .sampleLine {
-    font-size: 1.25rem;
-    line-height: 1.35;
-    letter-spacing: -0.01em;
+  .exampleLine {
+    font-size: 1.125rem;
+    line-height: 1.4;
   }
 
-  .sampleNote {
-    font-size: 0.9375rem;
-  }
-
-  .sampleHint {
+  .howHint {
     display: block;
-    margin-top: var(--space-sm);
-    padding-top: var(--space-md);
     font-size: 0.84375rem;
     color: var(--color-text-muted);
-    border-top: 1px solid var(--color-border);
   }
 
   .main .footerLinks {
@@ -1227,11 +1258,23 @@
     padding: var(--space-lg);
   }
 
-  .sayLine,
-  .sampleLine {
+  .sayLine {
     font-size: 1.5rem;
     line-height: 1.35;
     letter-spacing: -0.015em;
+  }
+
+  .howStep {
+    font-size: 1rem;
+  }
+
+  .example {
+    padding: 20px;
+  }
+
+  .exampleLine {
+    font-size: 1.25rem;
+    letter-spacing: -0.01em;
   }
 
   /* Side by side when both labels fit on one line; otherwise each

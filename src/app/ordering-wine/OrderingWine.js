@@ -736,8 +736,8 @@ export default function OrderingWine({ wineCounts }) {
           </section>
         </div>
 
-        {/* The order card. Before a style is chosen it shows a sample
-            of what the guest will leave with. */}
+        {/* The order card. Before a style is chosen it explains how
+            the page works and shows an example of the result. */}
         {activeStyle ? (
           <section className={styles.card}>
             <div>
@@ -866,10 +866,22 @@ export default function OrderingWine({ wineCounts }) {
           </section>
         ) : (
           <section className={`${styles.card} ${styles.cardEmpty}`}>
-            <p className={styles.label}>{t.leaveWithLabel}</p>
-            <p className={styles.sampleLine}>“{t.leaveWithSample}”</p>
-            <p className={styles.sampleNote}>{t.leaveWithNote}</p>
-            <p className={styles.sampleHint}>{t.leaveWithHint}</p>
+            <h2 className={styles.label}>{t.howLabel}</h2>
+            <ol className={styles.howList}>
+              {[t.howStep1, t.howStep2, t.howStep3].map((step, index) => (
+                <li key={step} className={styles.howStep}>
+                  <span className={styles.howNumber} aria-hidden="true">
+                    {index + 1}
+                  </span>
+                  <span>{step}</span>
+                </li>
+              ))}
+            </ol>
+            <div className={styles.example}>
+              <p className={styles.exampleLabel}>{t.exampleLabel}</p>
+              <p className={styles.exampleLine}>“{t.exampleLine}”</p>
+            </div>
+            <p className={styles.howHint}>{t.howHint}</p>
           </section>
         )}
 
